@@ -32,37 +32,30 @@
   ],
   "coverage": [
    {
-    "videoId": "1qUqMHnCllA",
-    "title": "Carney announces Mackenzie Valley Highway designated as project of national interest",
-    "date": "2026-11-27T21:30:26+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/1qUqMHnCllA/hqdefault.jpg",
-    "channel": "Global News"
-   },
-   {
     "videoId": "NLqsW9kixdI",
     "title": "PM Carney deems Mackenzie Valley Highway as a project of national interest – November 27, 2026",
     "date": "2026-11-27T19:27:43+00:00",
     "thumbnail": "https://i3.ytimg.com/vi/NLqsW9kixdI/hqdefault.jpg",
     "channel": "CPAC"
-   },
-   {
-    "videoId": "0rJFLYJF2Ds",
-    "title": "Carney holds news conference in Yellowknife",
-    "date": "2026-11-27T19:20:53+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/0rJFLYJF2Ds/hqdefault.jpg",
-    "channel": "CBC News"
-   },
-   {
-    "videoId": "-inR8sTRPV8",
-    "title": "Carney responds after top court upholds most of Quebec's secularism law",
-    "date": "2026-11-27T16:40:15+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/-inR8sTRPV8/hqdefault.jpg",
-    "channel": "CBC News"
    }
   ]
  },
  "opposition": {
   "own": [
+   {
+    "videoId": "RazdwlDfoSw",
+    "title": "L'arsenal du Canada et notre levier de négociation se trouvent juste sous nos pieds.",
+    "date": "2026-11-28T15:07:47+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/RazdwlDfoSw/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "9OlnbFjojlM",
+    "title": "Canada’s arsenal and our leverage, sitting right under our feet.",
+    "date": "2026-11-28T15:07:10+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/9OlnbFjojlM/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
    {
     "videoId": "lkzkCmKn1K8",
     "title": "Turn paper into projects",
@@ -75,20 +68,6 @@
     "title": "Il faut convertir les papiers en projets.",
     "date": "2026-11-27T02:32:41+00:00",
     "thumbnail": "https://i2.ytimg.com/vi/qsgHlUP-5JM/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "qkvB-eV2t-A",
-    "title": "Les conservateurs se battent pour assurer votre sécurité.",
-    "date": "2026-11-26T19:05:14+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/qkvB-eV2t-A/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "7uJSSxXKZlo",
-    "title": "LIVE from Belleville: Conservatives fight to keep you safe",
-    "date": "2026-11-26T18:39:16+00:00",
-    "thumbnail": "https://i4.ytimg.com/vi/7uJSSxXKZlo/hqdefault.jpg",
     "channel": "Pierre Poilievre"
    }
   ],
