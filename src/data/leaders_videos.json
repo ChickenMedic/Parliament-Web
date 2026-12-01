@@ -2,6 +2,13 @@
  "pm": {
   "own": [
    {
+    "videoId": "H8haXPAuFSo",
+    "title": "Prime Minister Carney lists the Mackenzie Valley Highway  as a project of national interest",
+    "date": "2026-11-30T17:37:43+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/H8haXPAuFSo/hqdefault.jpg",
+    "channel": "Prime Minister of Canada"
+   },
+   {
     "videoId": "H5yh9oxgmYI",
     "title": "Prime Minister Carney delivers remarks to media at the APEC CEO Summit",
     "date": "2026-11-20T12:14:59+00:00",
@@ -21,27 +28,34 @@
     "date": "2026-11-11T14:00:24+00:00",
     "thumbnail": "https://i4.ytimg.com/vi/oKqsMOLSTmQ/hqdefault.jpg",
     "channel": "Prime Minister of Canada"
-   },
-   {
-    "videoId": "pp9lAH2RZRM",
-    "title": "Prime Minister Carney launches plan to end homelessness within 10 years in Budget 2026",
-    "date": "2026-11-10T12:24:43+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/pp9lAH2RZRM/hqdefault.jpg",
-    "channel": "Prime Minister of Canada"
    }
   ],
   "coverage": [
    {
-    "videoId": "NLqsW9kixdI",
-    "title": "PM Carney deems Mackenzie Valley Highway as a project of national interest – November 27, 2026",
-    "date": "2026-11-27T19:27:43+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/NLqsW9kixdI/hqdefault.jpg",
-    "channel": "CPAC"
+    "videoId": "My_EBfMjJM0",
+    "title": "World Aquatics 'should be ashamed' of pulling Canada events: Carney",
+    "date": "2026-11-30T23:26:31+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/My_EBfMjJM0/hqdefault.jpg",
+    "channel": "CBC News"
+   },
+   {
+    "videoId": "_Or-0Mg30uE",
+    "title": "\"It's shocking\": Carney faces Poilievre’s questions on rising violent home invasion crimes | FULL",
+    "date": "2026-11-30T20:12:54+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/_Or-0Mg30uE/hqdefault.jpg",
+    "channel": "Global News"
    }
   ]
  },
  "opposition": {
   "own": [
+   {
+    "videoId": "UwA33UDFjjg",
+    "title": "You should have the right to defend yourself by any means needed.",
+    "date": "2026-11-30T18:38:50+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/UwA33UDFjjg/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
    {
     "videoId": "QNKtXnO7GRA",
     "title": "Why on God's green earth would the Carney Liberals impose a tax on making stuff in Canada?",
@@ -62,15 +76,16 @@
     "date": "2026-11-28T15:07:10+00:00",
     "thumbnail": "https://i2.ytimg.com/vi/9OlnbFjojlM/hqdefault.jpg",
     "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "lkzkCmKn1K8",
-    "title": "Turn paper into projects",
-    "date": "2026-11-27T04:53:30+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/lkzkCmKn1K8/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
    }
   ],
-  "coverage": []
+  "coverage": [
+   {
+    "videoId": "_Or-0Mg30uE",
+    "title": "\"It's shocking\": Carney faces Poilievre’s questions on rising violent home invasion crimes | FULL",
+    "date": "2026-11-30T20:12:54+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/_Or-0Mg30uE/hqdefault.jpg",
+    "channel": "Global News"
+   }
+  ]
  }
 }
