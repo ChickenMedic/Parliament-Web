@@ -2529,7 +2529,7 @@
   "sponsorTitle": "Minister of Crown-Indigenous Relations",
   "sponsorRiding": "Northwest Territories",
   "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-04-22",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -2616,7 +2616,7 @@
   "id": "C-22",
   "title": "Lawful Access Act, 2026",
   "longTitle": "An Act respecting lawful access",
-  "status": "At report stage in the Senate",
+  "status": "At third reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -2626,8 +2626,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Public Safety",
   "sponsorRiding": "Scarborough—Guildwood—Rouge Park",
-  "latestActivity": "Committee report presented",
-  "latestActivityDate": "2026-11-26",
+  "latestActivity": "Committee report adopted",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "Senate",
   "committee": {
    "acronym": "SECD",
@@ -3579,7 +3579,7 @@
   "id": "C-31",
   "title": "Budget 2025 Implementation Act, No. 2",
   "longTitle": "A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025",
-  "status": "At third reading in the House of Commons",
+  "status": "At second reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -3589,9 +3589,9 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Finance and National Revenue",
   "sponsorRiding": "Saint-Maurice—Champlain",
-  "latestActivity": "Debate at third reading",
-  "latestActivityDate": "2026-11-26",
-  "latestActivityChamber": "House of Commons",
+  "latestActivity": "Debate at second reading",
+  "latestActivityDate": "2026-12-01",
+  "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
    {
@@ -3602,17 +3602,17 @@
    {
     "key": "houseSecondReading",
     "label": "Second reading (House)",
-    "date": null
+    "date": "2026-06-03"
    },
    {
     "key": "houseThirdReading",
     "label": "Third reading (House)",
-    "date": null
+    "date": "2026-11-30"
    },
    {
     "key": "senateFirstReading",
     "label": "First reading (Senate)",
-    "date": null
+    "date": "2026-12-01"
    },
    {
     "key": "senateSecondReading",
@@ -3633,11 +3633,11 @@
   "partyPositions": {
    "parties": {
     "Conservative": {
-     "vote": "Yes",
+     "vote": "No",
      "disagreement": 0.0
     },
     "Liberal": {
-     "vote": "No",
+     "vote": "Yes",
      "disagreement": 0.0
     },
     "Bloc": {
@@ -3649,14 +3649,14 @@
      "disagreement": 0.0
     },
     "Green": {
-     "vote": "No",
+     "vote": "Didn't vote",
      "disagreement": 0.0
     }
    },
-   "basedOn": "2nd reading of Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 (reasoned amendment)",
-   "voteDate": "2026-06-03",
-   "voteResult": "Failed",
-   "voteUrl": "https://openparliament.ca/votes/45-1/131/"
+   "basedOn": "3rd reading and adoption of Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 - Part 4, Division 17 (that is Clauses 339 to 364)",
+   "voteDate": "2026-11-30",
+   "voteResult": "Passed",
+   "voteUrl": "https://openparliament.ca/votes/45-1/212/"
   },
   "votes": [
    {
@@ -3746,6 +3746,30 @@
     "result": "Passed",
     "yea": 166,
     "nay": 154
+   },
+   {
+    "number": 211,
+    "date": "2026-11-30",
+    "description": "Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 (recommittal to a committee)",
+    "result": "Failed",
+    "yea": 154,
+    "nay": 169
+   },
+   {
+    "number": 212,
+    "date": "2026-11-30",
+    "description": "3rd reading and adoption of Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 - Part 4, Division 17 (that is Clauses 339 to 364)",
+    "result": "Passed",
+    "yea": 167,
+    "nay": 155
+   },
+   {
+    "number": 213,
+    "date": "2026-11-30",
+    "description": "3rd reading and adoption of Bill C-31, A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025 - all remaining provisions of the bill",
+    "result": "Passed",
+    "yea": 168,
+    "nay": 153
    }
   ],
   "media": [
@@ -3754,6 +3778,12 @@
     "source": "Ecojustice",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1RQY09oZW1pT19lZUR5UEhtLTlWUXZ5ZnFuWDJLdXlvTnViVDBTV1pYT0Mwc2tscnNmNElsUVlIakxhTVJvTzV3RUJjbEJVNmhRV0FiUG91NlQtMHVLMi1IV0p5cEZLcVFfWWpybUZTLU1NcEhkTXpneVkxT25qbkNOWC1PWXZ5OWlZT3NpeXphbTBCUktXRHVxSTY3U1NfcEw5bDBRQm9TWnZidmhOckNzc1luTF85SWUxYjNCN0ZXaUJjVWgwLVFkcXFVbS15XzdRV2pTenRHS3ZoRGJ0VW9aUnBWUkNmeVpCbUluTlotdWc1UXc?oc=5",
     "date": "Thu, 26 Nov 2026 10:13:45 GMT"
+   },
+   {
+    "title": "Bill C-31’s expansion of CRA’s audit powers: The notice of non-compliance and the compliance-order penalty",
+    "source": "Law360 Canada",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVUxFSVRrVkpzNFhJN1YyVWRzV3JTZkVKcHRJdWxGelB4SDJxXzlJYXEycjY2Q28ya2F3WXROZEpFcHhlUGJRS0Y1eUMxRmdEal81MnlMa0VCdldIZFFWbmJVZWp3ZTVJUlJkTXZQc0xGSE5FWEZsWGM4TFBHWUwwNzhVcl9KRl9UbE1NVlZZb2NtTHdHTEZkSk81X01rNlpmT3ppYk5JR3pwUjFPeWpBck1hYkhBMHFtRllTODV4N21FWEQyTW8wTmZIcENoMHZRVnJXWklUUjJoZGNXTHF2dtIBWEFVX3lxTE8ySEFVbTVyQS15d2NNTm82SXBpTFJSZDE3V1ZqVlhHdUlqUUtUY0pKbUpaODZDTmdzNHVkN2RuMDVTbU1JWkEwR0RwZlhUT0V5QTNQS3lPbkM?oc=5",
+    "date": "Tue, 03 Nov 2026 20:22:43 GMT"
    },
    {
     "title": "Bill C-31 weakens pesticide oversight, putting Canadians and the environment at risk",
@@ -3778,12 +3808,6 @@
     "source": "Legal 500",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMExFQzZkdXQ1MTQ4c0NXdlRMVEx0bENnRjFfdDRLZUVRSHNiZlJLSnQwYmExRUpIYXZMVVhFaE9COGlZREctSmIxLUhjOWt2Y0hNXzJEeC1uQk1RVGJEeGttM1MwcEZ5QWtIcnNVSDdPMFg4UEt0V2FRaGV1bng3NmtoYWJzUG9pVXRwdVhuX3BZZ0dCVWwzeUNwZmYwclJveS1oTUMzUEFIM1c0MG1vbm9iZV9DckVtQ043TDhOR3drUThwQm9VNFh6Ulk?oc=5",
     "date": "Tue, 27 Oct 2026 21:22:21 GMT"
-   },
-   {
-    "title": "Bill C-31 Gives The CRA More Power And A Greater Advantage In Tax Disputes",
-    "source": "Legal 500",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGMtc3FrOVJOM01wZVltZ2hlaGxwQy1vQjFBVnV5V0tndjhKZEpza3JDb2RLSEhQVlhuRFdLRkxKeGhpLVg2bXBzR2daaDB3VFU4YmJuNUtJaUNXTmgzQXlFX3hxRHY5THJOZFZ3RlU0TXozbXNoU2hfMGdzbTFlcFYybWt2WFhocXlCSHM0c29yaW14bmc1R3RleW56dWxqdlVaTHNSWlRhSXUxazJlR1pzSWV4VEJja1B2UzhKSUk?oc=5",
-    "date": "Mon, 26 Oct 2026 21:22:46 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
@@ -4170,8 +4194,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Artificial Intelligence and Digital Innovation",
   "sponsorRiding": "Toronto Centre",
-  "latestActivity": "Introduction and first reading",
-  "latestActivityDate": "2026-06-15",
+  "latestActivity": "Debate at second reading",
+  "latestActivityDate": "2026-11-30",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -4453,7 +4477,7 @@
   "id": "C-39",
   "title": "Building Canada Strong Act",
   "longTitle": "An Act respecting certain measures to strengthen the economy",
-  "status": "At report stage in the House of Commons",
+  "status": "At third reading in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -4463,8 +4487,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Transport and Leader of the Government in the House of Commons",
   "sponsorRiding": "Gatineau",
-  "latestActivity": "Debate at report stage",
-  "latestActivityDate": "2026-11-27",
+  "latestActivity": "Concurrence at report stage",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -4540,44 +4564,172 @@
     "result": "Passed",
     "yea": 296,
     "nay": 26
+   },
+   {
+    "number": 210,
+    "date": "2026-11-30",
+    "description": "Time allocation for Bill C-39, An Act respecting certain measures to strengthen the economy",
+    "result": "Passed",
+    "yea": 167,
+    "nay": 155
+   },
+   {
+    "number": 217,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 1)",
+    "result": "Failed",
+    "yea": 150,
+    "nay": 167
+   },
+   {
+    "number": 218,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 2)",
+    "result": "Failed",
+    "yea": 25,
+    "nay": 292
+   },
+   {
+    "number": 219,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 6)",
+    "result": "Failed",
+    "yea": 129,
+    "nay": 187
+   },
+   {
+    "number": 220,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 111)",
+    "result": "Failed",
+    "yea": 25,
+    "nay": 291
+   },
+   {
+    "number": 221,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 137)",
+    "result": "Passed",
+    "yea": 291,
+    "nay": 25
+   },
+   {
+    "number": 222,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 208)",
+    "result": "Failed",
+    "yea": 148,
+    "nay": 168
+   },
+   {
+    "number": 223,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 34)",
+    "result": "Failed",
+    "yea": 25,
+    "nay": 291
+   },
+   {
+    "number": 224,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 222)",
+    "result": "Failed",
+    "yea": 149,
+    "nay": 167
+   },
+   {
+    "number": 225,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 116)",
+    "result": "Failed",
+    "yea": 25,
+    "nay": 291
+   },
+   {
+    "number": 226,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 153)",
+    "result": "Failed",
+    "yea": 145,
+    "nay": 171
+   },
+   {
+    "number": 227,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 207)",
+    "result": "Failed",
+    "yea": 25,
+    "nay": 291
+   },
+   {
+    "number": 228,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 209)",
+    "result": "Failed",
+    "yea": 149,
+    "nay": 167
+   },
+   {
+    "number": 229,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 210)",
+    "result": "Failed",
+    "yea": 149,
+    "nay": 167
+   },
+   {
+    "number": 230,
+    "date": "2026-12-01",
+    "description": "Bill C-39, An Act respecting certain measures to strengthen the economy (report stage motion) (Motion No. 216)",
+    "result": "Failed",
+    "yea": 149,
+    "nay": 167
+   },
+   {
+    "number": 231,
+    "date": "2026-12-01",
+    "description": "Concurrence at report stage of Bill C-39, An Act respecting certain measures to strengthen the economy",
+    "result": "Passed",
+    "yea": 167,
+    "nay": 149
    }
   ],
   "media": [
    {
-    "title": "Students and community members mobilize against Bill C-39 ahead of final reading",
-    "source": "The Martlet",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTc0ci12LXVxYVNyTm5OS1p5d2ZGMXhrNkFPd3JjX1pCdUZyTGxMeDlIQjhFRmpUTWhLLTR4cnpmaV90eXlEeFJaR3hMOG1memd5NE52M2RKaW14OEtTUFZrVWcweWpWZ19JYWhNSlBQWmdBSHlFN3hkVF81ZHBUcDRZYVBpRG1fellWQ3NDeGtPcXdGbVJFM2djUGZLX0tZV0E?oc=5",
-    "date": "Mon, 30 Nov 2026 17:51:43 GMT"
+    "title": "Indigenous physicians association urges Parliament to reject Bill C-39",
+    "source": "APTN News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTlSMHhBbjBNY3FEY0psY2hORFJSbmRKOWxhR2ZFS1ZIU1FqTWRLR3c0blJ4Ul8xd3Rva3FRQ2FTbmdWTWZyaGttY0NaN2kyeUlGMXY5YVBialVLSDIxUXR4cmJvWXpGamFOTnA0ang5MkxRd05iR0ZwbXM3cXM0ZlZVSmJmc1phV2ZIQl9GS0VZV3JfRGgxekRuYWZiaTdGQVlQV3VDZlk1a09MYmc?oc=5",
+    "date": "Wed, 02 Dec 2026 11:07:07 GMT"
    },
    {
-    "title": "Ottawa intervened in nine labour disputes without a vote. Bill C-39 would spell out that power in law",
-    "source": "opendatacanada.ca",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zSGM2RzJDNjFrYnJ5X25RR0szdHI4NUlSUVhXNkh6ampIWFRaU2E1Z2VsQUxFZFB6MXg5UDdrdmdLV055ZVhCUTdRMVVoVXFERWpCajlURGh4Ulo0M09sMlRSMU0yMVVaLVdhQg?oc=5",
-    "date": "Mon, 30 Nov 2026 03:02:29 GMT"
+    "title": "Leslie outlines concerns with Bill C-39",
+    "source": "PortageOnline",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RTV9wbGVucUx3dGZnT3M1OXQ2ZjJYQ3dHSTE0ajJlblZZbFZDUDYxMWZ6a1NrVzNhNkk5QzVsVTA5V19MXzRwa1ZIVENQajZDeGw3d3RwUXVMMUhGNkV0aDl4bzRmVnVYUnBENDZLb1doWjhpbGRyVE44c0dvRTA?oc=5",
+    "date": "Wed, 02 Dec 2026 09:05:45 GMT"
    },
    {
-    "title": "Liberals limit debate on controversial major projects legislation C-39",
-    "source": "NanaimoNewsNOW",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTNrRDRPVm1FNmFjS0NMT1Q3eDNtcjZCTGhPREFsdFNpMjFoeG9RZHA0U2lPRmpQQU9zR2ZjMVF2ZjhDNG9WM1BNMXRlRnJvRUZlNk5OakZoOUx6MXI5ODd0X29iRE16ZmZJWTJKdmkzSk5temY0YzlNbWwzcTJRN0NBRU03TUFRSV9WZU5XUlZwWFBQMTMxSUpjSmg5enJKa1lBSEx5SWVSZmt2RVE?oc=5",
-    "date": "Mon, 30 Nov 2026 19:56:51 GMT"
+    "title": "Bill C-39 and activism",
+    "source": "The Review Newspaper",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXNjBUdnpwajZNUURLWHU5ZmcwUnRCY0otYWFQNHdINVBwOWNYSWdsMzE5NDRPdUUxd3JQeHRNQUlIWll4bWJmY3MyYzNZSVgyNWZUQVBFNXJIbnp4VGoweEYwQkR1QQ?oc=5",
+    "date": "Wed, 02 Dec 2026 09:49:35 GMT"
    },
    {
-    "title": "Liberals restrict the debate on the controversial Bill C-39 in Canada",
-    "source": "arabcanadanews.ca",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2w5eW9vdTN6TjVlSFVNdU1EaWFLQ0I2d0RISmxiREU5RktNMlZKU0xoa0JidnV0Z3ZZeVhhNm8tbmQza045dXJpLXh5clFsOUJCQVBKQ1U3U0Z0Z21rUHBTWFg4S0ZmZHR2cGtsaU5kc0JuLUFwWTJLdHE0X0l4WHJJbVMxek9OM3BzblRuUFhpT2d1NVU1TzNZdVByQUdXcTV1NDl2ck9KZw?oc=5",
-    "date": "Mon, 30 Nov 2026 21:09:34 GMT"
+    "title": "Opinion: What Bill C 39’s loosened environmental regulations could mean for Canadians",
+    "source": "SaskToday.ca",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM25COE03ODNmekQ1c1ZVMnByMnZtc29BNGxvdDdONTdsQ2pSZ2RCakEzMk9EX3VqeVR2TVJUMGlMTlp2UmxmYzJISG9Gckw3by1ZVVVJbEVjbDVKNlBhUWJhQVVxd096SkNMY2c1cW1FMnBHT3hya3FDREtWOXMwc1NoaDlBOXg1VmphWlQ3bW8yWk5zd1V5dFQ0LVE3VWJkUy0xMzhoRVNINGVTbEsxVHcwZUFOVlB0akZBdEpzd2ZFNXM?oc=5",
+    "date": "Wed, 02 Dec 2026 01:30:00 GMT"
    },
    {
-    "title": "Bill 21 ruling tensions; Liberals prepare for C-39 vote",
-    "source": "CBC",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qY2FoNTFOZm9RQlhramZjV3RHeTBuelZlemFESi1HRjlzajFXb25Na21sNEFQZTNZYmNvUktvNkF0U2twSll0QnRJVGdoVkl6MHBtd3NVbVNvUQ?oc=5",
-    "date": "Mon, 30 Nov 2026 13:37:31 GMT"
+    "title": "Althia Raj: Liberal MPs warned to vote for Building Canada Strong Act or get kicked out of caucus: sources",
+    "source": "Toronto Star",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNR0JYUHlIWi03b2VQNmp6YzRjbTRUYmc2d3ZBNTIzUDNRQmY5VnJNR0k0TlVLNGxrMXRRQWU1ckNkNlVJUlpHblNvdkllbnYyUDhxQ09qcVBhbnBWN3VnbmtJd0hGckFROUtpOTBZT1hXNTF0YzBQRUMxUzdvM2VOM0xpaVdWZTFvbzRHS3k1cGwyUHBPLUF3UXlBNmV6UlI4c0o4NHZpNV9QdFhwMXB1bHA4NFYyOVBORDI0RFpMMTNXWEpGcDc2ZENnc01HNzB2Zk5CaDZHVDJucGxMejNrQU5RTTNCLXVjTm5PMG91QmlYOUJoei1fVnZZSFB2MTdCY2tFZWtOX2hDTU05ckR6QXVWRVZKc3c?oc=5",
+    "date": "Wed, 02 Dec 2026 00:52:20 GMT"
    },
    {
-    "title": "What to expect as Team Carney's 'Building Canada Strong Act' begins its final lap in the House of Commons",
-    "source": "iPolitics",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSjZtZ0l3NDFxZ2pHSDBZV2tkcVlLdDBaTnRXZHA4RmZtVXFvTUZVMDZjUVIzUHBCMWc1cHRXTVZ3dnJ0WXl4ZlhkWjg1Y1U5VVY2ZHM4Y1hNTTEzTXlnQnlzczVxQU1DUVIwUVJkZEY5ckgxWUR4bG1jNUM0TF95S1RoOUQ5T0Z0dHp2Znh2SUJUb2FCQ0dqWXo2SnQzeEVMZlZLRVFjLUh1WUdVSnJfZ2lrcVdwT1RMZEZEQVI3WUhxYmtuM1U2VTZZOVh3YkZhcGRrSVpB?oc=5",
-    "date": "Mon, 30 Nov 2026 22:08:41 GMT"
+    "title": "What is Bill C-39? Carney's Building Canada Strong Act, explained as MPs near a final vote",
+    "source": "Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEl6dHBYemJXTWtzZFgyN2xNYjBzVjV1Sm9oNTJkbzVCRFVxYlVtd2dBdVRQUDVMWEtEdWYwSnJZMWtNMUxmbHBEY2NKcWdtTElaNWctVHJrdmprcktPOHNuNjQ5bkYzaFFtdHkxbG5ldFYxM3NVaXZfcnVXNDM3VllBVlJzN2VobDNiN1lXT2JOVW12SlJ4VDYxRjBrQTBnWnBYVmJpZXRvQlQza1U4?oc=5",
+    "date": "Wed, 02 Dec 2026 03:59:00 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
@@ -4847,8 +4999,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada",
   "sponsorRiding": "Vancouver Fraserview—South Burnaby",
-  "latestActivity": "First reading",
-  "latestActivityDate": "2026-11-24",
+  "latestActivity": "Debate at second reading",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -4908,8 +5060,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Finance and National Revenue",
   "sponsorRiding": "Saint-Maurice—Champlain",
-  "latestActivity": "Introduction and first reading",
-  "latestActivityDate": "2026-11-26",
+  "latestActivity": "Debate at second reading",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -4952,6 +5104,12 @@
   "partyPositions": null,
   "votes": [],
   "media": [
+   {
+    "title": "North Glengarry Council unanimously calls for changes to Alto provisions in Bill C-43",
+    "source": "St. Catharines Standard",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQWJHbFNleGpqVmNtWTRXLWpPMWpzU0tfQXJKMzhEYVpXZ2NUOFdPeVhMVkJfT0xpR094aWJVaEMxX3F0eldCMXB2VHJQR0xYSVAzQm53VUQ4S1NibmdvcTR6dFBfcWJFZTVISmVOTU9DeVZjU1BVMUM2Y3MxcmJaWUlJSE1IdjBWdmVNbEs5OGlrZHNyVXlIM05VcWphZi0xUl93ZjZibkhYdlJiM3c5OVpjNmlGeEdzVTBFTlVFV00tQXBwbVNZNlpTUTg1RTNUa3lkZ2pqUmgwdmFFX2lWR0tXTk5OYkxQZXNtY0RkakdSQndpcmNJSjdwMzZMX01FVmk0UnRMOFVES0JFcmdDRw?oc=5",
+    "date": "Tue, 01 Dec 2026 17:30:51 GMT"
+   },
    {
     "title": "Canada Budget 2026 Bill C-43: What the Latest Measures Could Mean for Household Finances",
     "source": "kalkine.ca",
@@ -7416,7 +7574,7 @@
   "id": "C-227",
   "title": "National Strategy on Housing for Young Canadians Act",
   "longTitle": "An Act to establish a national strategy on housing for young Canadians",
-  "status": "At report stage in the House of Commons",
+  "status": "At third reading in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -7426,8 +7584,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Sackville—Bedford—Preston",
-  "latestActivity": "Deemed reported without amendment",
-  "latestActivityDate": "2026-10-05",
+  "latestActivity": "Debate at third reading",
+  "latestActivityDate": "2026-11-30",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -7671,7 +7829,7 @@
   "id": "C-230",
   "title": "An Act to amend the Financial Administration Act and to make consequential amendments to other Acts (debt forgiveness registry)",
   "longTitle": "An Act to amend the Financial Administration Act and to make consequential amendments to other Acts (debt forgiveness registry)",
-  "status": "At consideration in committee in the Senate",
+  "status": "At third reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -7681,8 +7839,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Simcoe North",
-  "latestActivity": "Referral to committee",
-  "latestActivityDate": "2026-06-16",
+  "latestActivity": "Committee report presented",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "Senate",
   "committee": {
    "acronym": "BANC",
@@ -8130,8 +8288,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Cowichan—Malahat—Langford",
-  "latestActivity": "First reading",
-  "latestActivityDate": "2026-11-04",
+  "latestActivity": "Debate at second reading",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -8181,7 +8339,7 @@
   "id": "C-236",
   "title": "Addressing the Continuing Victimization of Homicide Victims' Families Act",
   "longTitle": "An Act to amend the Criminal Code, the Corrections and Conditional Release Act and the Prisons and Reformatories Act",
-  "status": "At consideration in committee in the House of Commons",
+  "status": "At report stage in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -8191,8 +8349,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Parkland",
-  "latestActivity": "Second reading and referral to committee",
-  "latestActivityDate": "2026-03-26",
+  "latestActivity": "Committee report presented",
+  "latestActivityDate": "2026-11-30",
   "latestActivityChamber": "House of Commons",
   "committee": {
    "acronym": "SECU",
@@ -10455,7 +10613,7 @@
   "id": "C-266",
   "title": "National Framework on Skilled Trades and Labour Mobility Act",
   "longTitle": "An Act to establish a national framework respecting skilled trades and labour mobility",
-  "status": "At consideration in committee in the House of Commons",
+  "status": "At report stage in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -10465,8 +10623,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Richmond East—Steveston",
-  "latestActivity": "Second reading and referral to committee",
-  "latestActivityDate": "2026-09-23",
+  "latestActivity": "Committee report presented",
+  "latestActivityDate": "2026-11-30",
   "latestActivityChamber": "House of Commons",
   "committee": {
    "acronym": "HUMA",
@@ -13342,7 +13500,7 @@
   "id": "S-211",
   "title": "National Framework on Sports Betting Advertising Act",
   "longTitle": "An Act respecting a national framework on sports betting advertising",
-  "status": "At report stage in the House of Commons",
+  "status": "At third reading in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Senate Public Bill",
   "originatingChamber": "Senate",
@@ -13352,15 +13510,10 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Committee report presented",
-  "latestActivityDate": "2026-11-04",
+  "latestActivity": "Debate at third reading",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "House of Commons",
-  "committee": {
-   "acronym": "CHPC",
-   "name": "Standing Committee on Canadian Heritage",
-   "chamber": "House of Commons",
-   "url": "https://www.ourcommons.ca/committees/en/CHPC"
-  },
+  "committee": null,
   "stages": [
    {
     "key": "senateFirstReading",
@@ -14543,7 +14696,7 @@
   "id": "S-229",
   "title": "Gatineau Park Act",
   "longTitle": "An Act to amend the National Capital Act (Gatineau Park)",
-  "status": "At consideration in committee in the Senate",
+  "status": "At report stage in the Senate",
   "receivedRoyalAssent": false,
   "type": "Senate Public Bill",
   "originatingChamber": "Senate",
@@ -14553,8 +14706,8 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Referral to committee",
-  "latestActivityDate": "2026-04-15",
+  "latestActivity": "Committee report presented",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "Senate",
   "committee": {
    "acronym": "ENEV",
@@ -14962,7 +15115,7 @@
   "id": "S-235",
   "title": "National Strategy to Combat Human Trafficking Act",
   "longTitle": "An Act respecting the National Strategy to Combat Human Trafficking",
-  "status": "At report stage in the Senate",
+  "status": "At third reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Senate Public Bill",
   "originatingChamber": "Senate",
@@ -14972,8 +15125,8 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Committee report presented",
-  "latestActivityDate": "2026-11-25",
+  "latestActivity": "Committee report adopted",
+  "latestActivityDate": "2026-12-01",
   "latestActivityChamber": "Senate",
   "committee": {
    "acronym": "RIDR",
@@ -16156,6 +16309,67 @@
   "media": [],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-253",
   "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/s-253/first-reading"
+ },
+ {
+  "id": "S-254",
+  "title": "Decriminalizing HIV Non-Disclosure Act",
+  "longTitle": "An Act to amend the Criminal Code and the Expungement of Historically Unjust Convictions Act",
+  "status": "At second reading in the Senate",
+  "receivedRoyalAssent": false,
+  "type": "Senate Public Bill",
+  "originatingChamber": "Senate",
+  "category": "Justice",
+  "sponsor": "René Cormier",
+  "sponsorParty": "ISG",
+  "sponsorRole": "Senator",
+  "sponsorTitle": null,
+  "sponsorRiding": null,
+  "latestActivity": "Introduction and first reading",
+  "latestActivityDate": "2026-12-01",
+  "latestActivityChamber": "Senate",
+  "committee": null,
+  "stages": [
+   {
+    "key": "senateFirstReading",
+    "label": "First reading (Senate)",
+    "date": "2026-11-30"
+   },
+   {
+    "key": "senateSecondReading",
+    "label": "Second reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "senateThirdReading",
+    "label": "Third reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "houseFirstReading",
+    "label": "First reading (House)",
+    "date": null
+   },
+   {
+    "key": "houseSecondReading",
+    "label": "Second reading (House)",
+    "date": null
+   },
+   {
+    "key": "houseThirdReading",
+    "label": "Third reading (House)",
+    "date": null
+   },
+   {
+    "key": "royalAssent",
+    "label": "Royal Assent",
+    "date": null
+   }
+  ],
+  "partyPositions": null,
+  "votes": [],
+  "media": [],
+  "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-254",
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/s-254/first-reading"
  },
  {
   "id": "S-1001",
