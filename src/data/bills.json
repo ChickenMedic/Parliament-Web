@@ -216,6 +216,12 @@
   ],
   "media": [
    {
+    "title": "Canadian Citizenship by Descent: How Bill C-3 Changed the Rules for Americans",
+    "source": "Diplomacy and Law",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03YnBqaVVmTjZwZE16bU9uZWhSRU9oY3piQ19pcmJ0SDM4ZTUwY3lGZHFrTFcxVUhJdC1EV21LN05YamtyRlBkdk9sTU5vSkprdGJXVm4ydVF4NzBqT0FXamI0Z3dKV3JVTVpvZnJiNmxYTXlFaS0w?oc=5",
+    "date": "Thu, 03 Dec 2026 08:00:44 GMT"
+   },
+   {
     "title": "Being Eligible Isn't Enough: Proving Canadian Citizenship By Descent After Bill C-3",
     "source": "Legal 500",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLU5oUDFfOTFMWGF1ZUdaQldLeW1NRnVnM1NvT2p5ZTcweXZzbWpqUFFrWVZ3YzRRdW5Fc0hZUFhEaXd6dkVsdU1vSUZqamJUT1U3TGV2NDhhU2IwMVdPTXpCdXVpeWtmS2VoWklhUThLaGFBSFBxX1FPdkdyQlY5OWpmZm9FaWk2V2t5cEc5TmRTTHRVR3NzejM1YXVETENUa2YwNndqLU42dlRsRy1pRDRoRWFQZ2lyczd5bEZ6SWhnMzNTTU1KLXJrcThHWFdoR05HekJoRFk?oc=5",
@@ -244,12 +250,6 @@
     "source": "CIC News",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWktcjVmNTNmTjEtYkR5bHhQTlQzbldRRVBDcG5qU0RiSW42ajN5OWtMT2dwWWFyZXdYT25RRXVPSS0xa2JKbmh4MFhjTW40bEVFbG80NmgzSGRJTjVzTFFQWGYzdHpYd2h5Z2R4c0Y5eVZmZmJxYnhKYmd5NjlCS0lQa1p1RHF5ZlNCV3FLUy1HenF0QlFMRmRybUcwS1dzM01ocGN3ckZGTWQwck8zZWxpZnNVN2NPY2k2dFhtaU9XZnFSa1lPYWUxXy1wUFcwdS13cUtGVlVwaG5Zclc3cnREQTliZ9IB6wFBVV95cUxPYzNneldVbDQ3ZjNuWURwMDBFZmw5OHVXQTdYaDk3VzVUeHU1dkpZN3hiOWdWSUhvSzkwY2FWamtXNWl0WnFuX0lwRThHcHNjbXdPR09lWlg3Sm5TcTRwSmp5Q2pLNXprZl8wVjMzbnRSX2drVGllV2lQYklVZnI3V09IbE5SZHpJRllwQnBMV05XUW5aYjZ5cDU0WHN4SFpkWENucmItZ2RCRW8wSVZKUDRibnR1R2FzcWZGNnBjOGtwV3hjVWw2Nlcxd1Z4OTgyTUR2VEpIOE5TaWpYY2NZbXRnTTQ3VGVjMmpV?oc=5",
     "date": "Thu, 29 Oct 2026 13:54:39 GMT"
-   },
-   {
-    "title": "Pause Economic Immigration to Clear the Bill C-3 Backlog",
-    "source": "Immigration.ca",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcE1LMDk5RDlCWXZzb1l2anRVUjJOWFhDR2RERGtZaWhPc3JCeXdRcGZKZ3VkVy1pZm03YmptUVVmb05IN1AweWVQMTRYQ1JEekRZM2Q1WnZNbDBTdEMwVTZYUDZLaW1UeUZIS3BCZVhCU0dkUHRFd21lVElXZWNvVUNGbUtOUQ?oc=5",
-    "date": "Thu, 29 Oct 2026 17:01:55 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-3",
@@ -2626,15 +2626,10 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Public Safety",
   "sponsorRiding": "Scarborough—Guildwood—Rouge Park",
-  "latestActivity": "Committee report adopted",
-  "latestActivityDate": "2026-12-01",
+  "latestActivity": "Debate at third reading",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "Senate",
-  "committee": {
-   "acronym": "SECD",
-   "name": "Standing Senate Committee on National Security, Defence and Veterans Affairs",
-   "chamber": "House of Commons",
-   "url": "https://www.ourcommons.ca/committees/en/SECD"
-  },
+  "committee": null,
   "stages": [
    {
     "key": "houseFirstReading",
@@ -2676,6 +2671,12 @@
   "votes": [],
   "media": [
    {
+    "title": "The Bill C-22 Metadata Debate: Why Canadians Deserve Better Than Phone Book Analogies and a Senator Who Rejects His Own Compromise",
+    "source": "Michael Geist -",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWVldHZUZHZDR0NwblRmanE4anI4NVlzVjZFSi1ndW1CM1JZNFpLLVdNMlltYWtBM0E0RGJRYXlHazNvNTQtQktCQlp6TlhZTVpoVGZfcUx4aG1YWTdlXzdFdUVQYlByQmlDTFpBVENwa3FIWnVha0M2UFI2TjdBb0luVlJRWWczejhBOGRUOWVNbk5wSTNLWTlSVnJ6bjhuYjhGOHJGaFBZNW10bXcyNEo1T2xTVUJvVDNIeHo1Zl9JWEV5c3NBc1dNM0VTUFRUOXZaTlpBZHg0cWZVNGlYQjBwZ21wMndWbTduUWdocUVveGZSc05lelBB?oc=5",
+    "date": "Thu, 03 Dec 2026 14:57:54 GMT"
+   },
+   {
     "title": "Our Appearance Before Standing Senate Committee on Bill C-22",
     "source": "Canadian Chamber of Commerce",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQXzlvRVlfQmEzbHVGTU9wWEJ1MTh4aFVOYUNBNGhrOFAwQWpzS2VJeFMxVlp4ejVTREQ1Sk9WTGtYcktDRWZXUm9XcS1EUy0zNGlMSFgyR1ZFZmdqVUVQRGhCUERYZFM3YkFrRzdwM0hwQ0VqY1ktclhjV2pLUGF5Zi1RRzltbVRyYjNSRw?oc=5",
@@ -2704,12 +2705,6 @@
     "source": "Michael Geist -",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcFJFZUFfNUNLX3B6QlJnQ0hkU3RUS3JvbUljLWlVRko0M1B4N2ZBb1ZfTHRoSVVpNnJsTThLb2ctVUVCNTFkV2h0TnJNQnNDYmRFVnBCNGk3SldIQ3pZR252SnFwSmpkdlZTbHdKcU40bkU5TGNYNmw0eDljRHZuYlN3X29obnZPODVNdDJ5S2RSaGJDV0NDUHZVYW9XbmhaSzZmd0JWMy1uU1JDYjJfLVFPazVfaFpLTTJHWEtIaEZNQU5ERGtSTDNhaWJLSjY5ZTVJOExkNzBOTGFp?oc=5",
     "date": "Thu, 26 Nov 2026 14:59:00 GMT"
-   },
-   {
-    "title": "The Bill C-22 Surveillance Map: Public Safety Wants Providers to Keep Location Data They Don’t Collect or Retain Today",
-    "source": "Michael Geist -",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMVpzbUxDcmR5ZDBxdVR1YTB3ZW9RVGNiZ0lPLXBJSXdndlZNWUt1NlBYNmNiaWI2TVFxbXdSYlJaZGIwUWNLOE9COGdzbGN4Mmt4SG81bWFkOF9OMndkaGRlLTR3RjhYM0g1Z0dhWWFqdkNTQVFjejNkZERCWG01VThUSTdRODlRMFVVZWVuRDNWRzVYd1ZfZTVQLTVpTS0xYWlwejJuSXFCZTdvQ25tSGpPQVU3aE95LUtaencyVzJHWkU1UDhmZDFuS214Zm9PWDJReTgyc3RuclRaM2JxdDRKbVdIV04y?oc=5",
-    "date": "Wed, 25 Nov 2026 16:34:11 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
@@ -3579,7 +3574,7 @@
   "id": "C-31",
   "title": "Budget 2025 Implementation Act, No. 2",
   "longTitle": "A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025",
-  "status": "At second reading in the Senate",
+  "status": "At consideration in committee in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -3589,10 +3584,15 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Finance and National Revenue",
   "sponsorRiding": "Saint-Maurice—Champlain",
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-12-01",
+  "latestActivity": "Referral to committee",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "Senate",
-  "committee": null,
+  "committee": {
+   "acronym": "NFFN",
+   "name": "Standing Senate Committee on National Finance",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/NFFN"
+  },
   "stages": [
    {
     "key": "houseFirstReading",
@@ -3617,7 +3617,7 @@
    {
     "key": "senateSecondReading",
     "label": "Second reading (Senate)",
-    "date": null
+    "date": "2026-12-02"
    },
    {
     "key": "senateThirdReading",
@@ -3774,6 +3774,12 @@
   ],
   "media": [
    {
+    "title": "Canada’s House Passes Bill C-31 Pesticide Rule Changes",
+    "source": "Global Agriculture",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzh4RUhjdXhNZ1NPSmN5R1c5TXZ4czNfOEJnTTM1RTkwa2NsNVpvVVludVNwdmkyZjJUanNScDhHajdRU0lBV2JaSXRFMXJ5ejlQWjhmZG15cENVQlJDcjFXc1ZMLWtFUEo5a0d2a3JUY29XNTQzdUdLcG9qMURDd1JwalJDUjRlVkxqd21UNm40cHNMYUNyLXJ6ODhEZ05xTHpqZ2pJSEw?oc=5",
+    "date": "Wed, 02 Dec 2026 22:10:24 GMT"
+   },
+   {
     "title": "As Bill C-31 moves to Senate, opposition grows",
     "source": "Ecojustice",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1RQY09oZW1pT19lZUR5UEhtLTlWUXZ5ZnFuWDJLdXlvTnViVDBTV1pYT0Mwc2tscnNmNElsUVlIakxhTVJvTzV3RUJjbEJVNmhRV0FiUG91NlQtMHVLMi1IV0p5cEZLcVFfWWpybUZTLU1NcEhkTXpneVkxT25qbkNOWC1PWXZ5OWlZT3NpeXphbTBCUktXRHVxSTY3U1NfcEw5bDBRQm9TWnZidmhOckNzc1luTF85SWUxYjNCN0ZXaUJjVWgwLVFkcXFVbS15XzdRV2pTenRHS3ZoRGJ0VW9aUnBWUkNmeVpCbUluTlotdWc1UXc?oc=5",
@@ -3802,12 +3808,6 @@
     "source": "Legal 500",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeGtjYWszSlB1ZWxMYjRHVXpFWmtJMXVwdUFkZWpXTFViRmw5c3lUajZMdzVKSlVMRzVxUHRTY0JUVFBuNnV5UUI1bjMyWWpXc2w4ZnljZXBZS3Y0OHNxSHM1NEx3WGpPaC1VLXVwY2NYcnVqQjd1QTJQeFdoaWUwRGdVemh2WS02WHpPTnlMTkhJNm00a3JVZFlrZm1HUjBWT3dOQ3NJd096WWJGQ2lCczNDSnR3X2swcVRNUVhtMGJiX2hMcHB2ejFKejRYcEhpVldZWHJEbVpaQWlGODFUU1FGMnBnY2k5czVINTJRY0cwSklSd0s0?oc=5",
     "date": "Thu, 29 Oct 2026 00:57:17 GMT"
-   },
-   {
-    "title": "Bill C-31’s Serious Offences Amendment To Section 241 Of The Income Tax Act",
-    "source": "Legal 500",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMExFQzZkdXQ1MTQ4c0NXdlRMVEx0bENnRjFfdDRLZUVRSHNiZlJLSnQwYmExRUpIYXZMVVhFaE9COGlZREctSmIxLUhjOWt2Y0hNXzJEeC1uQk1RVGJEeGttM1MwcEZ5QWtIcnNVSDdPMFg4UEt0V2FRaGV1bng3NmtoYWJzUG9pVXRwdVhuX3BZZ0dCVWwzeUNwZmYwclJveS1oTUMzUEFIM1c0MG1vbm9iZV9DckVtQ043TDhOR3drUThwQm9VNFh6Ulk?oc=5",
-    "date": "Tue, 27 Oct 2026 21:22:21 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
@@ -4043,6 +4043,12 @@
   "votes": [],
   "media": [
    {
+    "title": "Fixing the Safe Social Media Act: My Appearance Before the Canadian Heritage Committee on Bill C-34",
+    "source": "Michael Geist -",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQXZtdWhwTG9IUjRYcHhkLXBpa2R3WDJhZmZvNWgxSE95VS1HTUdyM1ZRaHRGZ1BDbUJEdmx5WGdpY1BJeFpjNEk3cmVlR3Y1RXNEWGJid0M4QThkOXVVWDJUaHBzZzh2RHI2RU9ESTRpNjB4RFRlOHRYcWFPMkNzMEtnN2xpemw3bzdlbWF0NHdwYmlNSFhGa3FZd19DNlRkRFZrZVhiNGlWTUxmcTlQV08xQ1lsZDdUTHVEVHk4c0hhTnRZV2FTU3c1aWVNcVJ6?oc=5",
+    "date": "Wed, 02 Dec 2026 13:04:16 GMT"
+   },
+   {
     "title": "Legal Experts Question Constitutionality of Bill C-34",
     "source": "Wisevoter",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYVIxSWNMNzdMV3JHNktxc2FMWjhlWlJYOE9ndHNVZjVicWZJcmlRVktyaGx2SkQ0LUVCZ1FabUpJQkU3enYxM214NmYxNjNfR2RINXZBWG5wYTZBeUMwRFp6VXY3UEFXenhfY0I2TE5RRWhQb0QwaXBHTTlCbDdTdHk0b2lId2tzam1CbDBrN2d6Tm41YlFXZw?oc=5",
@@ -4071,12 +4077,6 @@
     "source": "Juno News",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Uc3lSeEZLbHZ0bzNCMXhPczFKVlM1cXNNYzhDNEZKdWJna2pUTzc5QW5CWGl1Y2tScnlNMm9QSmVYbHItalRFYi1KRDBPZnFOUTBGUTRBYVByQXdyRndIa3BTeDRacnBMMi0zOWJSdnA5bVJ5X3QzbQ?oc=5",
     "date": "Wed, 25 Nov 2026 00:05:52 GMT"
-   },
-   {
-    "title": "OpenMedia to CHPC: Fix Bill C-34’s three big flaws before it passes!",
-    "source": "OpenMedia",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWXNCVTN3a3p6c001eWlud1VSNGRmRXp3ZW9WTWpjMk5nODhHZHJadFk3SkI2akkyWEw3c3gwcmRsY2liUlMzYkVhRVloeVNMX0lvbWRpR2dTRU1EMTU4aEtGOVAtVWJHSUVNajdYMFRyUTVhUnVGazBFTEhLZjl5QVhfOWE0a3RYRk5UTHpxeWI5MXRzSWVVMEtpRU5vaVBnaFE?oc=5",
-    "date": "Tue, 24 Nov 2026 17:33:59 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-34",
@@ -4487,8 +4487,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Transport and Leader of the Government in the House of Commons",
   "sponsorRiding": "Gatineau",
-  "latestActivity": "Concurrence at report stage",
-  "latestActivityDate": "2026-12-01",
+  "latestActivity": "Debate at third reading",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -4696,40 +4696,40 @@
   ],
   "media": [
    {
-    "title": "Indigenous physicians association urges Parliament to reject Bill C-39",
-    "source": "APTN News",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeTlSMHhBbjBNY3FEY0psY2hORFJSbmRKOWxhR2ZFS1ZIU1FqTWRLR3c0blJ4Ul8xd3Rva3FRQ2FTbmdWTWZyaGttY0NaN2kyeUlGMXY5YVBialVLSDIxUXR4cmJvWXpGamFOTnA0ang5MkxRd05iR0ZwbXM3cXM0ZlZVSmJmc1phV2ZIQl9GS0VZV3JfRGgxekRuYWZiaTdGQVlQV3VDZlk1a09MYmc?oc=5",
-    "date": "Wed, 02 Dec 2026 11:07:07 GMT"
+    "title": "Liberal MPs privately lobby Carney government for amendments to C-39 before final vote",
+    "source": "CTV News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXRKN0gwc3Z2ampuMDMyYzdjTUtkMlBzZVJqb2ViSHdOWHk4LXdGcnlFWEZTZTZ5eHRqYi1nNWZVekZ1Y1VSYzEzS1BHWG9tYXE4NkdBeUpUamJocmlwR05XNFcxai1LWlVCdVRDLXVEVmxPNlJYMktoNEdhWDI0UTZQZXd6WDRKUE44ekwxdlk0c29BbG1pbkZudDRFdTRONXpOaHhoaHlaWmM?oc=5",
+    "date": "Thu, 03 Dec 2026 03:23:00 GMT"
    },
    {
-    "title": "Leslie outlines concerns with Bill C-39",
-    "source": "PortageOnline",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RTV9wbGVucUx3dGZnT3M1OXQ2ZjJYQ3dHSTE0ajJlblZZbFZDUDYxMWZ6a1NrVzNhNkk5QzVsVTA5V19MXzRwa1ZIVENQajZDeGw3d3RwUXVMMUhGNkV0aDl4bzRmVnVYUnBENDZLb1doWjhpbGRyVE44c0dvRTA?oc=5",
-    "date": "Wed, 02 Dec 2026 09:05:45 GMT"
+    "title": "Scientists are rallying against Carney’s development push. What is Bill C-39 — and why is it so controversial?",
+    "source": "The Narwhal",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3a0ZYZDRVYXdxTWlRcW1uRS1rb0JRQmQtVTJ5N1ExTXRsMW51bk1tdFV5TmQ5TjNJSmtLLVllN0FDWmRCdU5SNHowYkJKLTgyNHlyTGdkYlpNQldpU1E?oc=5",
+    "date": "Thu, 03 Dec 2026 14:58:06 GMT"
    },
    {
-    "title": "Bill C-39 and activism",
-    "source": "The Review Newspaper",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXNjBUdnpwajZNUURLWHU5ZmcwUnRCY0otYWFQNHdINVBwOWNYSWdsMzE5NDRPdUUxd3JQeHRNQUlIWll4bWJmY3MyYzNZSVgyNWZUQVBFNXJIbnp4VGoweEYwQkR1QQ?oc=5",
-    "date": "Wed, 02 Dec 2026 09:49:35 GMT"
+    "title": "Bloc Québécois Leader Blanchet Speaks Out Against Bill C-39",
+    "source": "CPAC",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOXJBRXQ4TW8taVBRLTc4RC1pd2RUZC0ybmg0cEk1VVE2Skx0S3h3Yzl2NVF1SjBUbHZoQ2NwcFBBdWVDbUEyb3hfbjhLWlFrc3JTX2l1VTFRTU10YkJuSGRzUzV3bmJ2UEx5cWlwZ0xJUEljd2U0N0VPcEU1REM1WmxKenFpcC1UNkx5NE1WY0l1bUptLXowRW80VW5vSHg0SkRHcDBGbE1jV3lhWU0yUURCem9ZR3pLZ0hyUUhza1ExMzh6MERpYVNrWWxFaFZBa2lhbUlQSXV2aUVta2c?oc=5",
+    "date": "Thu, 03 Dec 2026 15:16:14 GMT"
    },
    {
-    "title": "Opinion: What Bill C 39’s loosened environmental regulations could mean for Canadians",
-    "source": "SaskToday.ca",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM25COE03ODNmekQ1c1ZVMnByMnZtc29BNGxvdDdONTdsQ2pSZ2RCakEzMk9EX3VqeVR2TVJUMGlMTlp2UmxmYzJISG9Gckw3by1ZVVVJbEVjbDVKNlBhUWJhQVVxd096SkNMY2c1cW1FMnBHT3hya3FDREtWOXMwc1NoaDlBOXg1VmphWlQ3bW8yWk5zd1V5dFQ0LVE3VWJkUy0xMzhoRVNINGVTbEsxVHcwZUFOVlB0akZBdEpzd2ZFNXM?oc=5",
-    "date": "Wed, 02 Dec 2026 01:30:00 GMT"
+    "title": "Statement: So-Called Climate Plan Cynical Attempt to Distract from Bill C-39",
+    "source": "Environmental Defence",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQWpUS184eGFFNDYxaV9hWkpJUDA5dzBBZmotRC1YcW5IWF9ya3ZORWZPSC1QYnFCQ2lBMXpXNFp2WVRweHhrQUhrclBPT1JibHZwM1ZRTlZwSTJnRjdpOWlZSjVvcHhDSHJ6Y1FJWUtxM2tCeWpydi0xbFRpRHh5SDNrMUJFVkE1TmVnbnpBcUVPVVFkNkFlbWE0QW1NLTFmcGJtQnZidWhqVDlRZUJMQWNwRFMzUF94Y0lj?oc=5",
+    "date": "Thu, 03 Dec 2026 15:04:50 GMT"
    },
    {
-    "title": "Althia Raj: Liberal MPs warned to vote for Building Canada Strong Act or get kicked out of caucus: sources",
-    "source": "Toronto Star",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNR0JYUHlIWi03b2VQNmp6YzRjbTRUYmc2d3ZBNTIzUDNRQmY5VnJNR0k0TlVLNGxrMXRRQWU1ckNkNlVJUlpHblNvdkllbnYyUDhxQ09qcVBhbnBWN3VnbmtJd0hGckFROUtpOTBZT1hXNTF0YzBQRUMxUzdvM2VOM0xpaVdWZTFvbzRHS3k1cGwyUHBPLUF3UXlBNmV6UlI4c0o4NHZpNV9QdFhwMXB1bHA4NFYyOVBORDI0RFpMMTNXWEpGcDc2ZENnc01HNzB2Zk5CaDZHVDJucGxMejNrQU5RTTNCLXVjTm5PMG91QmlYOUJoei1fVnZZSFB2MTdCY2tFZWtOX2hDTU05ckR6QXVWRVZKc3c?oc=5",
-    "date": "Wed, 02 Dec 2026 00:52:20 GMT"
+    "title": "Bill C-39: Liberal MPs told to vote in favour of controversial legislation",
+    "source": "Global News",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQzhOblBhNGZtNmRjb3A5SExuRDZpRU94OE5DUUNISUdCTmhLa2tCVzlWQ1BGT2pRRk5nMFdaeXdZbnZfUnhYZEM1WlBYYjBvOUNrcDJnT3RWZ0gxYl9lQUc4V2t4SG93SXpnQ09pLXJZY3MtNnN5aTk1UnNGOTMtOFJWZTJSZFV2bGh2SzRNbFV4ZjBwXzNLQl8zVnVuZjFtSEFTQzFCNWhTNU9hSDBZ?oc=5",
+    "date": "Thu, 03 Dec 2026 01:08:27 GMT"
    },
    {
-    "title": "What is Bill C-39? Carney's Building Canada Strong Act, explained as MPs near a final vote",
-    "source": "Nacionale",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEl6dHBYemJXTWtzZFgyN2xNYjBzVjV1Sm9oNTJkbzVCRFVxYlVtd2dBdVRQUDVMWEtEdWYwSnJZMWtNMUxmbHBEY2NKcWdtTElaNWctVHJrdmprcktPOHNuNjQ5bkYzaFFtdHkxbG5ldFYxM3NVaXZfcnVXNDM3VllBVlJzN2VobDNiN1lXT2JOVW12SlJ4VDYxRjBrQTBnWnBYVmJpZXRvQlQza1U4?oc=5",
-    "date": "Wed, 02 Dec 2026 03:59:00 GMT"
+    "title": "Global AI Governance, Tensions in Liberal Caucus over Bill C-39 - Scrums",
+    "source": "CPAC",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVDZyV2gya1NON3hRWWU2S1JCN0hGaHJOSnRKVlpCU2t5ckk0WHBqbS1sTGhOWEViUTJsMjFuU2xvV2pwX0ZoX0ZSRmlwUWx0V0FHOHhjZkVEU1pDSHA4NGJQdG4xWm51c3BKdk9TSjNBZVRWRzg2ZFhrSEgtYm5XX1VsR0NWTjgtbDZscDV0czVaZXpBRmM1ckpoLXZWdDFfbFg1Nm1ac2wyV1VKVElXS2xyc2tTS0JST1llYnVsbVdZR0duMXBlMmJ6a0dCSlFRRVAw?oc=5",
+    "date": "Thu, 03 Dec 2026 00:16:06 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
@@ -4739,7 +4739,7 @@
   "id": "C-40",
   "title": "Strengthening Canada's Defence Sector Act",
   "longTitle": "An Act respecting production, procurement and investment in relation to national defence and national security",
-  "status": "At consideration in committee in the House of Commons",
+  "status": "At report stage in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -4749,14 +4749,14 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant",
   "sponsorRiding": "Louis-Hébert",
-  "latestActivity": "Pre-study of House bill",
-  "latestActivityDate": "2026-11-25",
-  "latestActivityChamber": "Senate",
+  "latestActivity": "Committee report presented",
+  "latestActivityDate": "2026-12-02",
+  "latestActivityChamber": "House of Commons",
   "committee": {
-   "acronym": "SECD",
-   "name": "Standing Senate Committee on National Security, Defence and Veterans Affairs",
+   "acronym": "NDDN",
+   "name": "Standing Committee on National Defence",
    "chamber": "House of Commons",
-   "url": "https://www.ourcommons.ca/committees/en/SECD"
+   "url": "https://www.ourcommons.ca/committees/en/NDDN"
   },
   "stages": [
    {
@@ -4836,7 +4836,7 @@
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-40",
-  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-40/first-reading"
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-40/as-amended-by-committee"
  },
  {
   "id": "C-41",
@@ -5061,7 +5061,7 @@
   "sponsorTitle": "Minister of Finance and National Revenue",
   "sponsorRiding": "Saint-Maurice—Champlain",
   "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-12-01",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -8289,7 +8289,7 @@
   "sponsorTitle": null,
   "sponsorRiding": "Cowichan—Malahat—Langford",
   "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-12-01",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -8731,7 +8731,7 @@
   "id": "C-241",
   "title": "National Strategy on Flood and Drought Forecasting Act",
   "longTitle": "An Act to establish a national strategy respecting flood and drought forecasting",
-  "status": "At second reading in the Senate",
+  "status": "At consideration in committee in the Senate",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -8741,10 +8741,15 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Terrebonne",
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-11-19",
+  "latestActivity": "Referral to committee",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "Senate",
-  "committee": null,
+  "committee": {
+   "acronym": "ENEV",
+   "name": "Standing Senate Committee on Energy, the Environment and Natural Resources",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/ENEV"
+  },
   "stages": [
    {
     "key": "houseFirstReading",
@@ -8769,7 +8774,7 @@
    {
     "key": "senateSecondReading",
     "label": "Second reading (Senate)",
-    "date": null
+    "date": "2026-12-02"
    },
    {
     "key": "senateThirdReading",
@@ -9878,7 +9883,7 @@
   "id": "C-255",
   "title": "An Act to amend the Criminal Code (mischief — religious property)",
   "longTitle": "An Act to amend the Criminal Code (mischief — religious property)",
-  "status": "At second reading in the House of Commons",
+  "status": "Bill defeated",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -9888,8 +9893,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Carlton Trail—Eagle Creek",
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-11-26",
+  "latestActivity": "Bill defeated at second reading",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -9929,8 +9934,44 @@
     "date": null
    }
   ],
-  "partyPositions": null,
-  "votes": [],
+  "partyPositions": {
+   "parties": {
+    "Conservative": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "Liberal": {
+     "vote": "No",
+     "disagreement": 0.0
+    },
+    "Bloc": {
+     "vote": "No",
+     "disagreement": 0.0
+    },
+    "NDP": {
+     "vote": "No",
+     "disagreement": 0.0
+    },
+    "Green": {
+     "vote": "No",
+     "disagreement": 0.0
+    }
+   },
+   "basedOn": "2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief — religious property)",
+   "voteDate": "2026-12-02",
+   "voteResult": "Failed",
+   "voteUrl": "https://openparliament.ca/votes/45-1/233/"
+  },
+  "votes": [
+   {
+    "number": 233,
+    "date": "2026-12-02",
+    "description": "2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief — religious property)",
+    "result": "Failed",
+    "yea": 129,
+    "nay": 194
+   }
+  ],
   "media": [],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-255",
   "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-255/first-reading"
@@ -10249,7 +10290,7 @@
   "id": "C-261",
   "title": "An Act to amend the Old Age Security Act (amount of full pension)",
   "longTitle": "An Act to amend the Old Age Security Act (amount of full pension)",
-  "status": "At second reading in the House of Commons",
+  "status": "Bill defeated",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -10259,8 +10300,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Vallée-du-Haut-Saint-Laurent",
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-11-25",
+  "latestActivity": "Bill defeated at second reading",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -10300,9 +10341,52 @@
     "date": null
    }
   ],
-  "partyPositions": null,
-  "votes": [],
-  "media": [],
+  "partyPositions": {
+   "parties": {
+    "Conservative": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "Liberal": {
+     "vote": "No",
+     "disagreement": 0.0
+    },
+    "Bloc": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "NDP": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "Green": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    }
+   },
+   "basedOn": "2nd reading of Bill C-261, An Act to amend the Old Age Security Act (amount of full pension)",
+   "voteDate": "2026-12-02",
+   "voteResult": "Failed",
+   "voteUrl": "https://openparliament.ca/votes/45-1/232/"
+  },
+  "votes": [
+   {
+    "number": 232,
+    "date": "2026-12-02",
+    "description": "2nd reading of Bill C-261, An Act to amend the Old Age Security Act (amount of full pension)",
+    "result": "Failed",
+    "yea": 146,
+    "nay": 164
+   }
+  ],
+  "media": [
+   {
+    "title": "Blanchet Urges PM Carney to Send Bill C-261 to Committee - Headline Politics",
+    "source": "CPAC",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWC1kYXc0ZTdJcThmUE85T0ZOcmozT2pHckxRQzlHVkVoLWd1ZDZnNVVtdXU0T1JYcHNHTFB4emNjRGdPSVo0MGNzX3E0TXlzcFhMUEU2Y2MzWElxd3QteHFTMGViUnowU2dOUG9QcTNsNVE1Q1Iya2hRV3g5MXE5V21CWDk3M1NEdUREdWhDWG1pVVZwMGNWVXMxYndnQ0tROEJSVl95SmhMUXdwdXVwaHBPejJLaGFpZmRYR0M3Y0I1M2FTSmc1bFZHQmg2TnY4ZVBrX3hXVURkUQ?oc=5",
+    "date": "Wed, 02 Dec 2026 22:50:04 GMT"
+   }
+  ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-261",
   "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-261/first-reading"
  },
@@ -10831,7 +10915,7 @@
   "id": "C-268",
   "title": "Spectrum Policy Framework for Canada Act",
   "longTitle": "An Act respecting the Spectrum Policy Framework for Canada",
-  "status": "At third reading in the House of Commons",
+  "status": "House of Commons bill awaiting first reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -10841,8 +10925,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Compton—Stanstead",
-  "latestActivity": "Debate at third reading",
-  "latestActivityDate": "2026-11-27",
+  "latestActivity": "Third reading",
+  "latestActivityDate": "2026-12-02",
   "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
@@ -10859,7 +10943,7 @@
    {
     "key": "houseThirdReading",
     "label": "Third reading (House)",
-    "date": null
+    "date": "2026-12-02"
    },
    {
     "key": "senateFirstReading",
@@ -10882,11 +10966,54 @@
     "date": null
    }
   ],
-  "partyPositions": null,
-  "votes": [],
-  "media": [],
+  "partyPositions": {
+   "parties": {
+    "Conservative": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "Liberal": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "Bloc": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "NDP": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    },
+    "Green": {
+     "vote": "Yes",
+     "disagreement": 0.0
+    }
+   },
+   "basedOn": "3rd reading and adoption of Bill C-268, An Act respecting the Spectrum Policy Framework for Canada",
+   "voteDate": "2026-12-02",
+   "voteResult": "Passed",
+   "voteUrl": "https://openparliament.ca/votes/45-1/234/"
+  },
+  "votes": [
+   {
+    "number": 234,
+    "date": "2026-12-02",
+    "description": "3rd reading and adoption of Bill C-268, An Act respecting the Spectrum Policy Framework for Canada",
+    "result": "Passed",
+    "yea": 322,
+    "nay": 0
+   }
+  ],
+  "media": [
+   {
+    "title": "Bill C-268 on rural cell coverage reaches committee as Martinville dead zones persist",
+    "source": "The Pulse of the Eastern Townships",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xV3dBUkh6Vzd2bmd0RFpiUFZiNGE4b1VZSmhTZWJtOXB1MlN6WGdxSDFmTTdCa3F1TTRHT1NQRmpYWUxnaXdQcHJrZkhWWU5zTWNNRl9wTmU2WnhxT2pZYk1MUW1EWkd0M2J6MGpoODdoLTVJeWZz?oc=5",
+    "date": "Sat, 26 Sep 2026 07:00:00 GMT"
+   }
+  ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-268",
-  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-268/first-reading"
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-268/as-passed-by-the-house-of-commons"
  },
  {
   "id": "C-269",
@@ -12816,6 +12943,67 @@
   "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-299/first-reading"
  },
  {
+  "id": "C-300",
+  "title": "An Act to amend the Department of Employment and Social Development Act",
+  "longTitle": "An Act to amend the Department of Employment and Social Development Act",
+  "status": "Outside the Order of Precedence",
+  "receivedRoyalAssent": false,
+  "type": "Private Member’s Bill",
+  "originatingChamber": "House of Commons",
+  "category": "Labour",
+  "sponsor": "Michael Coteau",
+  "sponsorParty": "Liberal",
+  "sponsorRole": "Member of Parliament",
+  "sponsorTitle": null,
+  "sponsorRiding": "Scarborough—Woburn",
+  "latestActivity": "Introduction and first reading",
+  "latestActivityDate": "2026-12-02",
+  "latestActivityChamber": "House of Commons",
+  "committee": null,
+  "stages": [
+   {
+    "key": "houseFirstReading",
+    "label": "First reading (House)",
+    "date": "2026-12-02"
+   },
+   {
+    "key": "houseSecondReading",
+    "label": "Second reading (House)",
+    "date": null
+   },
+   {
+    "key": "houseThirdReading",
+    "label": "Third reading (House)",
+    "date": null
+   },
+   {
+    "key": "senateFirstReading",
+    "label": "First reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "senateSecondReading",
+    "label": "Second reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "senateThirdReading",
+    "label": "Third reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "royalAssent",
+    "label": "Royal Assent",
+    "date": null
+   }
+  ],
+  "partyPositions": null,
+  "votes": [],
+  "media": [],
+  "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-300",
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-300/first-reading"
+ },
+ {
   "id": "S-201",
   "title": "National Framework on Sickle Cell Disease Act",
   "longTitle": "An Act respecting a national framework on sickle cell disease",
@@ -13591,6 +13779,12 @@
   ],
   "media": [
    {
+    "title": "Bill S-211 Passes Report Stage, Third Reading Debate Begins",
+    "source": "RG.org",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmNBd2VTZ01kVkJIVXNoS1huMDBpakpTUzB2bTV4c2dJS2N0dUM0NG82a3pfV3Nocnc1MlZTTXpkWVdRZmduLUkxRFFFdTVGTFRLLUVmUWtadkJTOGNXTHpEWm52UGY0cnNmWmljMG5IT0pBc2JsbUJTUkVTNVJQQU9sa3ZORU9Fc2IxYXVTX3pUZTM2QVpwaGFkOWljdmdl?oc=5",
+    "date": "Wed, 02 Dec 2026 20:15:06 GMT"
+   },
+   {
     "title": "Bill S-211 Advances to Regulate Sports Betting Ads in Canada",
     "source": "Bonus.com",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMlBwMkJEVExTVHFaUVNCX2ktb3Z5eEJtWHlKR0dyMTB6MHVRZzNXUnVYRUZSMGFxamI5Y0dlRWdjZTFtekt6VzUtZnZFTWJHVUNmdzYzNGY3Wm4yQTV4UTJJNTRMZkg5QXBsV3ZnYWFOS2tBVy1zNFpDa3gzbFhnRA?oc=5",
@@ -13619,12 +13813,6 @@
     "source": "RG.org",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXN3WUEzOFZ2ZjZhNEhaTnp6TVNJOEV3b2RPTFJSSXd6RkZlQVQ5VjJwRU95TTM0VmFfWl9jWU55WE9LWVlmdWlOR2wxWXpnMjIzWU5QUmpWWkRpenNkc1VCT25MeFYxa2FXdGIwNEdfandiYmNjOWNWcEU3cndjVGtJV29YdGhwRGNaUGw5ZHQ4WUc2YWtrMTZveGNjZw?oc=5",
     "date": "Thu, 05 Nov 2026 14:53:26 GMT"
-   },
-   {
-    "title": "MPs Study Bill S-211 to Curb Sports Betting Ads in Canada",
-    "source": "Casino.com",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWC1KaUtZWmZnWlJ4RnlRTHZERDVMSThRRDBnc2ZtUF9MSnFBenpsaEVFcmJLa3p5S0MxUFRUVHZSSWlvWThfREZtYkxZeG9mVTBWZGFHU1B2RTZaYVhXcEFvVW0wOGVCWGNVY1RUR1B5YnNoNWhISlVEbHAtZEc4Y0IwcDVjazd3UnA2OUVDaGk2VzZRZC1CbzlzNA?oc=5",
-    "date": "Wed, 04 Nov 2026 08:37:01 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-211",
@@ -15811,7 +15999,7 @@
   "id": "S-246",
   "title": "Wartime Service Recognition Act",
   "longTitle": "An Act respecting the recognition of wartime service",
-  "status": "At report stage in the House of Commons",
+  "status": "Awaiting royal assent",
   "receivedRoyalAssent": false,
   "type": "Senate Public Bill",
   "originatingChamber": "Senate",
@@ -15821,15 +16009,10 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Committee report presented",
-  "latestActivityDate": "2026-11-27",
-  "latestActivityChamber": "House of Commons",
-  "committee": {
-   "acronym": "NDDN",
-   "name": "Standing Committee on National Defence",
-   "chamber": "House of Commons",
-   "url": "https://www.ourcommons.ca/committees/en/NDDN"
-  },
+  "latestActivity": "Concurrence in the motion respecting House of Commons Amendments",
+  "latestActivityDate": "2026-12-02",
+  "latestActivityChamber": "Senate",
+  "committee": null,
   "stages": [
    {
     "key": "senateFirstReading",
@@ -15859,7 +16042,7 @@
    {
     "key": "houseThirdReading",
     "label": "Third reading (House)",
-    "date": null
+    "date": "2026-12-02"
    },
    {
     "key": "royalAssent",
@@ -16370,6 +16553,67 @@
   "media": [],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-254",
   "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/s-254/first-reading"
+ },
+ {
+  "id": "S-255",
+  "title": "Service Dogs for Veterans Act",
+  "longTitle": "An Act to amend the Veterans Well-being Act",
+  "status": "At second reading in the Senate",
+  "receivedRoyalAssent": false,
+  "type": "Senate Public Bill",
+  "originatingChamber": "Senate",
+  "category": "Defence",
+  "sponsor": "Hon. Leo Housakos",
+  "sponsorParty": "Conservative",
+  "sponsorRole": "Senator",
+  "sponsorTitle": null,
+  "sponsorRiding": null,
+  "latestActivity": "Introduction and first reading",
+  "latestActivityDate": "2026-12-02",
+  "latestActivityChamber": "Senate",
+  "committee": null,
+  "stages": [
+   {
+    "key": "senateFirstReading",
+    "label": "First reading (Senate)",
+    "date": "2026-12-01"
+   },
+   {
+    "key": "senateSecondReading",
+    "label": "Second reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "senateThirdReading",
+    "label": "Third reading (Senate)",
+    "date": null
+   },
+   {
+    "key": "houseFirstReading",
+    "label": "First reading (House)",
+    "date": null
+   },
+   {
+    "key": "houseSecondReading",
+    "label": "Second reading (House)",
+    "date": null
+   },
+   {
+    "key": "houseThirdReading",
+    "label": "Third reading (House)",
+    "date": null
+   },
+   {
+    "key": "royalAssent",
+    "label": "Royal Assent",
+    "date": null
+   }
+  ],
+  "partyPositions": null,
+  "votes": [],
+  "media": [],
+  "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-255",
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/s-255/first-reading"
  },
  {
   "id": "S-1001",
