@@ -18,17 +18,17 @@
   ],
   "coverage": [
    {
+    "videoId": "mbszt1IK2tI",
+    "title": "India's Modi to visit Carney in Canada, but what will be on the agenda?",
+    "date": "2026-12-06T04:00:33+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/mbszt1IK2tI/hqdefault.jpg",
+    "channel": "Global News"
+   },
+   {
     "videoId": "Rj0-mgkgScw",
     "title": "3 byelections are coming. Will Mark Carney’s popularity in Quebec wipe the NDP off the map?",
     "date": "2026-12-05T13:04:37+00:00",
     "thumbnail": "https://i3.ytimg.com/vi/Rj0-mgkgScw/hqdefault.jpg",
-    "channel": "CBC News"
-   },
-   {
-    "videoId": "jMptFqV64sw",
-    "title": "Did the Carney Liberals exhaust their political capital on C-39? | Power & Politics",
-    "date": "2026-12-05T00:33:08+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/jMptFqV64sw/hqdefault.jpg",
     "channel": "CBC News"
    },
    {
@@ -42,6 +42,13 @@
  },
  "opposition": {
   "own": [
+   {
+    "videoId": "yz_NmSnOaUM",
+    "title": "ONLY voting Conservative on Monday will bring down crime, cost of living, and immigration.",
+    "date": "2026-12-06T15:13:14+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/yz_NmSnOaUM/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
    {
     "videoId": "bYHuxx2mQVU",
     "title": "Fix it so young Canadians can afford homes again.",
@@ -62,16 +69,23 @@
     "date": "2026-12-05T15:26:08+00:00",
     "thumbnail": "https://i2.ytimg.com/vi/AknJzYja3lQ/hqdefault.jpg",
     "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "2PhJjf9XSMI",
-    "title": "Richer, safer, and more prosperous together, with tariff-free trade.",
-    "date": "2026-12-04T14:58:52+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/2PhJjf9XSMI/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
    }
   ],
   "coverage": [
+   {
+    "videoId": "qEWwGAFtLYk",
+    "title": "Ontario riding tests Poilievre on Monday",
+    "date": "2026-12-06T19:28:34+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/qEWwGAFtLYk/hqdefault.jpg",
+    "channel": "CTV News"
+   },
+   {
+    "videoId": "FmlDnbUNMw4",
+    "title": "Ontario riding tests Poilievre on Monday",
+    "date": "2026-12-06T19:13:43+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/FmlDnbUNMw4/hqdefault.jpg",
+    "channel": "CTV News"
+   },
    {
     "videoId": "VF2pcHALi5A",
     "title": "Pierre Poilievre promotes tariff-free trade in Washington – December 4, 2026",

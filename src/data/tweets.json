@@ -1,6 +1,71 @@
 {
   "liberal_party": [
     {
+      "id": "2129637698843660347",
+      "content": "RT @timhodgsonmt: Scarborough North, Election Day is Monday! Get out there and vote for @JamesLi_SN 🇨🇦\n\n//\n\nScarborough North, c'est lundi le jour du scrutin ! Allez voter pour @JamesLi_SN 🇨🇦 https://t.co/v6M87xoJC9",
+      "date": "2026-12-06T18:02:48.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 374,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 21
+      }
+    },
+    {
+      "id": "2129637414641766643",
+      "content": "RT @AnitaAnandMP: For decades, Joy O’Donnell has helped families in Brantford—Brant South plan for their futures. As president of the local chamber of commerce, she brought that same commitment to the small businesses creating jobs in her community.\n\nTeam Oakville spent today knocking on doors to https://t.co/PMdZxCi58b",
+      "date": "2026-12-06T18:01:41.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 320,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 63
+      }
+    },
+    {
+      "id": "2129637353732108724",
+      "content": "RT @maggiechidvn: It was great to be knocking on doors with my good friend @rechievaldez and a dedicated team of volunteers from @UTMLiberals for our terrific Liberal candidate @JamesLi_SN in Scarborough—North. https://t.co/DBVviHdznZ",
+      "date": "2026-12-06T18:01:26.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 347,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 14
+      }
+    },
+    {
+      "id": "2129600323140665368",
+      "content": "Today, we remember the 14 women who were killed at Polytechnique Montréal on this day in 1989.\n\nAs we continue the important work to end gender-based violence, we honour their memory. https://t.co/GU88kZQApY",
+      "date": "2026-12-06T15:34:17.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3160,
+        "like_count": 88,
+        "quote_count": 3,
+        "reply_count": 62,
+        "retweet_count": 22
+      }
+    },
+    {
+      "id": "2129397847774928914",
+      "content": "RT @MarkJCarney: Brantford—Brant South needs a voice in Ottawa who knows her community and is focused on making it stronger, more secure, and more affordable. That person is Joy O’Donnell.\n\nOn Monday, vote for a stronger Brantford—Brant South. Vote Liberal. Vote Joy O’Donnell. https://t.co/cU9CONDdpB",
+      "date": "2026-12-06T02:09:43.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 282,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 178
+      }
+    },
+    {
       "id": "2129279224850829751",
       "content": "Throughout his career, Guy Cormier championed greater economic opportunities and sustainable growth for people across Québec and Canada.\n\nNow, he’s ready to join Mark Carney’s Liberal team to build a stronger, more prosperous, and more resilient future for all. https://t.co/99wdnqBp2F",
       "date": "2026-12-05T18:18:21.000Z",
@@ -64,74 +129,48 @@
         "reply_count": 0,
         "retweet_count": 341
       }
-    },
-    {
-      "id": "2128519534021894410",
-      "content": "Our plan is working, and we’ll keep building on our progress to create new opportunities for businesses, good jobs for Canadians, and a stronger economy for all. https://t.co/Ik4OzFkfnJ",
-      "date": "2026-12-03T15:59:37.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 3381,
-        "like_count": 65,
-        "quote_count": 4,
-        "reply_count": 172,
-        "retweet_count": 25
-      }
-    },
-    {
-      "id": "2128172553646796889",
-      "content": "RT @timhodgsonmt: Backed by a $64M federal loan guarantee, the Tla'amin Nation now owns the Stillwater Forest Operation on B.C.'s Sunshine Coast — including the licence to manage, replant and harvest 154,000 hectares of forest on their own territory territory.\n What does this mean for the Nation? https://t.co/59qjDSIsuF",
-      "date": "2026-12-02T17:00:50.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 462,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 46
-      }
-    },
-    {
-      "id": "2128172544226439439",
-      "content": "RT @MarkJCarney: We’re building big, and we need more workers in the skilled trades to get it done.\n\nThat’s why we’re providing a $5,000 completion bonus when you become Red Seal certified. Helping more Canadians jump-start their career. https://t.co/JZFzTWXU8r",
-      "date": "2026-12-02T17:00:48.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 227,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 172
-      }
-    },
-    {
-      "id": "2127937138633412817",
-      "content": "RT @MarkJCarney: Joy O'Donnell has spent her career giving back to her community. She cares about the families and businesses in Brantford—Brant South and she’s stepping up to serve them.\n\nOn December 7, vote Joy O'Donnell. Vote Liberal. Vote for a stronger Canada for all. https://t.co/vb2VUsQ8BK",
-      "date": "2026-12-02T01:25:23.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 231,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 83
-      }
-    },
-    {
-      "id": "2127847101849846190",
-      "content": "RT @MarkJCarney: The Building Canada Strong Act will make our economy stronger, more independent, and more resilient.\n\nIt will provide a one-year timeline for project reviews.\n\nIt will modernise ports, so goods can get to market more reliably.\n\nIt will create Regions of National Interest to",
-      "date": "2026-12-01T19:27:37.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 256,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 144
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2129636816324042914",
+      "content": "RT @PierrePoilievre: If you want to send $500 million of Canadian tax money to Brazil, vote Liberal.\n\nIf you want the money back in your pocket, vote Conservative.",
+      "date": "2026-12-06T17:59:18.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 152,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 886
+      }
+    },
+    {
+      "id": "2129589908104757398",
+      "content": "RT @PierrePoilievre: ONLY voting Conservative on Monday will bring down crime, cost of living, and immigration. https://t.co/L7IXn3AMUG",
+      "date": "2026-12-06T14:52:54.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 168,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 547
+      }
+    },
+    {
+      "id": "2129320343059955893",
+      "content": "RT @PierrePoilievre: Too much uncontrolled immigration. Too much red tape. Too much money printing. \n\nFix it so young Canadians like Tristan can afford homes again: https://t.co/9sMFiGdVNV https://t.co/OJaxe7Ddhn",
+      "date": "2026-12-05T21:01:45.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 206,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 513
+      }
+    },
     {
       "id": "2129241830126432710",
       "content": "RT @PierrePoilievre: If you bought it, a truck brought it.\n\nHere’s how Step 2 of our Economic Action Plan will lower costs and save you money: https://t.co/IZIYjdweaf https://t.co/tZwehTIrCg",
@@ -222,48 +261,35 @@
         "reply_count": 0,
         "retweet_count": 86
       }
-    },
-    {
-      "id": "2128581000871481764",
-      "content": "RT @PierrePoilievre: “Tell everyone back home that I love Canada,” Senator Fetterman told us.\n\nCanada and Pennsylvania share deep economic ties in steel, manufacturing, and energy.\n\nMet with Senator @SenFettermanPA to advocate for tariff-free trade that protects Canadian and American manufacturing https://t.co/PDSyruPd5h",
-      "date": "2026-12-03T20:03:52.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 198,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 583
-      }
-    },
-    {
-      "id": "2128578023687410067",
-      "content": "Under Carney’s Liberals, hardworking Canadians are relying on food banks because they cannot afford groceries.\n\nIf Mark Carney were graded on grocery prices, he’d get an F: https://t.co/nPjSlfGwXe https://t.co/my6IG6ewCe",
-      "date": "2026-12-03T19:52:02.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3122,
-        "like_count": 131,
-        "quote_count": 3,
-        "reply_count": 31,
-        "retweet_count": 51
-      }
-    },
-    {
-      "id": "2128571251857801320",
-      "content": "RT @PierrePoilievre: Affordable, abundant energy.\n\nStronger militaries. \n\nProtecting our Western way of life. \n\nGreat to join former Australian Prime Minister @HonTonyAbbott  at the @idualliance in Washington today. https://t.co/IbbEjJDks3",
-      "date": "2026-12-03T19:25:08.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 212,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 114
-      }
     }
   ],
   "NDP": [
+    {
+      "id": "2129627660276138306",
+      "content": "RT @avilewis: This morning in Montreal, I laid flowers to mourn the 14 women who were murdered at École Polytechnique.\n\nIt has been 37 years, but I remember that day with searing clarity. It changed me, as it changed so many.\n\nToday, feminism is still under attack. Violence against women is https://t.co/RYVWIHSMz6",
+      "date": "2026-12-06T17:22:55.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 81,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 55
+      }
+    },
+    {
+      "id": "2129627648838221944",
+      "content": "RT @avilewis: Ce matin, à Montréal, j’ai déposé 14 roses blanches pour rendre hommage aux 14 femmes tuées à l’École polytechnique.\n\nMême si cette tragédie s’est produite il y a 37 ans, mes souvenirs en sont toujours clairs et vifs. Elle m’a changé, comme elle a changé beaucoup d’entre nous. https://t.co/nF9XSL3ow8",
+      "date": "2026-12-06T17:22:52.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 68,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 17
+      }
+    },
     {
       "id": "2128982859226685860",
       "content": "RT @avilewis: Dans quel type de pays voulons-nous vivre? Un pays dirigé comme une entreprise au profit des plus fortunés, ou comme une démocratie au service des gens?\n\nHeureusement, ce sont les Canadiens et les Canadiennes qui auront le dernier mot. Si vous votez le 7 décembre, envoyez un https://t.co/UgMez9J6XA",
@@ -367,35 +393,22 @@
         "reply_count": 0,
         "retweet_count": 313
       }
-    },
-    {
-      "id": "2128640330828529812",
-      "content": "RT @sarobertson_: Avi Lewis: \"It emerged last night from some members of the Liberal caucus that they voted for this bill despite pleas from their own children to oppose it.\" https://t.co/Ugj2pISjhx",
-      "date": "2026-12-03T23:59:37.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 94,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 246
-      }
-    },
-    {
-      "id": "2128605375368995175",
-      "content": "Le projet de loi C-39 a été adopté à la Chambre des communes, mais notre combat est loin d'être terminé.\n\nDemain, il sera étudié au Sénat, puis le combat se poursuivra devant les tribunaux, sur le terrain et dans la rue.\n\nJoignez-vous à nous pour une Journée nationale d'action à https://t.co/1HkzbC6bRp",
-      "date": "2026-12-03T21:40:43.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 763,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      }
     }
   ],
   "BlocQuebecois": [
+    {
+      "id": "2129561500939620793",
+      "content": "Nous ne les oublierons jamais. \n\nGeneviève Bergeron\nHélène Colgan\nNathalie Croteau\nBarbara Daigneault\nAnne-Marie Edward\nMaud Haviernick\nBarbara Klucznik-Widajewicz\nMaryse Laganière\nMaryse Leclair\nAnne-Marie Lemay\nSonia Pelletier\nMichèle Richard\nAnnie St-Arneault\nAnnie Turcotte https://t.co/Z82G5IDkao",
+      "date": "2026-12-06T13:00:01.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 724,
+        "like_count": 35,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 10
+      }
+    },
     {
       "id": "2128901723942961375",
       "content": "Le plan climatique annoncé hier par les libéraux n’est qu’un écran de fumée. Le gouvernement Carney tente une diversion pour mieux faire passer la dérive pro-pétrole de C-39. Personne n’est dupe. https://t.co/EaNkuAI7gT",
@@ -512,22 +525,22 @@
         "reply_count": 2,
         "retweet_count": 9
       }
-    },
-    {
-      "id": "2127867618417848701",
-      "content": "La ministre de l'Environnement a dépensé près de 183 000 $ sur Meta pour faire croire que l’exploitation du gaz naturel est une mesure écologique. C'est simple : les libéraux nous mentent. https://t.co/CAoEynGOen",
-      "date": "2026-12-01T20:49:08.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 611,
-        "like_count": 30,
-        "quote_count": 1,
-        "reply_count": 3,
-        "retweet_count": 17
-      }
     }
   ],
   "CanadianGreens": [
+    {
+      "id": "2129591710141530190",
+      "content": "Today, on on the 37th anniversary of the École Polytechnique massacre, Elizabeth May speaks the House of Commons to remember and mourn the women whose lives were taken, and to call for action to end violence against women. https://t.co/uhDj8lEGWo",
+      "date": "2026-12-06T15:00:04.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 509,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      }
+    },
     {
       "id": "2128976140853182805",
       "content": "The passage of Bill C-39 through the House of Commons is devastating, but the fight is far from over. The bill now moves to the Senate, where it can still be amended or defeated.\n\nTogether, we'll keep fighting. #StopBillC39 https://t.co/VcA83vROHu",
@@ -644,22 +657,22 @@
         "reply_count": 2,
         "retweet_count": 11
       }
-    },
-    {
-      "id": "2125233010312347978",
-      "content": "It's time to meet your Green candidates in the upcoming by-elections!\n\nOur Green candidates are ready to fight for real change: making life more affordable, building a clean, thriving economy, and creating a just Canada for everyone.\n\nIf you want change, #VoteForIt! https://t.co/rmtDjS0xIq",
-      "date": "2026-11-24T14:20:09.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 427,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      }
     }
   ],
   "OurCommons": [
+    {
+      "id": "2129621979850285426",
+      "content": "We honour their memory.\n\nGeneviève Bergeron\nHélène Colgan\nNathalie Croteau\nBarbara Daigneault\nAnne-Marie Edward\nMaud Haviernick\nBarbara Klucznik-Widajewicz\nMaryse Laganière\nMaryse Leclair\nAnne-Marie Lemay\nSonia Pelletier\nMichèle Richard\nAnnie St-Arneault\nAnnie Turcotte https://t.co/2H2vst0qhb",
+      "date": "2026-12-06T17:00:21.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1035,
+        "like_count": 82,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 21
+      }
+    },
     {
       "id": "2128855222978224465",
       "content": "2/2 This is the new portrait of Speaker Anthony Rota. One fascinating detail is the silver colour headset, representing the first hybrid Parliament that took place during the COVID-19 pandemic, under his speakership.\n\nTo learn more about the portrait: https://t.co/TdLn8Ca9sd https://t.co/JafR0OLppR",
@@ -776,22 +789,61 @@
         "reply_count": 3,
         "retweet_count": 1
       }
-    },
-    {
-      "id": "2125592925530632501",
-      "content": "Today is the International Day for the Elimination of Violence Against Women, marking the start of the 16 Days of Activism Against Gender-Based Violence.\n\nLearn more about the campaign and ways to take action: https://t.co/Bn4w91bYeb https://t.co/Ws8xkOTH4G",
-      "date": "2026-11-25T14:10:19.000Z",
-      "metrics": {
-        "bookmark_count": 7,
-        "impression_count": 2157,
-        "like_count": 54,
-        "quote_count": 9,
-        "reply_count": 25,
-        "retweet_count": 26
-      }
     }
   ],
   "MarkJCarney": [
+    {
+      "id": "2129594924857246142",
+      "content": "Il y a 37 ans aujourd’hui, 14 femmes ont été assassinées à Polytechnique Montréal dans un acte odieux de haine et de misogynie.\n\nL’année dernière, près de 150 femmes et jeunes filles ont été tuées au Canada en raison de la violence fondée sur le genre. Pour mettre fin à cette https://t.co/N3x0q4Zn0y",
+      "date": "2026-12-06T15:12:50.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 27195,
+        "like_count": 519,
+        "quote_count": 16,
+        "reply_count": 246,
+        "retweet_count": 118
+      }
+    },
+    {
+      "id": "2129594344520782081",
+      "content": "Thirty-seven years ago today, 14 women were murdered at Polytechnique Montréal in an abhorrent act of hatred and misogyny.\n\nLast year, nearly 150 women and girls in Canada were killed by gender-based violence. Ending this violence will take more than laws and investments.\n\nIt https://t.co/gAQfHjDjTj",
+      "date": "2026-12-06T15:10:32.000Z",
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 39520,
+        "like_count": 1239,
+        "quote_count": 34,
+        "reply_count": 280,
+        "retweet_count": 296
+      }
+    },
+    {
+      "id": "2129350677746888937",
+      "content": "Brantford—Brant South needs a voice in Ottawa who knows her community and is focused on making it stronger, more secure, and more affordable. That person is Joy O’Donnell.\n\nOn Monday, vote for a stronger Brantford—Brant South. Vote Liberal. Vote Joy O’Donnell. https://t.co/cU9CONDdpB",
+      "date": "2026-12-05T23:02:17.000Z",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 34497,
+        "like_count": 668,
+        "quote_count": 14,
+        "reply_count": 496,
+        "retweet_count": 178
+      }
+    },
+    {
+      "id": "2129350582510989816",
+      "content": "Brantford–Brant-Sud a besoin d’une personne qui connaît bien sa communauté et qui s’engage à la rendre plus forte, plus sûre et plus abordable. Joy O’Donnell est cette personne et saura porter la voix de sa communauté à Ottawa.\n\nLundi, votez pour un Brantford–Brant-Sud plus fort. https://t.co/uCth6tJ4E2",
+      "date": "2026-12-05T23:01:54.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 22928,
+        "like_count": 398,
+        "quote_count": 6,
+        "reply_count": 181,
+        "retweet_count": 90
+      }
+    },
     {
       "id": "2129280181508657175",
       "content": "Our Net-Zero Action Agenda: Doubling our grid with huge investments in clean electricity. Doubling the share of electricity we use. Doubling the energy efficiency of our economy and more.\n\nWatch the new edition of Forward Guidance: https://t.co/i2ISZC77sp https://t.co/78H39JFNPu",
@@ -869,61 +921,74 @@
         "reply_count": 107,
         "retweet_count": 55
       }
-    },
-    {
-      "id": "2128963922695016941",
-      "content": "The Building Canada Strong Act is among the most consequential pieces of economic legislation in a generation, built for the decades of work ahead. https://t.co/ID8xfhcWa5",
-      "date": "2026-12-04T21:25:28.000Z",
-      "metrics": {
-        "bookmark_count": 16,
-        "impression_count": 41961,
-        "like_count": 863,
-        "quote_count": 41,
-        "reply_count": 493,
-        "retweet_count": 174
-      }
-    },
-    {
-      "id": "2128963058949034280",
-      "content": "La Loi visant à bâtir un Canada fort est l’une des lois économiques les plus importantes de notre génération. Elle a été conçue pour les grands chantiers des prochaines décennies. https://t.co/155KSfDTAY",
-      "date": "2026-12-04T21:22:02.000Z",
-      "metrics": {
-        "bookmark_count": 7,
-        "impression_count": 23408,
-        "like_count": 309,
-        "quote_count": 8,
-        "reply_count": 128,
-        "retweet_count": 64
-      }
-    },
-    {
-      "id": "2128927747506307278",
-      "content": "Canada has a new climate action agenda — a pragmatic plan to build a sustainable, prosperous economy. A plan that will work in the world as it is now.\n\nWatch the new edition of Forward Guidance: https://t.co/i2ISZC6zCR https://t.co/pW8qeJAjH2",
-      "date": "2026-12-04T19:01:43.000Z",
-      "metrics": {
-        "bookmark_count": 15,
-        "impression_count": 31329,
-        "like_count": 258,
-        "quote_count": 20,
-        "reply_count": 294,
-        "retweet_count": 58
-      }
-    },
-    {
-      "id": "2128927726484807772",
-      "content": "Le Canada a adopté un nouveau programme d’action climatique. Un plan pragmatique pour bâtir une économie durable et prospère. Un plan adapté aux réalités du monde d’aujourd’hui.\n\nRegardez le nouvel épisode de La ligne de conduite : https://t.co/LxZWvMl6JU https://t.co/y2spRloeJX",
-      "date": "2026-12-04T19:01:38.000Z",
-      "metrics": {
-        "bookmark_count": 4,
-        "impression_count": 16763,
-        "like_count": 84,
-        "quote_count": 2,
-        "reply_count": 61,
-        "retweet_count": 22
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2129620063057527117",
+      "content": "If you want to send $500 million of Canadian tax money to Brazil, vote Liberal.\n\nIf you want the money back in your pocket, vote Conservative.",
+      "date": "2026-12-06T16:52:44.000Z",
+      "metrics": {
+        "bookmark_count": 47,
+        "impression_count": 109926,
+        "like_count": 6669,
+        "quote_count": 40,
+        "reply_count": 450,
+        "retweet_count": 886
+      }
+    },
+    {
+      "id": "2129619976189350146",
+      "content": "Si vous voulez envoyer 500 millions de dollars de l’argent des contribuables canadiens au Brésil, votez libéral.\n\nSi vous voulez garder cet argent dans vos poches, votez conservateur.",
+      "date": "2026-12-06T16:52:23.000Z",
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 44155,
+        "like_count": 2317,
+        "quote_count": 19,
+        "reply_count": 152,
+        "retweet_count": 327
+      }
+    },
+    {
+      "id": "2129602902981488695",
+      "content": "37 years ago today, 14 young women were brutally murdered at École Polytechnique in Montreal simply because they were women.\n\nWe remember the lives stolen that day, honour their memory, and renew our commitment that every woman in Canada be able to live freely, safely, and",
+      "date": "2026-12-06T15:44:32.000Z",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 24754,
+        "like_count": 435,
+        "quote_count": 11,
+        "reply_count": 151,
+        "retweet_count": 48
+      }
+    },
+    {
+      "id": "2129602859679518739",
+      "content": "Il y a 37 ans aujourd’hui, 14 jeunes femmes ont été brutalement tuées à l’École Polytechnique de Montréal simplement parce qu’elles étaient des femmes.\n\nNous nous souvenons des vies volées ce jour-là, honorons leur mémoire et renouvelons notre engagement pour que chaque femme au",
+      "date": "2026-12-06T15:44:22.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 18211,
+        "like_count": 163,
+        "quote_count": 1,
+        "reply_count": 35,
+        "retweet_count": 15
+      }
+    },
+    {
+      "id": "2129589171639472269",
+      "content": "ONLY voting Conservative on Monday will bring down crime, cost of living, and immigration. https://t.co/L7IXn3AMUG",
+      "date": "2026-12-06T14:49:59.000Z",
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 58261,
+        "like_count": 3037,
+        "quote_count": 48,
+        "reply_count": 411,
+        "retweet_count": 547
+      }
+    },
     {
       "id": "2129274278881202671",
       "content": "Too much uncontrolled immigration. Too much red tape. Too much money printing. \n\nFix it so young Canadians like Tristan can afford homes again: https://t.co/9sMFiGdVNV https://t.co/OJaxe7Ddhn",
@@ -987,71 +1052,6 @@
         "quote_count": 15,
         "reply_count": 243,
         "retweet_count": 191
-      }
-    },
-    {
-      "id": "2128978340740796800",
-      "content": "Au cœur de Hanoucca se trouvent la résilience du peuple juif et le triomphe de la lumière sur les ténèbres.\n\nAlors que les familles juives se réunissent pour allumer la menorah, nous réaffirmons notre engagement à lutter contre l’antisémitisme et à défendre la liberté des",
-      "date": "2026-12-04T22:22:45.000Z",
-      "metrics": {
-        "bookmark_count": 9,
-        "impression_count": 37941,
-        "like_count": 987,
-        "quote_count": 2,
-        "reply_count": 89,
-        "retweet_count": 77
-      }
-    },
-    {
-      "id": "2128899364588585245",
-      "content": "From Alberta’s oil sands to Texas refineries, Canadian oil and gas helps power North America.\n\nToday I discussed with Congressman @PeteSessions how tariff-free trade and stronger energy ties can lower fuel costs, create jobs, and strengthen our shared energy security. https://t.co/udnvGfwmsT",
-      "date": "2026-12-04T17:08:56.000Z",
-      "metrics": {
-        "bookmark_count": 6,
-        "impression_count": 13924,
-        "like_count": 390,
-        "quote_count": 2,
-        "reply_count": 65,
-        "retweet_count": 60
-      }
-    },
-    {
-      "id": "2128866610840514592",
-      "content": "Richer, safer, and more prosperous together, with tariff-free trade 🇨🇦🇺🇸 https://t.co/tV5HJlpP0w",
-      "date": "2026-12-04T14:58:47.000Z",
-      "metrics": {
-        "bookmark_count": 11,
-        "impression_count": 18250,
-        "like_count": 595,
-        "quote_count": 4,
-        "reply_count": 137,
-        "retweet_count": 110
-      }
-    },
-    {
-      "id": "2128855866921398371",
-      "content": "À Washington pour défendre un commerce sans tarifs. https://t.co/lD9UVEJiZ5",
-      "date": "2026-12-04T14:16:05.000Z",
-      "metrics": {
-        "bookmark_count": 7,
-        "impression_count": 23438,
-        "like_count": 891,
-        "quote_count": 5,
-        "reply_count": 117,
-        "retweet_count": 115
-      }
-    },
-    {
-      "id": "2128845423683023253",
-      "content": "LIVE in Washington: Fighting for tariff-free trade https://t.co/Azbw69aBCS",
-      "date": "2026-12-04T13:34:35.000Z",
-      "metrics": {
-        "bookmark_count": 8,
-        "impression_count": 20403,
-        "like_count": 436,
-        "quote_count": 8,
-        "reply_count": 87,
-        "retweet_count": 78
       }
     }
   ]
