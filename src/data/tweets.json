@@ -1,6 +1,32 @@
 {
   "liberal_party": [
     {
+      "id": "2130757547418173804",
+      "content": "RT @MarkJCarney: Our team has three new Members of Parliament ready to build Canada strong for all.\n\nWelcome to the team, James, Joy, and Chantal. https://t.co/J39KA2Dx4t",
+      "date": "2026-12-09T20:12:41.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 215,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 135
+      }
+    },
+    {
+      "id": "2130733803194777792",
+      "content": "\"We have the discipline to deliver and the values to take care of each other.\" – Mark Carney https://t.co/kZnTNfcsrA",
+      "date": "2026-12-09T18:38:20.000Z",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 9207,
+        "like_count": 143,
+        "quote_count": 23,
+        "reply_count": 433,
+        "retweet_count": 41
+      }
+    },
+    {
       "id": "2130379661976740140",
       "content": "RT @Joanne_NL: We're putting $60 million into ASPIRE, a new fund for groups restoring wild Atlantic salmon rivers. If your group does this work, sign up now: https://t.co/XXea18aiS8 https://t.co/h3jKnAGlCc",
       "date": "2026-12-08T19:11:06.000Z",
@@ -103,35 +129,35 @@
         "reply_count": 114,
         "retweet_count": 70
       }
-    },
-    {
-      "id": "2130023235081417211",
-      "content": "RT @rechievaldez: Rosemont–La Petite-Patrie, your voice matters today. 🗳️\n\nIt's election day! Vote Jean-Sébastien Vallée and give your neighbourhood a strong voice in Ottawa.\n\nSix ridings are voting today across Canada. Whether it's your first time or not, take the time to get out and vote. https://t.co/7g9nUpX9hp",
-      "date": "2026-12-07T19:34:47.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 417,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 7
-      }
-    },
-    {
-      "id": "2129990809009205632",
-      "content": "RT @MSidhuLiberal: Trade means good jobs and a stronger economy for Canadians.\n\nKnocking doors with Joy O'Donnell in Brantford-Brant South, I kept hearing the same thing: families and businesses want Canada to diversify its trade so they're less exposed to risk.\n\nPlan A has always been to diversify https://t.co/RViqSab3K4",
-      "date": "2026-12-07T17:25:56.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 432,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 15
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2130729138646630696",
+      "content": "RT @PierrePoilievre: BREAKING: The Bank of Canada announces its second interest rate hike in just 6 weeks.\n\nCanadians are already struggling to put food on the table and keep a roof over their heads. Now everything from mortgages, to loans, to lines of credit just got even more expensive.\n\nMark",
+      "date": "2026-12-09T18:19:48.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 162,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 374
+      }
+    },
+    {
+      "id": "2130665756530790465",
+      "content": "RT @PierrePoilievre: Liberals know that their laws are releasing repeat violent criminals into our communities. \n\nBut they refuse to change them.\n\nWhy? https://t.co/P0gF3gdzOf",
+      "date": "2026-12-09T14:07:56.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 189,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 338
+      }
+    },
     {
       "id": "2130426779110457569",
       "content": "RT @PierrePoilievre: Under this Liberal government, criminals are empowered to terrorize families, commit brazen violent crimes, and unleash chaos in our communities.\n\nConservatives are calling on Liberals to adopt MP @ArpanKhanna's motion today:\n\nImpose 5-year mandatory minimum sentences for violent https://t.co/9GRSw4Te2T",
@@ -235,167 +261,154 @@
         "reply_count": 0,
         "retweet_count": 547
       }
-    },
-    {
-      "id": "2129320343059955893",
-      "content": "RT @PierrePoilievre: Too much uncontrolled immigration. Too much red tape. Too much money printing. \n\nFix it so young Canadians like Tristan can afford homes again: https://t.co/9sMFiGdVNV https://t.co/OJaxe7Ddhn",
-      "date": "2026-12-05T21:01:45.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 206,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 513
-      }
-    },
-    {
-      "id": "2129241830126432710",
-      "content": "RT @PierrePoilievre: If you bought it, a truck brought it.\n\nHere’s how Step 2 of our Economic Action Plan will lower costs and save you money: https://t.co/IZIYjdweaf https://t.co/tZwehTIrCg",
-      "date": "2026-12-05T15:49:46.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 167,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 145
-      }
     }
   ],
   "NDP": [
     {
-      "id": "2130420259413004767",
-      "content": "En rappel : ensemble, notre mouvement a défié les prédictions et fait élire deux néo-démocrates. https://t.co/vvRReobYG7",
-      "date": "2026-12-08T21:52:25.000Z",
+      "id": "2130788901103317319",
+      "content": "Nos victoires à Montréal sont le fruit du travail de centaines de personnes qui ont donné de leur temps et de leur énergie pour une cause plus grande qu'elles-mêmes, portées par la conviction qu'un monde meilleur est possible.\n\nIl faut un véritable mouvement pour battre la https://t.co/VJwZq5ipZy",
+      "date": "2026-12-09T22:17:16.000Z",
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 450,
-        "like_count": 3,
+        "impression_count": 660,
+        "like_count": 11,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 4
       }
     },
     {
-      "id": "2130418822134063372",
-      "content": "ICYMI: Together, our movement defied the odds and elected two New Democrats. https://t.co/z7Az3xz2tH",
-      "date": "2026-12-08T21:46:43.000Z",
+      "id": "2130788519182581916",
+      "content": "Our victories in Montreal were the result of hundreds of people giving their time and energy to a cause bigger than themselves, rooted in the conviction that a better world is possible.\n\nIt takes a movement to beat a governing party machine. If you want progressive change, you https://t.co/Xw9k443JcS",
+      "date": "2026-12-09T22:15:45.000Z",
       "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 817,
-        "like_count": 39,
+        "bookmark_count": 1,
+        "impression_count": 1079,
+        "like_count": 49,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 8
+        "reply_count": 1,
+        "retweet_count": 3
       }
     },
     {
-      "id": "2130416782712434911",
-      "content": "Le retour du NPD est commencé !\n\nHier soir, nous avons fait élire deux néo-démocrates de premier plan et augmenté nos appuis dans presque toutes les élections partielles.\n\nCes victoires appartiennent à chaque organisateur et organisatrice qui cognent aux portes, font des appels https://t.co/FWzSRaxlhw",
-      "date": "2026-12-08T21:38:36.000Z",
+      "id": "2130772502876135703",
+      "content": "Hier, @avilewis et nos député·es du NPD se sont joints à des milliers de personnes à travers le pays pour s’opposer au projet de loi C-39.\n\nSous l’impulsion de jeunes militant·es autochtones, des Canadiennes et Canadiens — de Vancouver à Yellowknife, en passant par Halifax et https://t.co/hm0PakwAuF",
+      "date": "2026-12-09T21:12:07.000Z",
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 541,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 5
-      }
-    },
-    {
-      "id": "2130416212194800013",
-      "content": "The NDP comeback has begun!\n\nLast night, we elected two powerful New Democrats and increased support in nearly every by-election.\n\nThese victories belong to every organizer who knocked on doors, made phone calls, and answered our call to fight for the many.\n\nOur organizing https://t.co/M6vV5lFq0Y",
-      "date": "2026-12-08T21:36:20.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 871,
-        "like_count": 67,
-        "quote_count": 0,
-        "reply_count": 7,
-        "retweet_count": 14
-      }
-    },
-    {
-      "id": "2130410126263951800",
-      "content": "RT @avilewis: The NDP comeback has begun. \n\nCome be part of it: https://t.co/Vv5pX1QPOt https://t.co/rCRewjHhRE",
-      "date": "2026-12-08T21:12:09.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 67,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 89
-      }
-    },
-    {
-      "id": "2130410114138112288",
-      "content": "RT @avilewis: Le retour du NPD est commencé.\n\nVenez en faire partie : https://t.co/WWbs4u8MYu https://t.co/zrRsC5EhYB",
-      "date": "2026-12-08T21:12:06.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 53,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 15
-      }
-    },
-    {
-      "id": "2130324565897416715",
-      "content": "Thank you, Tammy, for running a wonderful campaign and continuing your decades-long commitment to make life better for working people across Yorkton—Melville. \n\nOur organizing on the ground doesn’t end on election night. Want to help build the NDP into a fighting force in https://t.co/4fXFLZChOG",
-      "date": "2026-12-08T15:32:10.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1053,
-        "like_count": 57,
+        "impression_count": 1889,
+        "like_count": 43,
         "quote_count": 1,
         "reply_count": 0,
         "retweet_count": 4
       }
     },
     {
-      "id": "2130323019046527227",
-      "content": "Thank you, Brad, for stepping up for your community and running a campaign laser-focused on delivering results for working people in Brantford—Brant South.\n\nThe organizing we've done on the ground together doesn’t end on election night. Want to help build the NDP into a fighting https://t.co/lkKmluS7qP",
-      "date": "2026-12-08T15:26:01.000Z",
+      "id": "2130772072477642947",
+      "content": "Yesterday, @avilewis and our NDP MPs joined thousands of people across the country to fight back against Bill C-39.\n\nLed by Indigenous youth organizers, Canadians from Vancouver to Yellowknife to Halifax and every community in between, mobilized together to reject the Liberals' https://t.co/gBpzTJKmqR",
+      "date": "2026-12-09T21:10:24.000Z",
       "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 818,
-        "like_count": 46,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 3
+        "bookmark_count": 2,
+        "impression_count": 2945,
+        "like_count": 103,
+        "quote_count": 2,
+        "reply_count": 7,
+        "retweet_count": 32
       }
     },
     {
-      "id": "2130320421237186908",
-      "content": "Thank you, @KingsleyKwok, for running an inspiring campaign focused on making life better for the people of Scarborough North — with better health care and more affordable services for everyone.\n\nOur organizing doesn’t end on election night. Want to help build the NDP into a https://t.co/6ePWGnH92h",
-      "date": "2026-12-08T15:15:42.000Z",
+      "id": "2130761845690843599",
+      "content": "Joignez-vous à notre mouvement en luttant pour les gens, pas pour l'argent : https://t.co/JyOcfhQ2Xs https://t.co/gNX1YU3IOd",
+      "date": "2026-12-09T20:29:46.000Z",
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 756,
-        "like_count": 40,
+        "impression_count": 582,
+        "like_count": 14,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 3
+        "retweet_count": 4
       }
     },
     {
-      "id": "2130318410492055895",
-      "content": "Thank you, Mathieu, for putting your name forward and running a hard-fought campaign in Saint-Hyacinthe-Bagot-Acton.\n\nThe organizing we've done on the ground doesn’t end on election night. Want to help build the NDP into a fighting force across Quebec? Get involved today: https://t.co/Pf3DnnXP3Z",
-      "date": "2026-12-08T15:07:43.000Z",
+      "id": "2130758912387555419",
+      "content": "Join our movement to fight for the many, not the money: https://t.co/PwgqbLjXsU https://t.co/R4nHQlixEt",
+      "date": "2026-12-09T20:18:06.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2289,
+        "like_count": 197,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 34
+      }
+    },
+    {
+      "id": "2130716001729995153",
+      "content": "RT @sarobertson_: NDP caucus welcomes two new MPs https://t.co/lDhu11OuIK",
+      "date": "2026-12-09T17:27:36.000Z",
       "metrics": {
         "bookmark_count": 0,
-        "impression_count": 813,
-        "like_count": 30,
+        "impression_count": 107,
+        "like_count": 0,
         "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
+        "reply_count": 0,
+        "retweet_count": 67
+      }
+    },
+    {
+      "id": "2130490297440440737",
+      "content": "RT @LeahGazan: Today thousands marched on Parliament Hill and across the country demanding the government withdraw Bill C-39. \n\nMeanwhile, Montreal's byelection results showed that communities are rejecting the government's anti-Indigenous, anti-worker and anti-environment agenda. \n\nHow do the https://t.co/nvqM8l2NZP",
+      "date": "2026-12-09T02:30:44.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 120,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 35
+      }
+    },
+    {
+      "id": "2130490163260457448",
+      "content": "RT @DonDavies: Today in Ottawa and around Canada, people voiced their opposition to Bill C-39. Indigenous leaders, union members and environmentalists united against this attack on our constitutional rights. \n\nNew Democrats will continue to stand in solidarity with all in our collective fight. https://t.co/SfsmDVsKf2",
+      "date": "2026-12-09T02:30:12.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 99,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 36
+      }
+    },
+    {
+      "id": "2130490121753690546",
+      "content": "RT @HMcPhersonNDP: The Prime Minister is preparing to welcome Indian PM Modi despite our own intelligence services linking Modi to foreign interference and the murder of a Canadian citizen on our own soil. Will PM Carney stand up for Canadians' safety? No?\nWhy not? $$ https://t.co/STIjCIGeeA",
+      "date": "2026-12-09T02:30:02.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 99,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 869
       }
     }
   ],
   "BlocQuebecois": [
+    {
+      "id": "2130763841420009868",
+      "content": "La nouvelle politique étrangère du Canada serait basée sur une « approche à géométrie variable ». Traduisons : pour faciliter la business avec les régimes oppressifs, le gouvernement du Canada abandonne ses valeurs. https://t.co/56odWk8YS7",
+      "date": "2026-12-09T20:37:42.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 814,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 9
+      }
+    },
     {
       "id": "2130439243482755384",
       "content": "Après une mobilisation sans précédent des femmes, Santé Canada lance enfin une vraie enquête sur le Prometrium. D'ici là, un rappel préventif doit être ordonné par le gouvernement et un remplacement gratuit doit être offert aux femmes qui en ont besoin. https://t.co/EhFVmtTsbo",
@@ -512,22 +525,22 @@
         "reply_count": 6,
         "retweet_count": 18
       }
-    },
-    {
-      "id": "2128187746279940217",
-      "content": "Nous invitons les libéraux à appuyer notre projet de loi pour abolir les deux classes d’aînés. Il y a plus d’un million d’aînés entre 65 et 74 ans au Québec ; plus de quatre millions au Canada. Le gouvernement devra les entendre. https://t.co/A4IZOMf2t2",
-      "date": "2026-12-02T18:01:13.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1015,
-        "like_count": 43,
-        "quote_count": 1,
-        "reply_count": 7,
-        "retweet_count": 12
-      }
     }
   ],
   "CanadianGreens": [
+    {
+      "id": "2130772208091836772",
+      "content": "This is what solidarity looks like!\n\nTogether, we're taking this fight to the Senate to demand that senators reject Bill C-39 and stand up for the rights of Canadians.\n\nGo to https://t.co/uJFv8AlcYy to make your voice heard and call on senators to reject this bill. #StopBillC39 https://t.co/YQtL66IZUv",
+      "date": "2026-12-09T21:10:56.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 944,
+        "like_count": 31,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 12
+      }
+    },
     {
       "id": "2130046994357924153",
       "content": "It’s By-Election Day! 💚\n\nToday’s by-elections are an opportunity to grow Green support across Canada. \n\nMake your voice heard at the ballot box. Find your polling station at https://t.co/zLyJokwYHB.\n\nIf you want change, #VoteForIt! https://t.co/9B8GFgjhPA",
@@ -644,22 +657,22 @@
         "reply_count": 8,
         "retweet_count": 77
       }
-    },
-    {
-      "id": "2125704418821841234",
-      "content": "Tomorrow, MPs will cast their final vote on Bill C-39, a sweeping omnibus bill that shreds environmental protections, Indigenous rights, and workers’ rights, including the right to strike.\n\nJoin the fight to #StopBillC39 here: https://t.co/DMKval2KUZ https://t.co/EzuI9dU5rQ",
-      "date": "2026-11-25T21:33:21.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 176,
-        "like_count": 7,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      }
     }
   ],
   "OurCommons": [
+    {
+      "id": "2130791087040053463",
+      "content": "🗓️ The House of Commons is adjourned. \n\nMembers of Parliament will return to their constituencies to connect with residents and engage with their communities as they prepare for the year ahead. https://t.co/vZj791RWrr",
+      "date": "2026-12-09T22:25:57.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1838,
+        "like_count": 37,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 10
+      }
+    },
     {
       "id": "2130301722245333232",
       "content": "The #HoC is hiring. \n\n•Assistant Curator\n\nFind out more:  https://t.co/JqgmrPr8Px #Ottawa #Gatineau https://t.co/A9gUpWHzXW",
@@ -776,22 +789,126 @@
         "reply_count": 0,
         "retweet_count": 1
       }
-    },
-    {
-      "id": "2127912022335488364",
-      "content": "Today, a new portrait joins the Heritage Collection and takes its place in the Speakers’ Portrait Gallery.\n\nPainted by Canadian artist Steven Rosati, here is the portrait of the 37th Speaker of the House of Commons, the Honourable Anthony Rota, P.C. https://t.co/qW8VZhRMzb",
-      "date": "2026-12-01T23:45:35.000Z",
-      "metrics": {
-        "bookmark_count": 6,
-        "impression_count": 5346,
-        "like_count": 60,
-        "quote_count": 2,
-        "reply_count": 2,
-        "retweet_count": 10
-      }
     }
   ],
   "MarkJCarney": [
+    {
+      "id": "2130793885836456364",
+      "content": "The world is changing. Canada must change with it.\n\nOur nation possesses some of the strongest cyber capabilities in the world. Every day our agencies are working hard to anticipate and prevent cyber attacks — and it remains a constant, escalating battle.\n\nOur government has a https://t.co/FzcvJrJZt1",
+      "date": "2026-12-09T22:37:05.000Z",
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 34873,
+        "like_count": 680,
+        "quote_count": 21,
+        "reply_count": 366,
+        "retweet_count": 131
+      }
+    },
+    {
+      "id": "2130793266576769041",
+      "content": "Le monde change, et le Canada doit s’adapter.\n\nNotre pays possède certaines des capacités cybernétiques les plus avancées au monde. Chaque jour, nos organismes travaillent sans relâche pour prévoir et prévenir les cyberattaques. C’est un combat de tous les instants. Un combat de https://t.co/5zXwH1nNhK",
+      "date": "2026-12-09T22:34:37.000Z",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 19261,
+        "like_count": 313,
+        "quote_count": 10,
+        "reply_count": 98,
+        "retweet_count": 58
+      }
+    },
+    {
+      "id": "2130759555415945295",
+      "content": "LIVE: Strengthening our cyber defences • EN DIRECT : Renforcer notre cybersécurité https://t.co/vsWRgaRVTs",
+      "date": "2026-12-09T20:20:40.000Z",
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 18833,
+        "like_count": 194,
+        "quote_count": 3,
+        "reply_count": 83,
+        "retweet_count": 49
+      }
+    },
+    {
+      "id": "2130743211153117542",
+      "content": "Our team has three new Members of Parliament ready to build Canada strong for all.\n\nWelcome to the team, James, Joy, and Chantal. https://t.co/J39KA2Dx4t",
+      "date": "2026-12-09T19:15:43.000Z",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 28717,
+        "like_count": 634,
+        "quote_count": 15,
+        "reply_count": 320,
+        "retweet_count": 135
+      }
+    },
+    {
+      "id": "2130741480675270909",
+      "content": "Notre équipe compte trois nouveaux députés prêts à bâtir un Canada fort pour tous.\n\nBienvenue dans l’équipe, James, Joy et Chantal. https://t.co/j3ntSUdQk5",
+      "date": "2026-12-09T19:08:50.000Z",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 26855,
+        "like_count": 848,
+        "quote_count": 4,
+        "reply_count": 169,
+        "retweet_count": 161
+      }
+    },
+    {
+      "id": "2130729564179444136",
+      "content": "Canada is already the best connected economy in the world — and we’re just getting started. https://t.co/aMzE56gtFT",
+      "date": "2026-12-09T18:21:29.000Z",
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 49284,
+        "like_count": 1258,
+        "quote_count": 57,
+        "reply_count": 993,
+        "retweet_count": 270
+      }
+    },
+    {
+      "id": "2130725494404603935",
+      "content": "Le Canada est déjà l’économie la mieux connectée au monde, et nous ne faisons que commencer. https://t.co/SmtHY7nhwQ",
+      "date": "2026-12-09T18:05:19.000Z",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 23561,
+        "like_count": 469,
+        "quote_count": 8,
+        "reply_count": 350,
+        "retweet_count": 107
+      }
+    },
+    {
+      "id": "2130457437773725723",
+      "content": "For thousands of years, Jewish families have lit their hanukkiahs — carrying forward a message that even in the darkest times, light prevails.\n\nThat light filled the room in Ottawa this week, as Parliamentarians gathered to celebrate Hanukkah, resilience, and hope.\n\nChag Sameach. https://t.co/eaSOPzjsGT",
+      "date": "2026-12-09T00:20:09.000Z",
+      "metrics": {
+        "bookmark_count": 36,
+        "impression_count": 82983,
+        "like_count": 1201,
+        "quote_count": 40,
+        "reply_count": 506,
+        "retweet_count": 184
+      }
+    },
+    {
+      "id": "2130457391636316302",
+      "content": "Depuis des milliers d’années, les familles juives allument leurs hanoukkias afin de transmettre le message selon lequel même dans les moments les plus sombres, la lumière triomphe.\n\nCette lumière a illuminé la pièce à Ottawa cette semaine, lorsque les parlementaires se sont https://t.co/dlRnjNftFx",
+      "date": "2026-12-09T00:19:58.000Z",
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 32411,
+        "like_count": 530,
+        "quote_count": 11,
+        "reply_count": 180,
+        "retweet_count": 87
+      }
+    },
     {
       "id": "2130380856963272860",
       "content": "Bringing your costs down. Building a more resilient, more independent, more competitive Canadian economy.\n\nThat is what we’re focused on. https://t.co/2bJBEkLBxf",
@@ -804,126 +921,48 @@
         "reply_count": 720,
         "retweet_count": 102
       }
-    },
-    {
-      "id": "2130378448421945583",
-      "content": "Réduire les coûts pour les Canadiennes et les Canadiens. Bâtir une économie canadienne plus résiliente, plus indépendante et plus concurrentielle.\n\nC’est ce à quoi nous travaillons. https://t.co/lWdwLIXssR",
-      "date": "2026-12-08T19:06:17.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 16752,
-        "like_count": 206,
-        "quote_count": 1,
-        "reply_count": 170,
-        "retweet_count": 50
-      }
-    },
-    {
-      "id": "2130336886585528343",
-      "content": "Budget 2026 lays out our plan to end homelessness in Canada over the next decade.\n\nWe’re building on what front-line workers have taught us — bringing help, housing, and health care together.\n\nBecause Canada’s strength should be put to work for those who need it most.",
-      "date": "2026-12-08T16:21:08.000Z",
-      "metrics": {
-        "bookmark_count": 9,
-        "impression_count": 43858,
-        "like_count": 417,
-        "quote_count": 37,
-        "reply_count": 534,
-        "retweet_count": 90
-      }
-    },
-    {
-      "id": "2130336351786545531",
-      "content": "Le Budget de 2026 présente notre plan visant à mettre fin à l'itinérance au Canada au cours de la prochaine décennie.\n\nNous nous appuyons sur ce que les travailleurs de première ligne nous ont enseigné, en conjuguant l’assistance, le logement et les soins de santé.\n\nParce que la",
-      "date": "2026-12-08T16:19:00.000Z",
-      "metrics": {
-        "bookmark_count": 5,
-        "impression_count": 24537,
-        "like_count": 272,
-        "quote_count": 11,
-        "reply_count": 165,
-        "retweet_count": 67
-      }
-    },
-    {
-      "id": "2130283104908546369",
-      "content": "Ma déclaration sur les résultats des élections partielles de ce soir : https://t.co/GwxzPV5gA1",
-      "date": "2026-12-08T12:47:25.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 28688,
-        "like_count": 238,
-        "quote_count": 3,
-        "reply_count": 67,
-        "retweet_count": 33
-      }
-    },
-    {
-      "id": "2130186838795330002",
-      "content": "My statement on tonight's by-election results: https://t.co/I8WnmvduvK",
-      "date": "2026-12-08T06:24:53.000Z",
-      "metrics": {
-        "bookmark_count": 38,
-        "impression_count": 80501,
-        "like_count": 1576,
-        "quote_count": 18,
-        "reply_count": 235,
-        "retweet_count": 217
-      }
-    },
-    {
-      "id": "2130175060723859678",
-      "content": "Félicitations à Nimâ Machouf, la nouvelle députée de Laurier–Sainte-Marie.\n\nJe remercie Guy Cormier d’avoir représenté notre équipe libérale. Tout au long de sa carrière, Guy a défendu un avenir plus durable et je sais que par son travail, il continuera de bâtir un Canada plus",
-      "date": "2026-12-08T05:38:05.000Z",
-      "metrics": {
-        "bookmark_count": 5,
-        "impression_count": 32355,
-        "like_count": 400,
-        "quote_count": 2,
-        "reply_count": 43,
-        "retweet_count": 41
-      }
-    },
-    {
-      "id": "2130174752476012966",
-      "content": "Congratulations to Nimâ Machouf, the next Member of Parliament for Laurier—Sainte-Marie.\n\nThank you to Guy Cormier for representing our Liberal team. Guy has championed a more sustainable future throughout his career, and I know his work will continue to build a stronger Canada.",
-      "date": "2026-12-08T05:36:52.000Z",
-      "metrics": {
-        "bookmark_count": 5,
-        "impression_count": 32313,
-        "like_count": 507,
-        "quote_count": 4,
-        "reply_count": 50,
-        "retweet_count": 50
-      }
-    },
-    {
-      "id": "2130159913985085876",
-      "content": "Today the people of Brantford—Brant South voted for a strong voice, someone who knows their community and is ready to build a stronger Canada for all.\n\nCongratulations to Joy O’Donnell, the next Member of Parliament for Brantford—Brant South. https://t.co/hX4l46R1au",
-      "date": "2026-12-08T04:37:54.000Z",
-      "metrics": {
-        "bookmark_count": 10,
-        "impression_count": 43978,
-        "like_count": 1652,
-        "quote_count": 13,
-        "reply_count": 253,
-        "retweet_count": 233
-      }
-    },
-    {
-      "id": "2130159292670263487",
-      "content": "Aujourd’hui, les gens de Brantford–Brant-Sud ont choisi une voix forte : une personne qui connaît sa communauté et qui est prête à bâtir un Canada plus fort pour tous.\n\nFélicitations à Joy O’Donnell, la nouvelle députée de Brantford–Brant-Sud. https://t.co/puuenChUzU",
-      "date": "2026-12-08T04:35:26.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 22005,
-        "like_count": 348,
-        "quote_count": 3,
-        "reply_count": 62,
-        "retweet_count": 51
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2130728598634107368",
+      "content": "BREAKING: The Bank of Canada announces its second interest rate hike in just 6 weeks.\n\nCanadians are already struggling to put food on the table and keep a roof over their heads. Now everything from mortgages, to loans, to lines of credit just got even more expensive.\n\nMark",
+      "date": "2026-12-09T18:17:39.000Z",
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 48624,
+        "like_count": 1803,
+        "quote_count": 16,
+        "reply_count": 351,
+        "retweet_count": 374
+      }
+    },
+    {
+      "id": "2130728534096461861",
+      "content": "DERNIÈRE HEURE : La Banque du Canada annonce une deuxième hausse de son taux directeur en seulement six semaines.\n\nLes Canadiens ont déjà beaucoup de difficulté à mettre de la nourriture sur la table et à garder un toit au-dessus de leur tête. Maintenant, tout est devenu encore",
+      "date": "2026-12-09T18:17:24.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 28136,
+        "like_count": 852,
+        "quote_count": 5,
+        "reply_count": 83,
+        "retweet_count": 156
+      }
+    },
+    {
+      "id": "2130650100016046352",
+      "content": "Liberals know that their laws are releasing repeat violent criminals into our communities. \n\nBut they refuse to change them.\n\nWhy? https://t.co/P0gF3gdzOf",
+      "date": "2026-12-09T13:05:44.000Z",
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 31727,
+        "like_count": 1455,
+        "quote_count": 22,
+        "reply_count": 249,
+        "retweet_count": 338
+      }
+    },
     {
       "id": "2130397519595127161",
       "content": "Under this Liberal government, criminals are empowered to terrorize families, commit brazen violent crimes, and unleash chaos in our communities.\n\nConservatives are calling on Liberals to adopt MP @ArpanKhanna's motion today:\n\nImpose 5-year mandatory minimum sentences for violent https://t.co/9GRSw4Te2T",
@@ -1013,45 +1052,6 @@
         "quote_count": 23,
         "reply_count": 123,
         "retweet_count": 463
-      }
-    },
-    {
-      "id": "2129962813103943867",
-      "content": "Today's by-elections are about what kind of future you want for Canada. \n\nGet taxes down, get tough on crime, get immigration under control, get out and vote.",
-      "date": "2026-12-07T15:34:42.000Z",
-      "metrics": {
-        "bookmark_count": 27,
-        "impression_count": 78361,
-        "like_count": 3181,
-        "quote_count": 37,
-        "reply_count": 338,
-        "retweet_count": 458
-      }
-    },
-    {
-      "id": "2129962780480389306",
-      "content": "Les élections partielles d'aujourd'hui portent sur l'avenir que vous voulez pour le Canada.\n\nIl faut réduire les impôts, sévir contre la criminalité et contrôler l'immigration. On compte sur votre vote pour faire la différence!",
-      "date": "2026-12-07T15:34:34.000Z",
-      "metrics": {
-        "bookmark_count": 6,
-        "impression_count": 31989,
-        "like_count": 1752,
-        "quote_count": 5,
-        "reply_count": 119,
-        "retweet_count": 243
-      }
-    },
-    {
-      "id": "2129800828873736207",
-      "content": "RT @shuvmajumdar: “The curious aspect of this legislation is that not only did Poilievre and the Conservatives oppose it, but so did a significant number of Liberal MPs. The Conservatives oppose it for not allowing the free market to decide projects. The left flank of the Liberal Party opposed it https://t.co/q2SHEf5CwK",
-      "date": "2026-12-07T04:51:02.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5136,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 236
       }
     }
   ]
