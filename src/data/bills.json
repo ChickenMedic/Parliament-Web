@@ -2525,7 +2525,7 @@
   "id": "C-21",
   "title": "Red River Métis Self-Government Recognition and Implementation Treaty Act",
   "longTitle": "An Act to give effect to the Red River Métis Self-Government Recognition and Implementation Treaty and to make consequential amendments to other Acts",
-  "status": "At second reading in the House of Commons",
+  "status": "At consideration in committee in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -2535,10 +2535,15 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Crown-Indigenous Relations",
   "sponsorRiding": "Northwest Territories",
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-12-01",
+  "latestActivity": "Second reading and referral to committee",
+  "latestActivityDate": "2026-12-09",
   "latestActivityChamber": "House of Commons",
-  "committee": null,
+  "committee": {
+   "acronym": "INAN",
+   "name": "Standing Committee on Indigenous and Northern Affairs",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/INAN"
+  },
   "stages": [
    {
     "key": "houseFirstReading",
@@ -2548,7 +2553,7 @@
    {
     "key": "houseSecondReading",
     "label": "Second reading (House)",
-    "date": null
+    "date": "2026-12-09"
    },
    {
     "key": "houseThirdReading",
@@ -2623,7 +2628,7 @@
   "id": "C-22",
   "title": "Lawful Access Act, 2026",
   "longTitle": "An Act respecting lawful access",
-  "status": "At consideration in the House of Commons of amendments made by the Senate",
+  "status": "At consideration in the Senate of amendments made by the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -2633,9 +2638,9 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Public Safety",
   "sponsorRiding": "Scarborough—Guildwood—Rouge Park",
-  "latestActivity": "Message sent to the House of Commons",
-  "latestActivityDate": "2026-12-03",
-  "latestActivityChamber": "Senate",
+  "latestActivity": "Message sent to the Senate",
+  "latestActivityDate": "2026-12-09",
+  "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
    {
@@ -2678,40 +2683,40 @@
   "votes": [],
   "media": [
    {
-    "title": "Police Association Discusses Support for Bill C-22",
-    "source": "CPAC",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRWtEUFpoT1ltR2N3dmR5bTNXYnJoS3FiYWxIdG9iVzJ6amx3RkhNZUJCbjBOQ2Z1a1FWMnZMbDlWT2F3QXVXTmQ1eC1kdHBnNUxPb0Vpa3ktc1BPTjNZN1ZqMkNEekZBRmlMQlBIaDhQMzNfc1NYT0VLMlQ5VHltRjlBZzBNa2pCd192QThWcmpRNklndFcwUFhndjlzWUdOSS1JYllvTlpsRGRXY2Vxd3hDX3A2TzRDRVhTRUNJUFFBS0JmM0luSFp4Znp0dlJVcmc?oc=5",
-    "date": "Wed, 09 Dec 2026 22:02:56 GMT"
+    "title": "Oops, They Did It Again: House Adopts Government's Rejection of Surveillance Safeguards Without Debate as Bill C-22 Heads Back to the Senate",
+    "source": "Michael Geist -",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRDB2R0JlbzMzbnVtSjlVblBUWmVHZXhsekFrWXlESFJRYml4OUE4Y2ZrdngzMnhaVmhzVWdfRzVqU0N5QmZGdG9fYk1jM0dORDF3bjg0NDRucTU3QjdabWFwZ2J0YUZBak1rZzV3QWkyN2V6N2xMZUZnQ3lhdTFLbjdvSkJUdWhYbVl5aFNrNGxaajg4M1NabVMzRk1RZlVqbjJoUmtlamxubUFzZWhHYkxSR1hxLVZqVGNEellsMVlMb1dqZ2hQd3ZBYnI0ckVkU2JtYmxaa19yRVhoNjA1d3l5d3NXOVZsZ1NJZWVoN2Nvb3BTdHZWbkJ1d0drNGZWOWRwNA?oc=5",
+    "date": "Thu, 10 Dec 2026 13:35:13 GMT"
    },
    {
-    "title": "Bill C-22’s passage is a generational mistake",
-    "source": "OpenMedia",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlFLbm1KTkVyWEsyQ05SM0d3OW1wNzJlUmV3TzRzaXBvUzRaN2RXZDJpTE5XQWJ5QmJyY3NyQURvd2pqdFVnRTkwLVRBOVpjczd3SlI1RWpYM0VvQWJ0cWJ2eGhHVVY3OUNxNHVNUEUxNW1ySFpFRlJfUldFNUYtS0s5UQ?oc=5",
-    "date": "Wed, 09 Dec 2026 22:44:37 GMT"
+    "title": "Bill C-22 returns to Senate as House rejects amendments",
+    "source": "MobileSyrup",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemNPenVuT3YtWW54RDdrQzRiMlBNVjlGMXN2X3hHNWw5d3RPVXZTSzBUZURKck00LVFNaDlzOVNiQ0tUSTVqT1RuMFctNUJoWnY5T3FZRjhfWXpEZlkzWldBMm5zc0VfQzIwSVBnbU5ULWFpZTV1cmR0MEFRZFBlWlJvTF92U0tfRHV3eDZydC1XN1NCdFNoVjl4c25mZk5X?oc=5",
+    "date": "Thu, 10 Dec 2026 19:30:40 GMT"
    },
    {
-    "title": "Senate Hearings on Bill C-22: Advocates Warn Encryption Ban Threatens Newcomers",
-    "source": "ImmigCanada Immigration Consulting Services",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3M1cEtueEJkWXBBVXhRZXltQUVtQnNCZHctSlU2QVJ4Q3UzS3lIMVhaZUlnSjBNbmFRV05hOW9nRi1OZmNWRkhXalFvMUdNQkY4LXN1b2hyUzA3b3gyUUtudmJNZkk4eGY2ZDBXaXR6ZkJza2lJS1l3cVVJd2M3bTlsOC1JUDl6R09FX2FRc3AyQTdiYTJsRVF3?oc=5",
-    "date": "Wed, 09 Dec 2026 08:46:40 GMT"
-   },
-   {
-    "title": "Bill C-22 risks Canadians’ cybersecurity for a promise experts say it can’t keep",
+    "title": "A watered-down Bill C-22 undermines Ottawa’s push for stronger encryption",
     "source": "BetaKit",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObE5raUkwZHB5RHBUOWdIYXhBV29UaHZzSkZ5UGdFRnNLblFiV3BtRWdnLUc0Mm9TVlBlMUNkeWNuc0Q5bFZKUkR3TzBGVkdOTVp3M2lQbEZCeXIwdER5Yk5QdUF6SjdPQ2FhSUU4TG5lZ0E0VTllUUY2akpXbVBMd2hOVzZEbzU1Uk5xUXA0cmc2RVR1cEotanZrMXZ4VFVf?oc=5",
-    "date": "Tue, 08 Dec 2026 15:26:25 GMT"
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaThpNXNOalZfaGdra05ROU4tajRXVnJPME4xZExiY1JPdUtaamtXVHB4ekdlaHBMOEx1R3cxY0xYMXBzdXJtek4waEp2eVVkWXlrUEd0em5TYlA4Rzh4Y04wYXZwYnl4ZHg0ZzBxeFZvRjRxVXdfa3k1a3htVjVGTDl2NVRWVXlMY0hoLXlzaWRINE4zb0tQTw?oc=5",
+    "date": "Thu, 10 Dec 2026 16:32:22 GMT"
    },
    {
-    "title": "Senate Approves Canada’s Mass Surveillance Bill C-22",
-    "source": "Todayville",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWm94WllRc2hZLW9DTDBWamtmMGRwbHNvQkh5dEFtT2NJNTR6Q0FCZV9qcW1VbF8xV3hWSUU1MnZXMUdEaW9YeGF5V2VYSzVpaU9XWS1oOFNhellPWWpJaFJHYVBDSExFT2wxdVpmZjRnRGptZDF6amdMOUVVZzNmNGFGeUxRVkdvdnlUY1JFeGZPdw?oc=5",
-    "date": "Tue, 08 Dec 2026 08:01:33 GMT"
+    "title": "Canada Passes Bill C-22, Giving Authorities Broader Surveillance Powers",
+    "source": "Gadget Review",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGJ0YkQxZExQMThUWFdhWDFXR1VtdE1EYUJoRTlYbVNvTGpOMDdydmcxMndhSkFSZU9OWXhpVmRtUnJnb296NHN2REJTR0lsSFNZWDFRa2tQeWFOQjhIUy1CUjNudXJDNjhEcUM3S0JjZjlkcjlkWU1TdmpReHlWWmE5UFZDY3VJQWZWTmNtVngxY2hSV0d3RllWRl9oRUJy?oc=5",
+    "date": "Thu, 10 Dec 2026 19:18:05 GMT"
    },
    {
-    "title": "Canada Bill C-22: Ottawa Moves to Drop Proportionality Test From Metadata Retention Rules",
-    "source": "Tech Times",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHM3bzhPZE16aXk1WGVlaGVESFdKVlhjT294ZVNkVEFQcEl0QnpvUVRMa2piUFZkZlZTbFZrZHRPQlRTMzRqV19QZmh5RHktTGlyaXhxVVRyOEdpZWE1akVIa2d5U2VkRU9pUVV0TmhGV19FUmZ1SXcwX0VwbDZET3ZrNklfQU5XaThOSUVFSUNGQ1NUbEhhN0ZyUjM3T2FGRk9oOHpwVlQtWDh4VkhGdEw0SEZlV25OWlpvVDBMcWhLeEtvaFFCcHowU0xlRHFt?oc=5",
-    "date": "Mon, 07 Dec 2026 10:51:07 GMT"
+    "title": "Hereditary leaders call for removal of RCMP from Major Projects Office, Indigenous data sovereignty strategist links C-39 and C-22",
+    "source": "Peace Brigades International-Canada",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSG9mbEhoYWVMY1JDWk9oN2FKVnFEcnl4VkpCQTB5dzF4RkxkbXVIRDhQbnZNd3NybXM1V0FEbVNpYzgyN2xaRjVFUVlqMTZvWHZOUGc4OTlqbm0xOGpYSk5UQlFSSmxZWjBYb3Z2c2pId2F2d2RNOTM1VlhLWWJEZjRtODVIZTlSblRrVHdjUXJFNWhxUklwODZWYXl2VUYxbi1ESURjLUZUdk84RlU3MngyeXFCMnZvV09ibEpjXy1iVTdFMlpuWGpvUkc4UFpoV29tSDZ5OGhyaUE3NVpmbHh5WE1hT1JqN2plbkhMZ09lZlRFYnc?oc=5",
+    "date": "Thu, 10 Dec 2026 17:32:00 GMT"
+   },
+   {
+    "title": "Canada passes controversial Bill C-22 expanding surveillance powers",
+    "source": "CyberInsider",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52YzRVZDB0SnBhblN5Uk9FNTE1V0xYYU9yUHlaSnYtV0M1YWtNZEtjdGdVQ0F2TlE4cGVHRmdzVGR3MlZiUW1oSXVaRW9vOXBUeFprMjQ0N2JIcEczRTBWeXhFRWs5eGMzenl5UTl5eTZHQQ?oc=5",
+    "date": "Thu, 10 Dec 2026 17:33:41 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
@@ -3289,6 +3294,12 @@
   ],
   "media": [
    {
+    "title": "MacKinnon says security is implicit in Canadian Space Launch Act",
+    "source": "SpaceQ",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RR1dIQjNFanhUUjBsNnB2QVBJYWVIaEVISjVTS2pneklFUE5IeVVQRXBkVzFGUlJ1VWFlUG9TQzcwZkZlLTM3bmkzX1AtbWJheGdyRkhnaUR2LVd5QjdsTVRjdkZLTXBDajRVdklxcjg1STJNVFZ6R1BoNkw?oc=5",
+    "date": "Thu, 10 Dec 2026 19:34:15 GMT"
+   },
+   {
     "title": "Hadfield tells MPs to pass the Canadian Space Launch Act now",
     "source": "SpaceQ",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaR2V1YUs1UXpvSmxJRmstNkNJaVd4MVA0cUJOSWo5OEt2UGlFT1BQOS1XN1lYQUNMQVhQNHB0eXFrXzZ6cmdGS0haNUdKRE1FOXlTTG10S1BCSEtjN0xBRmNlanJySDhnem4zb0xCVUxMZVJhaXc?oc=5",
@@ -3317,12 +3328,6 @@
     "source": "YouTube",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01X0Y0NmRCUDlIS2Y3S1piTVBnbGRUQ3lNOUlxVnhBZXZVZ1lpOURqUzkyMDVTcDV5eVM1S3o0ZHlsaTNIbEwzYkNRUDloVWo5T3BKcTJqM2Nsek9f?oc=5",
     "date": "Tue, 27 Oct 2026 18:01:52 GMT"
-   },
-   {
-    "title": "Bill C-28 Canadian Space Launch Act update; U.S. pact unsigned",
-    "source": "SpaceQ",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSnBtNENnWUc0a2dHYWt2Tnlta0xJRVkzRERYbkpldkt3N3J1WGZRMDJrclVENS00eW5jTG9DUGltM0tIS2NsV1piYUJyd2dKWW92V2V1MGJKWVZDZ1ByLUgyMi1FTFFlYXBJOS11UFNQa3F6N1pjSjV1ajdJMUQ1YWx3VUlHTGFUTVZtNGlMbzRvTlVUdVE?oc=5",
-    "date": "Mon, 05 Oct 2026 18:57:28 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-28",
@@ -4069,6 +4074,12 @@
     "date": "Tue, 08 Dec 2026 13:57:16 GMT"
    },
    {
+    "title": "Canada: OPC recommends four amendments to Safe Social Media Act",
+    "source": "DataGuidance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTgydGRTMXh1LWVlM2JvdUs0V01hcjBzemJBek1BZEFWSGc0ZUplaEkyaGxieTJLbnkxNnp2S2VJeklvRm9uZXNsNWExLWtnQm1aTllLNFhwTFFSRl9PRUZaU1dTd3huWS1SbVQ0bGVQbU1nWGRHc01aYnY5bXp4aV9QZUlCYTBlV2h6R1RNNlVGN2ZnWG5VMjNiZ3Y?oc=5",
+    "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+   },
+   {
     "title": "From guardrails to accountability: Bill C-34’s prescriptive regime for AI chatbots",
     "source": "Osler, Hoskin & Harcourt LLP",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTWtFZ3pTVlloUnRfZXl0QzB5WkdoSTdJQXZyUGtnQThvVmhGLUp2c2VmRU1fZk1SWEpEVTdrUzFoVlJGS2g4QlduQ2VyeDN1UU92NFB6dVExRWdheU1fc1JXVklhNmI4YjJvX2dLQXh2N3pjLXVCc2tzUzFiUU54S2FmdWd2ckpreGJXZjYtTEhmRVJGUUV2SGRiX0Z5SHc3dGxhVTdHR1Q3NmVfcFIxUGxGcWs2dU1FT2h1V0VTWk8?oc=5",
@@ -4079,12 +4090,6 @@
     "source": "Michael Geist -",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQXZtdWhwTG9IUjRYcHhkLXBpa2R3WDJhZmZvNWgxSE95VS1HTUdyM1ZRaHRGZ1BDbUJEdmx5WGdpY1BJeFpjNEk3cmVlR3Y1RXNEWGJid0M4QThkOXVVWDJUaHBzZzh2RHI2RU9ESTRpNjB4RFRlOHRYcWFPMkNzMEtnN2xpemw3bzdlbWF0NHdwYmlNSFhGa3FZd19DNlRkRFZrZVhiNGlWTUxmcTlQV08xQ1lsZDdUTHVEVHk4c0hhTnRZV2FTU3c1aWVNcVJ6?oc=5",
     "date": "Wed, 02 Dec 2026 13:04:16 GMT"
-   },
-   {
-    "title": "Legal Experts Question Constitutionality of Bill C-34",
-    "source": "Wisevoter",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYVIxSWNMNzdMV3JHNktxc2FMWjhlWlJYOE9ndHNVZjVicWZJcmlRVktyaGx2SkQ0LUVCZ1FabUpJQkU3enYxM214NmYxNjNfR2RINXZBWG5wYTZBeUMwRFp6VXY3UEFXenhfY0I2TE5RRWhQb0QwaXBHTTlCbDdTdHk0b2lId2tzam1CbDBrN2d6Tm41YlFXZw?oc=5",
-    "date": "Sat, 28 Nov 2026 02:43:52 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-34",
@@ -4485,7 +4490,7 @@
   "id": "C-39",
   "title": "Building Canada Strong Act",
   "longTitle": "An Act respecting certain measures to strengthen the economy",
-  "status": "At second reading in the Senate",
+  "status": "At consideration in committee in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -4495,10 +4500,15 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Transport and Leader of the Government in the House of Commons",
   "sponsorRiding": "Gatineau",
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-12-09",
+  "latestActivity": "Referral to committee",
+  "latestActivityDate": "2026-12-10",
   "latestActivityChamber": "Senate",
-  "committee": null,
+  "committee": {
+   "acronym": "CSCF",
+   "name": "Special Senate Committee on the Building Canada Strong Act",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/CSCF"
+  },
   "stages": [
    {
     "key": "houseFirstReading",
@@ -4523,7 +4533,7 @@
    {
     "key": "senateSecondReading",
     "label": "Second reading (Senate)",
-    "date": null
+    "date": "2026-12-10"
    },
    {
     "key": "senateThirdReading",
@@ -4720,40 +4730,40 @@
   ],
   "media": [
    {
-    "title": "Thousands of Canadians march against Carney's Bill C-39 as progressive momentum builds - YouTube",
-    "source": "Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KYzRIYk13aWptMFNjY0NvUmREd2ViM29RN2VUWkQ1NF9IQUF3YWktamdQSHN1QllrYldZ?oc=5",
-    "date": "Thu, 10 Dec 2026 00:28:49 GMT"
+    "title": "Bill C-39 passage met with protests",
+    "source": "The Eastern Door",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95bW81MTJJVmwtOEdybjZhLVJxWnppaUI4dEROaGlJVDF5RTZGX1Zkc2xDUUtWR0FLT0lodzlPWU9ueHJDbzc3ZlZfNXBPYzhPTFliUmU3bVVJVTRfNjFrbEc3Y05JRXdmQktKSFJ1SGdfXzVMTEE?oc=5",
+    "date": "Fri, 11 Dec 2026 04:13:15 GMT"
    },
    {
-    "title": "Chiefs announce opposition to the Building Canada Strong Act",
+    "title": "Letter to the Senate: Careful consideration of Bill C-39",
+    "source": "David Suzuki Foundation",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVFxeTh6d0lfcjVvamkwMFV4SS11SC1RQUhoRUdQc0FPbWVpajdxRlBOMjdEOFNGRVJyYW9sWWhDckJTazJCYWdqV19NQkhNUEt4MGF6UWxMVGRJdjJoclVKRTNhTUZzaF9JakZ2VnAwNVV5UzIyNFN2eG5EY1U5NzVUUWkwX0ZibzBPV1NiZVM3WkRvUTc4cS11Yk13OFpfdC1nS25LOV9DYkwwY25YcExR?oc=5",
+    "date": "Fri, 11 Dec 2026 00:07:37 GMT"
+   },
+   {
+    "title": "Opposition to C-39 just the beginning say grassroots organizers",
     "source": "APTN News",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTVRucUFkS1lGcWdBZEYzU0RqTzltbndKUGc0YmtTRklKMnZHaFMxdUR3anJhUU9YeDdjVUJHdVRiZzhUb1piNnVkUDJ5Y3dJX3hpV20wUUhHUkpIQ29zZEYtTHZjbkpIc2N3NElSTG04YWFzc2hXTjZOendmbDRpdWhuVklOQXBEVk92cFVqMWNkV19BREln?oc=5",
-    "date": "Thu, 10 Dec 2026 01:02:25 GMT"
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM1lGNnlobjljZ3JJYno2WlpveHVOWEhnT2dnS25jeGM1dDFycWZUeWxubUFkWHgyTFhqTDRuYjBhMXpPVnVDQVhMMHBOLUtzZGpmVWZGaE5fTl9IUHAtRGFnazRMbEJseVRjZHk1MlJvRjlOaTB3WjBaUHJpLXAzdlNVYV9la2tzcWZlRUxkNW9Vb09ScGhZU3Z0cDBmS3JTN2F4YWZfZXlUbzdCMDVaR0owSFFZRmZ5RXRiZ2Y2VXI2N1dXOG50ZFZzU2szaE9pMlhDVGhHY1NJSHdZd0E?oc=5",
+    "date": "Fri, 11 Dec 2026 00:56:15 GMT"
    },
    {
-    "title": "'There's still time to stop Bill C-39,' organizer says as protest shuts down Portage and Main",
-    "source": "CBC",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2ZFZHJlNW5wMVJWTVNVcUtDMGZnaHBueDFjOU9nYW9HTWNDc1NCSks0Qm8yNDcxR0U1VDFoeTlUUG0tNFhsY2lWaXVVUU0wN3daXzdULTZLVmxteDRkSXpKczViSFVHRHVTRlNHSm5lZ2xVMVZYOVJpSnJ4cXZMTA?oc=5",
-    "date": "Wed, 09 Dec 2026 02:11:54 GMT"
+    "title": "LETTER: Bill C-39 must not treat public trust as a 'blank cheque'",
+    "source": "BradfordToday.ca",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclhZa1JCY2o2QTd0eXdBczJZeXlPdkxLZmFzVG1yV25SemdlQ3lsSXRCSktWTzk3SnVZVmY0OFdQaHJiR0c3RnNId0h6cW9uMmhWTGRXekJiZ0lRbGVsdFd3aVRfZkk4bXJtRU5jcUdiZzZrV2lZRmZnY3dvSUR5ams4SWtjdGNtLTNZTEExbWtsVlJvNG9TNTB6bXFnNFpXZjRkUkp1NVRoQXpTQlZNYWJKMkpic1A4NWlId2ExUjQ?oc=5",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT"
    },
    {
-    "title": "A guide to Canada's Bill C-39",
-    "source": "The Narwhal",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYRTljQ2xJMmxZcUNzX0xOZ0NKR2ZIcTZiMVdhaDZwb2E2bUNoLW5zbXRvVkNsdHlFRDM2eDh0RFNUVVJzSU12THVMUURHWHJX?oc=5",
-    "date": "Wed, 09 Dec 2026 17:26:59 GMT"
+    "title": "Senators concerned over Bill C-39’s impact on Indigenous rights, duty to consult",
+    "source": "Village Report",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3hBV1JsOEVUSFB2WS10cURVcUxPa0EtVXctQXdTbWxSNUl0Zlh6M1BOc3NKcG9zSTN2N0tzRHlFRktqcERzRHg1cWVaSDIxTW9Vd0ttaEo0MTNSUVhhcHVzNVlYaDJsUzROQmp0VTJnYnlTemtoS3FUSWlQd3NxSXZ6TlVpeExibmc1MVJLV21WVWZQV1FlV3dIR0lNNlNrdDJpYTl5VmdIV1R1YXUwSm4za1ZMOHA5ZUk0dUJHSVdudG81eTdXTUJR?oc=5",
+    "date": "Fri, 11 Dec 2026 02:01:50 GMT"
    },
    {
-    "title": "Indigenous Leaders Urge Senate to Reject or Amend Bill C-39",
-    "source": "CPAC",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMzNaS0s1TkpNT1RmVWpRX0ZxZTZVV08yeGJSVlR4dkZEVGNqTGJ3UWg4UFlKQjBIRzhzS0p0bXpXRnVGcG5PNkhoNFhseTdhRUZrc3lWSzIyRV94NWRlbUJMMmgwVmtCQVRwN3Zralgtd3ZvQXZIUHY0cTRrZkNKMThGd3dTREtjQU03d2VRYVVqRGdYbWMyRjlraTNFMWZOVm9qYUNjWWdEZnRCY1RCNGdqQWVBZDlzWGJ0VGt0Yk1jeDZiOF9XbkNkZlZYTXJiX051UVZfTWVteGhNREE?oc=5",
-    "date": "Wed, 09 Dec 2026 13:57:56 GMT"
-   },
-   {
-    "title": "Dozens gather in Sudbury, Ont., to protest controversial Bill C-39",
-    "source": "CBC",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1Z1VLZjhsTEsxbjRmQkpLNWZ6S1M2dnY0NmxmQkE1cXpFQzFleUhhZEtiZjR3UjB2Z0pKNUQzQVZVOHRpQWNGbTh0S1dCM0xjd2xEUzJGUUNhYXNMOTJKbnk1VkhDRkV4ZExhczEyNnljUUo3QWRobjBKUWNKQQ?oc=5",
-    "date": "Wed, 09 Dec 2026 18:29:36 GMT"
+    "title": "As Bill C-39 faces Senate hurdles, another scary one is becoming law: Carney’s surveillance bill - YouTube",
+    "source": "Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82eGNwMl9KSXY1SC1sUHIyM2FuMHI5YWYyVkpMUDhIdHJMQ2h6T0duUXNFOEpVSVBmdllZ?oc=5",
+    "date": "Fri, 11 Dec 2026 00:35:05 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
@@ -4763,7 +4773,7 @@
   "id": "C-40",
   "title": "Strengthening Canada's Defence Sector Act",
   "longTitle": "An Act respecting production, procurement and investment in relation to national defence and national security",
-  "status": "At report stage in the House of Commons",
+  "status": "At consideration in committee in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -4773,10 +4783,15 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant",
   "sponsorRiding": "Louis-Hébert",
-  "latestActivity": "Debate at report stage",
-  "latestActivityDate": "2026-12-08",
-  "latestActivityChamber": "House of Commons",
-  "committee": null,
+  "latestActivity": "Referral to committee",
+  "latestActivityDate": "2026-12-10",
+  "latestActivityChamber": "Senate",
+  "committee": {
+   "acronym": "SECD",
+   "name": "Standing Senate Committee on National Security, Defence and Veterans Affairs",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/SECD"
+  },
   "stages": [
    {
     "key": "houseFirstReading",
@@ -4791,17 +4806,17 @@
    {
     "key": "houseThirdReading",
     "label": "Third reading (House)",
-    "date": null
+    "date": "2026-12-09"
    },
    {
     "key": "senateFirstReading",
     "label": "First reading (Senate)",
-    "date": null
+    "date": "2026-12-10"
    },
    {
     "key": "senateSecondReading",
     "label": "Second reading (Senate)",
-    "date": null
+    "date": "2026-12-10"
    },
    {
     "key": "senateThirdReading",
@@ -4915,7 +4930,7 @@
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-40",
-  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-40/as-amended-by-committee"
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/c-40/as-passed-by-the-house-of-commons"
  },
  {
   "id": "C-41",
@@ -5248,6 +5263,12 @@
   ],
   "media": [
    {
+    "title": "Bill C-43: Implementing Budget 2026 In The Financial Services Sector",
+    "source": "Legal 500",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjZjcWZXRk1sUUNJTldwTEhjUU8xYklZTTB0OURyZ0hwN2dYRlphRFFiWE5QR0U1UVB3MTQ4NWxZM1ZnQXBNV0tGRnlDNlZDMnpvaDJkV0lhMFRlelR0NDV0Tk9PWUlSWGRNNElpX2xjR0U4RzJPdFhmMFpnZXBZdzRFbTkyYUt0NnlSZEJUbkNHZEpmNlNSRzB1ODJkRzR2d0pjUHVYRlprWTV6TmQ2M2ZDQ1Z1b2lRZENPTTAtbjl5SHpLcWY4MEtjbVg?oc=5",
+    "date": "Thu, 10 Dec 2026 10:21:39 GMT"
+   },
+   {
     "title": "Bill C-43: Key Tax Developments",
     "source": "Alvarez & Marsal",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEF3eklLZ2hyRlNDdEFQYjA4WHU4R2VFYmc1YWdTSjRYYnV1NFktWFdCQmp5M3JFeGI4d0xsTjlIY2tqclJ1anoyYVJiZHpVN1VXaE9KaXdJYWo4aDAzcDVkUlJLX3IyVzlVVzdkeXRJalVyRkNSVlBzbWppQVZpZUEtQXlzd2JncXc?oc=5",
@@ -5276,12 +5297,6 @@
     "source": "St. Catharines Standard",
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQWJHbFNleGpqVmNtWTRXLWpPMWpzU0tfQXJKMzhEYVpXZ2NUOFdPeVhMVkJfT0xpR094aWJVaEMxX3F0eldCMXB2VHJQR0xYSVAzQm53VUQ4S1NibmdvcTR6dFBfcWJFZTVISmVOTU9DeVZjU1BVMUM2Y3MxcmJaWUlJSE1IdjBWdmVNbEs5OGlrZHNyVXlIM05VcWphZi0xUl93ZjZibkhYdlJiM3c5OVpjNmlGeEdzVTBFTlVFV00tQXBwbVNZNlpTUTg1RTNUa3lkZ2pqUmgwdmFFX2lWR0tXTk5OYkxQZXNtY0RkakdSQndpcmNJSjdwMzZMX01FVmk0UnRMOFVES0JFcmdDRw?oc=5",
     "date": "Tue, 01 Dec 2026 17:30:51 GMT"
-   },
-   {
-    "title": "Canada Budget 2026 Bill C-43: What the Latest Measures Could Mean for Household Finances",
-    "source": "kalkine.ca",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFJDUFFVX1paMUYyNm1vaEJBbFBBXzMzZW1CbzFRWTZGdnBhS0M2cGgyeHhkUEtuT0Y2SGp4SkhyVHozRjlnR1FOS3hVM3hfbEE3ZmF5WmJnczVjNUtjS0tYRGxwajlsaDFtbTlQXzZFWGlWazFWdkJCT0k1TTNxSDVQdTNYXzZ5XzVRWXcwRDMycVg5ZzVaSjNiSmNRU2lpTHEwSmh2YURsYTlmaUZlVDdrUTdmOHRKQmVDWlFTY3Z5elhzTXdNY3dRanRKZw?oc=5",
-    "date": "Sat, 28 Nov 2026 08:12:00 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
@@ -5291,7 +5306,7 @@
   "id": "C-44",
   "title": "Appropriation Act No. 4, 2026-27",
   "longTitle": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-  "status": "House of Commons bill awaiting first reading in the Senate",
+  "status": "At third reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -5301,9 +5316,9 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "President of the Treasury Board",
   "sponsorRiding": "Brampton—Chinguacousy Park",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-12-08",
-  "latestActivityChamber": "House of Commons",
+  "latestActivity": "Second reading",
+  "latestActivityDate": "2026-12-10",
+  "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
    {
@@ -5329,7 +5344,7 @@
    {
     "key": "senateSecondReading",
     "label": "Second reading (Senate)",
-    "date": null
+    "date": "2026-12-10"
    },
    {
     "key": "senateThirdReading",
@@ -5634,7 +5649,7 @@
   "id": "S-5",
   "title": "Connected Care for Canadians Act",
   "longTitle": "An Act respecting the interoperability of health information technology and to prohibit data blocking by health information technology vendors",
-  "status": "At second reading in the House of Commons",
+  "status": "At consideration in committee in the House of Commons",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "Senate",
@@ -5644,10 +5659,15 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Debate at second reading",
-  "latestActivityDate": "2026-11-05",
+  "latestActivity": "Second reading and referral to committee",
+  "latestActivityDate": "2026-12-09",
   "latestActivityChamber": "House of Commons",
-  "committee": null,
+  "committee": {
+   "acronym": "HESA",
+   "name": "Standing Committee on Health",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/HESA"
+  },
   "stages": [
    {
     "key": "senateFirstReading",
@@ -5672,7 +5692,7 @@
    {
     "key": "houseSecondReading",
     "label": "Second reading (House)",
-    "date": null
+    "date": "2026-12-09"
    },
    {
     "key": "houseThirdReading",
@@ -5793,7 +5813,7 @@
   "id": "S-7",
   "title": "Cutting Red Tape for All Canadians Act",
   "longTitle": "An Act to modernize certain regulatory and administrative processes",
-  "status": "At consideration in committee in the Senate",
+  "status": "At report stage in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "Senate",
@@ -5803,8 +5823,8 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Referral to committee",
-  "latestActivityDate": "2026-11-18",
+  "latestActivity": "Committee report presented",
+  "latestActivityDate": "2026-12-10",
   "latestActivityChamber": "Senate",
   "committee": {
    "acronym": "BANC",
@@ -5852,6 +5872,12 @@
   "partyPositions": null,
   "votes": [],
   "media": [
+   {
+    "title": "Our Appearance Before the Senate Standing Committee on Banking, Commerce and the Economy on Bill S-7",
+    "source": "Canadian Chamber of Commerce",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1JBdVhkb3J2NHdfSUQ0NmEzRXhrRTYxd19SUXlxX3lET1FtcVpmLVlaT0h2a2JSTmRJbEVPd0swcGY1aWY5cEdHeGxsa0xXNGtrRUhoeGdYb1hoTExRMVZmQXpjblFzSDNzWTJPTmpFS2FvdFFkdVZ4NjNLeERVbEtJLS16Z2gwLU5oY2hHNkV0OS04NHg0RzNfVW8ycTVBYnBDYTF0TGJPUlRqcm03QW10QTludW5XTEJIOHV1aks?oc=5",
+    "date": "Thu, 10 Dec 2026 17:19:37 GMT"
+   },
    {
     "title": "Our Reaction to Bill S-7, A Legislation to Reduce Red Tape and Support Economic Growth and Competitiveness",
     "source": "Canadian Chamber of Commerce",
@@ -5930,6 +5956,12 @@
     "source": "Wisevoter",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazl1cXVhUGgwRW4weEQxMTF4QmtsNWFUM29PV1RuU0RLekhHdl91b3V0eHRRYVBxRlQ1NEVFZ2pBS0lvaHpybWFPNjVra254aU0zYVEtbVM4cXgzVUxHNXlJRmlwVTRHOG1GdHpxYXZ2MURScnVycjFQMlpKYWY2Q3M5Sm43TW1x?oc=5",
     "date": "Wed, 09 Dec 2026 22:35:00 GMT"
+   },
+   {
+    "title": "CBA submission on Bill S-8, the Combatting Financial Crimes and Drug Trafficking Act",
+    "source": "Canadian Bankers Association",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1RHXzlxTFdCQ0I5c0lLaHJ1WnRPN1lnckxhZWZtVGxkQXBFSGtrZnRkZmpReVVqX09fNVpTTW9WNFJNbDQzT0twVUdPQk04WkN6bGJzNVZMYVlxckI2cWQxYXNSX3pHYmlWYk83OVlPN1VNb2VweTJYNGNFUDRkZmI3aWpzTFMtbi1oUXl1OFZXekZ2bEVULURn?oc=5",
+    "date": "Wed, 09 Dec 2026 08:00:00 GMT"
    },
    {
     "title": "Bill S-8 Would Let Police Seize Mailed Drugs",
@@ -13354,9 +13386,9 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Vancouver Kingsway",
-  "latestActivity": null,
-  "latestActivityDate": "0001-01-01",
-  "latestActivityChamber": null,
+  "latestActivity": "Introduction and first reading",
+  "latestActivityDate": "2026-12-09",
+  "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
    {
@@ -13415,9 +13447,9 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "North York",
-  "latestActivity": null,
-  "latestActivityDate": "0001-01-01",
-  "latestActivityChamber": null,
+  "latestActivity": "Introduction and first reading",
+  "latestActivityDate": "2026-12-09",
+  "latestActivityChamber": "House of Commons",
   "committee": null,
   "stages": [
    {
@@ -14855,7 +14887,7 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "First reading",
+  "latestActivity": "Placed in the Order of Precedence",
   "latestActivityDate": "2026-12-09",
   "latestActivityChamber": "House of Commons",
   "committee": null,
