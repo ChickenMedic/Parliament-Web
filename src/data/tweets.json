@@ -1,6 +1,19 @@
 {
   "liberal_party": [
     {
+      "id": "2131767325045248120",
+      "content": "\"We now have the highest foreign direct investment in the G7.\" – Mark Carney https://t.co/NpKdapJrIA",
+      "date": "2026-12-12T15:05:11.000Z",
+      "metrics": {
+        "bookmark_count": 15,
+        "impression_count": 37032,
+        "like_count": 440,
+        "quote_count": 40,
+        "reply_count": 671,
+        "retweet_count": 102
+      }
+    },
+    {
       "id": "2131518961863066031",
       "content": "A real plan to reduce emissions, drive down costs, and build a competitive, net-zero economy:\n \n✅Doubling our electricity supply.\n✅Doubling the share of electricity we use.\n✅Doubling the energy productivity of our economy. https://t.co/GroUJRbN0Y",
       "date": "2026-12-11T22:38:16.000Z",
@@ -116,22 +129,35 @@
         "reply_count": 0,
         "retweet_count": 90
       }
-    },
-    {
-      "id": "2130174036227289423",
-      "content": "Thank you, Guy Cormier, for championing a stronger future for Laurier—Sainte-Marie, for Québecers, and for all Canadians.\n\nYou and your team ran a strong campaign, and together, we’ll keep building a more prosperous Canada. https://t.co/uR3WgHe34B",
-      "date": "2026-12-08T05:34:01.000Z",
-      "metrics": {
-        "bookmark_count": 2,
-        "impression_count": 6326,
-        "like_count": 187,
-        "quote_count": 5,
-        "reply_count": 50,
-        "retweet_count": 22
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2131832710687764781",
+      "content": "RT @PierrePoilievre: Praying for the people of Serbia after the devastating explosion in Barič.\n\nCanada stands with the victims, their families and the Serbian-Canadian community.",
+      "date": "2026-12-12T19:25:00.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 174,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 74
+      }
+    },
+    {
+      "id": "2131776920995991812",
+      "content": "RT @PierrePoilievre: Carney Liberals lied to scare you into voting for them.\n\nThey made propaganda buttons that they pretended came from Conservatives. \n\nAfter a lawsuit, they admit it. Remember that next time they slander Conservatives or the next time they claim they need censorship powers to https://t.co/VA6UmXePsD",
+      "date": "2026-12-12T15:43:19.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 186,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2248
+      }
+    },
     {
       "id": "2131633192507498584",
       "content": "RT @PierrePoilievre: May the victory of the Maccabees and the story of Hanukkah forever remind us that even in the darkest of times, light endures.\n\nChag Hanukkah Sameach! https://t.co/OHqa1Iko7y",
@@ -234,32 +260,6 @@
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 338
-      }
-    },
-    {
-      "id": "2130426779110457569",
-      "content": "RT @PierrePoilievre: Under this Liberal government, criminals are empowered to terrorize families, commit brazen violent crimes, and unleash chaos in our communities.\n\nConservatives are calling on Liberals to adopt MP @ArpanKhanna's motion today:\n\nImpose 5-year mandatory minimum sentences for violent https://t.co/9GRSw4Te2T",
-      "date": "2026-12-08T22:18:20.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 142,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 124
-      }
-    },
-    {
-      "id": "2130313970237989051",
-      "content": "Thank you to every Conservative candidate and campaign team for the time and energy you put into these by-elections.\n\nAt the doors and on the phones, you shared our Conservative plan to save Canadians money, keep our communities safe, fix the broken immigration system, and https://t.co/j6QD3c7LE3",
-      "date": "2026-12-08T14:50:04.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5344,
-        "like_count": 179,
-        "quote_count": 1,
-        "reply_count": 60,
-        "retweet_count": 33
       }
     }
   ],
@@ -793,6 +793,110 @@
   ],
   "MarkJCarney": [
     {
+      "id": "2131917302673141845",
+      "content": "Our new free trade agreement with India is a game changer.\n\nWe’re eliminating tariffs on more than 95% of what Canada sells to India.\n\nThat means greater access and more opportunities for Canadian workers and businesses in the world’s fastest-growing major economy.\n\nRead more:",
+      "date": "2026-12-13T01:01:08.000Z",
+      "metrics": {
+        "bookmark_count": 183,
+        "impression_count": 204726,
+        "like_count": 3124,
+        "quote_count": 97,
+        "reply_count": 854,
+        "retweet_count": 484
+      }
+    },
+    {
+      "id": "2131914469987041363",
+      "content": "Notre nouvel accord de libre-échange avec l'Inde change la donne.\n\nNous supprimons les droits de douane sur plus de 95 % des produits que le Canada exporte vers l'Inde.\n\nCela se traduit par un meilleur accès et davantage d'opportunités pour les travailleurs et les entreprises du",
+      "date": "2026-12-13T00:49:53.000Z",
+      "metrics": {
+        "bookmark_count": 37,
+        "impression_count": 48207,
+        "like_count": 994,
+        "quote_count": 17,
+        "reply_count": 170,
+        "retweet_count": 160
+      }
+    },
+    {
+      "id": "2131889856896733184",
+      "content": "Canada and India have successfully concluded negotiations on a new free trade agreement in just ten months.\n \nCreating more exports, more investment and more prosperity for the people of our nations. https://t.co/x8jXf7udfT",
+      "date": "2026-12-12T23:12:05.000Z",
+      "metrics": {
+        "bookmark_count": 150,
+        "impression_count": 153903,
+        "like_count": 6916,
+        "quote_count": 85,
+        "reply_count": 662,
+        "retweet_count": 993
+      }
+    },
+    {
+      "id": "2131889284584178129",
+      "content": "Le Canada et l'Inde ont mené à bien les négociations relatives à un nouvel accord de libre-échange en seulement dix mois.\n \nCet accord générera plus d’exportations, plus d'investissements et plus de prospérité pour les populations de nos deux pays. https://t.co/9WzWh3hbbt",
+      "date": "2026-12-12T23:09:48.000Z",
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 30693,
+        "like_count": 1256,
+        "quote_count": 13,
+        "reply_count": 72,
+        "retweet_count": 204
+      }
+    },
+    {
+      "id": "2131870127541096731",
+      "content": "Canada and India are two confident, ambitious nations choosing to build. Together, we are creating a more prosperous future for both our peoples.\n\nWelcome to Canada, Prime Minister @narendramodi. https://t.co/DHcuNyZsKn",
+      "date": "2026-12-12T21:53:41.000Z",
+      "metrics": {
+        "bookmark_count": 68,
+        "impression_count": 132678,
+        "like_count": 4305,
+        "quote_count": 61,
+        "reply_count": 753,
+        "retweet_count": 519
+      }
+    },
+    {
+      "id": "2131869549289197847",
+      "content": "Le Canada et l'Inde sont deux pays sûrs d'eux-mêmes et ambitieux qui ont choisi de bâtir. Ensemble, nous créons un avenir plus prospère pour nos deux peuples.\n\nBienvenue au Canada, Monsieur le Premier Ministre @narendramodi. https://t.co/apiSRLeth1",
+      "date": "2026-12-12T21:51:23.000Z",
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 42449,
+        "like_count": 1223,
+        "quote_count": 22,
+        "reply_count": 293,
+        "retweet_count": 174
+      }
+    },
+    {
+      "id": "2131781514677334505",
+      "content": "On behalf of Canadians, I offer my deepest condolences to all those suffering in Barič, Serbia, right now.\n\nThe loss of life, the hundreds of people injured, and the scale of the destruction caused by the explosions is devastating.\n\nThank you to the firefighters, health care",
+      "date": "2026-12-12T16:01:34.000Z",
+      "metrics": {
+        "bookmark_count": 91,
+        "impression_count": 302658,
+        "like_count": 4946,
+        "quote_count": 18,
+        "reply_count": 339,
+        "retweet_count": 588
+      }
+    },
+    {
+      "id": "2131781364038934994",
+      "content": "Au nom des Canadiennes et des Canadiens, j'adresse mes plus sincères condoléances à toutes les personnes qui souffrent en ce moment même à Barič, en Serbie.\n\nLes pertes humaines, les centaines de blessés et l'ampleur des dégâts causés par les explosions sont accablants.\n\nMerci",
+      "date": "2026-12-12T16:00:58.000Z",
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 76117,
+        "like_count": 2557,
+        "quote_count": 10,
+        "reply_count": 101,
+        "retweet_count": 325
+      }
+    },
+    {
       "id": "2131483606455300124",
       "content": "Russia’s attacks on innocent Ukrainian civilians travelling by bus in Zaporizhzhia are unconscionable.\n\nAs I told President @ZelenskyyUa when we spoke last week, Canada will continue to stand shoulder to shoulder with Ukraine, providing the support it needs to defend its",
       "date": "2026-12-11T20:17:47.000Z",
@@ -817,113 +921,48 @@
         "reply_count": 311,
         "retweet_count": 673
       }
-    },
-    {
-      "id": "2131449351369339279",
-      "content": "We have a plan to fight climate change and build a more sustainable, prosperous economy.\n\nBecause the decisions we make today will shape the way our children live tomorrow.\n\nWatch the new edition of Forward Guidance: https://t.co/i2ISZC77sp https://t.co/nCEiR9Mppo",
-      "date": "2026-12-11T18:01:40.000Z",
-      "metrics": {
-        "bookmark_count": 27,
-        "impression_count": 43961,
-        "like_count": 572,
-        "quote_count": 58,
-        "reply_count": 1150,
-        "retweet_count": 141
-      }
-    },
-    {
-      "id": "2131449246062616728",
-      "content": "Nous avons un plan pour lutter contre les changements climatiques et bâtir une économie plus durable et prospère.\n\nCar les décisions que nous prenons aujourd’hui influenceront la vie de nos enfants demain.\n\nRegardez le nouvel épisode de La ligne de conduite : https://t.co/7MrJkBNt9X",
-      "date": "2026-12-11T18:01:15.000Z",
-      "metrics": {
-        "bookmark_count": 4,
-        "impression_count": 20042,
-        "like_count": 323,
-        "quote_count": 15,
-        "reply_count": 253,
-        "retweet_count": 67
-      }
-    },
-    {
-      "id": "2131402024025813247",
-      "content": "Today, the Canada Child Benefit payment goes out to families — helping 6 million kids across the country.\n\nWe raised it earlier this year and now parents can get over $8,000 a year per child. Money where it matters most. https://t.co/YJdzhuTwec",
-      "date": "2026-12-11T14:53:36.000Z",
-      "metrics": {
-        "bookmark_count": 9,
-        "impression_count": 34687,
-        "like_count": 547,
-        "quote_count": 22,
-        "reply_count": 345,
-        "retweet_count": 127
-      }
-    },
-    {
-      "id": "2131401926512144603",
-      "content": "Aujourd’hui, l’Allocation canadienne pour enfants est versée aux familles; elle profite à 6 millions d’enfants partout au pays.\n\nNous l’avons bonifiée en début d’année, de sorte que les parents peuvent désormais recevoir plus de 8 000 $ par année, par enfant. De l’argent là où https://t.co/80Hq0YJcvI",
-      "date": "2026-12-11T14:53:13.000Z",
-      "metrics": {
-        "bookmark_count": 6,
-        "impression_count": 20203,
-        "like_count": 252,
-        "quote_count": 4,
-        "reply_count": 125,
-        "retweet_count": 53
-      }
-    },
-    {
-      "id": "2131126096078762048",
-      "content": "Canada's new foreign intelligence service will do more than help us understand the world. It will give us greater agency in it. https://t.co/2NY2QdY3he",
-      "date": "2026-12-10T20:37:10.000Z",
-      "metrics": {
-        "bookmark_count": 28,
-        "impression_count": 51882,
-        "like_count": 887,
-        "quote_count": 31,
-        "reply_count": 378,
-        "retweet_count": 162
-      }
-    },
-    {
-      "id": "2131125524973973680",
-      "content": "Le nouveau service de renseignement étranger du Canada fera plus que nous aider à comprendre le monde : il nous permettra d’y jouer un rôle plus actif. https://t.co/O11UaZ5Eas",
-      "date": "2026-12-10T20:34:54.000Z",
-      "metrics": {
-        "bookmark_count": 12,
-        "impression_count": 20835,
-        "like_count": 359,
-        "quote_count": 4,
-        "reply_count": 101,
-        "retweet_count": 58
-      }
-    },
-    {
-      "id": "2131077310103052369",
-      "content": "Today, we launched Canada’s Intelligence Strategy.\n\nTo detect and deter threats before they reach our shores. To see and seize opportunities before they are apparent to others. To protect our economic security and the safety of Canadians.\n\nWe’re securing Canada’s information https://t.co/ujNiKaQ8Wu",
-      "date": "2026-12-10T17:23:18.000Z",
-      "metrics": {
-        "bookmark_count": 230,
-        "impression_count": 149121,
-        "like_count": 3847,
-        "quote_count": 123,
-        "reply_count": 836,
-        "retweet_count": 688
-      }
-    },
-    {
-      "id": "2131076175195722155",
-      "content": "Aujourd’hui, nous avons lancé la Stratégie canadienne du renseignement.\n\nSon objectif : détecter et déjouer les menaces avant qu’elles ne touchent notre pays, cerner et saisir les possibilités avant que d’autres ne le fassent, et protéger notre économie, notre souveraineté et la https://t.co/ofAS7ReUAs",
-      "date": "2026-12-10T17:18:48.000Z",
-      "metrics": {
-        "bookmark_count": 47,
-        "impression_count": 43868,
-        "like_count": 1693,
-        "quote_count": 20,
-        "reply_count": 357,
-        "retweet_count": 291
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2131827115901571355",
+      "content": "Praying for the people of Serbia after the devastating explosion in Barič.\n\nCanada stands with the victims, their families and the Serbian-Canadian community.",
+      "date": "2026-12-12T19:02:46.000Z",
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 38774,
+        "like_count": 1079,
+        "quote_count": 5,
+        "reply_count": 117,
+        "retweet_count": 74
+      }
+    },
+    {
+      "id": "2131826973781467396",
+      "content": "Mes pensées vont au peuple serbe après l'explosion dévastatrice survenue à Baric.\n\nLe Canada est aux côtés des victimes, de leurs familles et de la communauté serbo-canadienne.",
+      "date": "2026-12-12T19:02:12.000Z",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 28885,
+        "like_count": 449,
+        "quote_count": 2,
+        "reply_count": 17,
+        "retweet_count": 25
+      }
+    },
+    {
+      "id": "2131756301495538032",
+      "content": "Carney Liberals lied to scare you into voting for them.\n\nThey made propaganda buttons that they pretended came from Conservatives. \n\nAfter a lawsuit, they admit it. Remember that next time they slander Conservatives or the next time they claim they need censorship powers to https://t.co/VA6UmXePsD",
+      "date": "2026-12-12T14:21:23.000Z",
+      "metrics": {
+        "bookmark_count": 465,
+        "impression_count": 120108,
+        "like_count": 7359,
+        "quote_count": 131,
+        "reply_count": 555,
+        "retweet_count": 2248
+      }
+    },
     {
       "id": "2131528991391863127",
       "content": "May the victory of the Maccabees and the story of Hanukkah forever remind us that even in the darkest of times, light endures.\n\nChag Hanukkah Sameach! https://t.co/OHqa1Iko7y",
@@ -1013,45 +1052,6 @@
         "quote_count": 36,
         "reply_count": 257,
         "retweet_count": 725
-      }
-    },
-    {
-      "id": "2131387727484436898",
-      "content": "Michael Kram has been a valued member of our Conservative team since the day he was elected.\n\nFor more than 7 years, he has served the people of Regina–Wascana and fought to save people money, get tough on crime, and put Canada first.\n\nOn behalf of our Conservative team, thank https://t.co/wDyjCuhaQh",
-      "date": "2026-12-11T13:56:48.000Z",
-      "metrics": {
-        "bookmark_count": 11,
-        "impression_count": 39504,
-        "like_count": 581,
-        "quote_count": 12,
-        "reply_count": 114,
-        "retweet_count": 69
-      }
-    },
-    {
-      "id": "2131208482858922456",
-      "content": "Two young boys gone far too soon. No parent should ever have to bury a child, let alone two.\n\nOur family is praying for theirs, and everyone in that close-knit community who is hurting tonight. \n\nMay God hold them close and give them strength in the days ahead. https://t.co/7W6HkzkWTC",
-      "date": "2026-12-11T02:04:32.000Z",
-      "metrics": {
-        "bookmark_count": 4,
-        "impression_count": 22520,
-        "like_count": 495,
-        "quote_count": 2,
-        "reply_count": 29,
-        "retweet_count": 62
-      }
-    },
-    {
-      "id": "2131208055006343674",
-      "content": "Deux jeunes garçons partis beaucoup trop tôt. Aucun parent ne devrait avoir à enterrer son enfant, encore moins deux.\n\nNotre famille prie pour la leur, ainsi que pour tous les membres de cette communauté unie qui souffrent ce soir.\n\nQue Dieu leur donne la force d'affronter les https://t.co/WOBR2kmVwU",
-      "date": "2026-12-11T02:02:50.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 12519,
-        "like_count": 97,
-        "quote_count": 0,
-        "reply_count": 10,
-        "retweet_count": 15
       }
     }
   ]

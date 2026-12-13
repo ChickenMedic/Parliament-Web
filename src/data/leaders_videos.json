@@ -1,33 +1,97 @@
 {
  "pm": {
-  "own": [],
-  "coverage": [
+  "own": [
    {
-    "videoId": "cLoHchJ2tWA",
-    "title": "Former Liberal minister calls on caucus to push back against Carney's control | Power & Politics",
-    "date": "2026-12-12T00:08:41+00:00",
-    "thumbnail": "https://i4.ytimg.com/vi/cLoHchJ2tWA/hqdefault.jpg",
-    "channel": "CBC News"
+    "videoId": "Zh10k2EBwYs",
+    "title": "Prime Minister Carney highlights Canada’s new Net-Zero Action Agenda",
+    "date": "2026-12-08T22:08:30+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/Zh10k2EBwYs/hqdefault.jpg",
+    "channel": "Prime Minister of Canada"
    },
    {
-    "videoId": "i4A8hn0K_K0",
-    "title": "Guilbeault dénonce le virage fossile du gouvernement Carney",
-    "date": "2026-12-11T20:00:05+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/i4A8hn0K_K0/hqdefault.jpg",
+    "videoId": "H8haXPAuFSo",
+    "title": "Prime Minister Carney lists the Mackenzie Valley Highway  as a project of national interest",
+    "date": "2026-11-30T17:37:43+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/H8haXPAuFSo/hqdefault.jpg",
+    "channel": "Prime Minister of Canada"
+   }
+  ],
+  "coverage": [
+   {
+    "videoId": "bdpzTsN425A",
+    "title": "Carney and Modi meeting ends with historic Canada-India free trade agreement",
+    "date": "2026-12-13T04:01:35+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/bdpzTsN425A/hqdefault.jpg",
+    "channel": "CTV News"
+   },
+   {
+    "videoId": "z2yaOFARAPM",
+    "title": "PM Carney on Canada-India free trade agreement - December 12, 2026",
+    "date": "2026-12-13T02:01:05+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/z2yaOFARAPM/hqdefault.jpg",
     "channel": "CPAC"
+   },
+   {
+    "videoId": "-8Wnv20nC1Q",
+    "title": "Carney pushes global AI rules at G20",
+    "date": "2026-12-13T01:03:26+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/-8Wnv20nC1Q/hqdefault.jpg",
+    "channel": "CTV News"
+   },
+   {
+    "videoId": "FguxokhXm9Q",
+    "title": "PM Carney, GG Arbour and Indian PM Modi speak in Ottawa – December 12, 2026",
+    "date": "2026-12-13T00:40:56+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/FguxokhXm9Q/hqdefault.jpg",
+    "channel": "CPAC"
+   },
+   {
+    "videoId": "2dZWdAysG4Y",
+    "title": "Carney, Modi wrap up negotiations on Canada-India trade deal | FULL",
+    "date": "2026-12-12T22:10:24+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/2dZWdAysG4Y/hqdefault.jpg",
+    "channel": "Global News"
+   },
+   {
+    "videoId": "C3yTaZth7As",
+    "title": "'Great honour' to welcome Indian PM Modi back to Canada: Carney",
+    "date": "2026-12-12T21:37:04+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/C3yTaZth7As/hqdefault.jpg",
+    "channel": "CBC News"
    }
   ]
  },
  "opposition": {
-  "own": [],
-  "coverage": [
+  "own": [
    {
-    "videoId": "7o1dUyv9VMQ",
-    "title": "Will Conservatives ever win under Poilievre? | West of Centre",
-    "date": "2026-12-11T19:08:45+00:00",
-    "thumbnail": "https://i4.ytimg.com/vi/7o1dUyv9VMQ/hqdefault.jpg",
-    "channel": "CBC News"
+    "videoId": "cx6FnHY4pAI",
+    "title": "Chag Hanukkah Sameach!",
+    "date": "2026-12-11T23:18:09+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/cx6FnHY4pAI/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "DEHkyq046tU",
+    "title": "Liberals know that their laws are releasing repeat violent criminals",
+    "date": "2026-12-09T13:16:04+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/DEHkyq046tU/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "YxXX5IFcdEQ",
+    "title": "Get out to vote Conservative.",
+    "date": "2026-12-07T01:47:57+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/YxXX5IFcdEQ/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "yz_NmSnOaUM",
+    "title": "ONLY voting Conservative on Monday will bring down crime, cost of living, and immigration.",
+    "date": "2026-12-06T15:13:14+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/yz_NmSnOaUM/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
    }
-  ]
+  ],
+  "coverage": []
  }
 }
