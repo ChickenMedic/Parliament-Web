@@ -1,6 +1,32 @@
 {
   "liberal_party": [
     {
+      "id": "2132251338767581266",
+      "content": "Today, we mourn the immense loss of Paul Martin. Our thoughts and deepest condolences are with his family and loved ones. https://t.co/w3hfoDCETw",
+      "date": "2026-12-13T23:08:29.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6082,
+        "like_count": 247,
+        "quote_count": 4,
+        "reply_count": 24,
+        "retweet_count": 73
+      }
+    },
+    {
+      "id": "2132139653423628426",
+      "content": "Canada has what the world wants, and we're deepening our partnerships abroad to open new markets for Canadian businesses and create new opportunities for Canadian workers. https://t.co/bLPkWSiKLO",
+      "date": "2026-12-13T15:44:41.000Z",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 8363,
+        "like_count": 124,
+        "quote_count": 7,
+        "reply_count": 333,
+        "retweet_count": 29
+      }
+    },
+    {
       "id": "2131767325045248120",
       "content": "\"We now have the highest foreign direct investment in the G7.\" – Mark Carney https://t.co/NpKdapJrIA",
       "date": "2026-12-12T15:05:11.000Z",
@@ -102,32 +128,6 @@
         "quote_count": 23,
         "reply_count": 433,
         "retweet_count": 41
-      }
-    },
-    {
-      "id": "2130379661976740140",
-      "content": "RT @Joanne_NL: We're putting $60 million into ASPIRE, a new fund for groups restoring wild Atlantic salmon rivers. If your group does this work, sign up now: https://t.co/XXea18aiS8 https://t.co/h3jKnAGlCc",
-      "date": "2026-12-08T19:11:06.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 370,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      }
-    },
-    {
-      "id": "2130379654590566456",
-      "content": "RT @MarkJCarney: Budget 2026 lays out our plan to end homelessness in Canada over the next decade.\n\nWe’re building on what front-line workers have taught us — bringing help, housing, and health care together.\n\nBecause Canada’s strength should be put to work for those who need it most.",
-      "date": "2026-12-08T19:11:04.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 170,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 90
       }
     }
   ],
@@ -265,6 +265,19 @@
   ],
   "NDP": [
     {
+      "id": "2132227565368828169",
+      "content": "RT @HMcPhersonNDP: This is absolutely appalling.\n\nIs the Liberal government not only failing to protect public health care but actively helping Danielle Smith and the UCP dismantle it?\n\nThe federal government has a responsibility to enforce the Canada Health Act, not help provinces circumvent it. https://t.co/lbQnVgZF9f",
+      "date": "2026-12-13T21:34:01.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 91,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 207
+      }
+    },
+    {
       "id": "2131535137460642128",
       "content": "RT @HMcPhersonNDP: A fairer pension that wouldn’t cost AltaSteel a dime. That’s all USW Local 5220 workers are asking for.\n\nInstead, the company locked them out weeks before Christmas.\n\nProud to stand on the picket line in Edmonton today. New Democrats stand in solidarity with these workers.🧡✊ https://t.co/3bxvZDGsq7",
       "date": "2026-12-11T23:42:33.000Z",
@@ -380,22 +393,22 @@
         "reply_count": 0,
         "retweet_count": 4
       }
-    },
-    {
-      "id": "2130772072477642947",
-      "content": "Yesterday, @avilewis and our NDP MPs joined thousands of people across the country to fight back against Bill C-39.\n\nLed by Indigenous youth organizers, Canadians from Vancouver to Yellowknife to Halifax and every community in between, mobilized together to reject the Liberals' https://t.co/gBpzTJKmqR",
-      "date": "2026-12-09T21:10:24.000Z",
-      "metrics": {
-        "bookmark_count": 2,
-        "impression_count": 2945,
-        "like_count": 103,
-        "quote_count": 2,
-        "reply_count": 7,
-        "retweet_count": 32
-      }
     }
   ],
   "BlocQuebecois": [
+    {
+      "id": "2132234067730919523",
+      "content": "RT @yfblanchet: J’adresse mes condoléances à tous les proches, parents et collègues de l’ancien premier ministre Paul Martin. Je souhaite aux gens qui l’ont apprécié et aimé de garder le meilleur des souvenirs de sa vie publique et de sa vie auprès des siens.",
+      "date": "2026-12-13T21:59:51.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 23,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 10
+      }
+    },
     {
       "id": "2130763841420009868",
       "content": "La nouvelle politique étrangère du Canada serait basée sur une « approche à géométrie variable ». Traduisons : pour faciliter la business avec les régimes oppressifs, le gouvernement du Canada abandonne ses valeurs. https://t.co/56odWk8YS7",
@@ -511,19 +524,6 @@
         "quote_count": 1,
         "reply_count": 9,
         "retweet_count": 35
-      }
-    },
-    {
-      "id": "2128239277477908917",
-      "content": "Aujourd’hui, les libéraux ont choisi d’ignorer ceux et celles qui ont bâti notre société. Le gouvernement Carney maintient sa discrimination injustifiée envers les aînés de 65 à 74 ans. Leur position est claire : les libéraux préfèrent soutenir les pétrolières que nos aînés. https://t.co/0oYLD6xJVF",
-      "date": "2026-12-02T21:25:59.000Z",
-      "metrics": {
-        "bookmark_count": 2,
-        "impression_count": 792,
-        "like_count": 25,
-        "quote_count": 0,
-        "reply_count": 6,
-        "retweet_count": 18
       }
     }
   ],
@@ -793,6 +793,84 @@
   ],
   "MarkJCarney": [
     {
+      "id": "2132323018714362176",
+      "content": "Paul Martin was a generational Finance Minister. A principled Prime Minister. \n\nA great Canadian. https://t.co/XfooMEDEmn",
+      "date": "2026-12-14T03:53:18.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6695,
+        "like_count": 222,
+        "quote_count": 5,
+        "reply_count": 22,
+        "retweet_count": 39
+      }
+    },
+    {
+      "id": "2132322880281297399",
+      "content": "Paul Martin était un ministre des Finances exceptionnel. Un premier ministre attaché à ses principes.\n\nUn grand Canadien. https://t.co/Yb2AEQ4S2J",
+      "date": "2026-12-14T03:52:45.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4983,
+        "like_count": 63,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 9
+      }
+    },
+    {
+      "id": "2132231513420755196",
+      "content": "Today, I join Canadians in mourning the loss of the Right Honourable Paul Martin, Canada’s 21st Prime Minister.\n\nMr. Martin leaves behind an extraordinary legacy of public service. He served the people of LaSalle—Émard in the House of Commons for 20 years.\n\nAs Minister of",
+      "date": "2026-12-13T21:49:42.000Z",
+      "metrics": {
+        "bookmark_count": 68,
+        "impression_count": 106742,
+        "like_count": 3535,
+        "quote_count": 75,
+        "reply_count": 221,
+        "retweet_count": 725
+      }
+    },
+    {
+      "id": "2132231462472802702",
+      "content": "Aujourd’hui, je me joins aux Canadiennes et aux Canadiens pour pleurer la perte du très honorable Paul Martin, le 21e premier ministre du Canada.\n\nM. Martin laisse derrière lui un héritage extraordinaire au service de la population. Il a représenté les électeurs de LaSalle-Émard",
+      "date": "2026-12-13T21:49:30.000Z",
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 30924,
+        "like_count": 811,
+        "quote_count": 13,
+        "reply_count": 42,
+        "retweet_count": 161
+      }
+    },
+    {
+      "id": "2132140971655893375",
+      "content": "Canada and India are moving with speed and ambition to build a more prosperous future for our peoples. \n\nA future with more opportunity for our workers, more customers for our businesses, and more contracts for our industries. https://t.co/DjYMKr5gUC",
+      "date": "2026-12-13T15:49:55.000Z",
+      "metrics": {
+        "bookmark_count": 126,
+        "impression_count": 276897,
+        "like_count": 4161,
+        "quote_count": 121,
+        "reply_count": 1894,
+        "retweet_count": 503
+      }
+    },
+    {
+      "id": "2132140921567216107",
+      "content": "Avec rapidité et ambition, le Canada et l’Inde bâtissent un avenir plus prospère pour leurs peuples.\n\nUn avenir où les travailleurs auront plus de possibilités, où les entreprises auront plus de clients et où les industries auront plus de contrats. https://t.co/StOLcMNfm3",
+      "date": "2026-12-13T15:49:43.000Z",
+      "metrics": {
+        "bookmark_count": 22,
+        "impression_count": 33288,
+        "like_count": 816,
+        "quote_count": 9,
+        "reply_count": 304,
+        "retweet_count": 142
+      }
+    },
+    {
       "id": "2131917302673141845",
       "content": "Our new free trade agreement with India is a game changer.\n\nWe’re eliminating tariffs on more than 95% of what Canada sells to India.\n\nThat means greater access and more opportunities for Canadian workers and businesses in the world’s fastest-growing major economy.\n\nRead more:",
       "date": "2026-12-13T01:01:08.000Z",
@@ -843,87 +921,35 @@
         "reply_count": 72,
         "retweet_count": 204
       }
-    },
-    {
-      "id": "2131870127541096731",
-      "content": "Canada and India are two confident, ambitious nations choosing to build. Together, we are creating a more prosperous future for both our peoples.\n\nWelcome to Canada, Prime Minister @narendramodi. https://t.co/DHcuNyZsKn",
-      "date": "2026-12-12T21:53:41.000Z",
-      "metrics": {
-        "bookmark_count": 68,
-        "impression_count": 132678,
-        "like_count": 4305,
-        "quote_count": 61,
-        "reply_count": 753,
-        "retweet_count": 519
-      }
-    },
-    {
-      "id": "2131869549289197847",
-      "content": "Le Canada et l'Inde sont deux pays sûrs d'eux-mêmes et ambitieux qui ont choisi de bâtir. Ensemble, nous créons un avenir plus prospère pour nos deux peuples.\n\nBienvenue au Canada, Monsieur le Premier Ministre @narendramodi. https://t.co/apiSRLeth1",
-      "date": "2026-12-12T21:51:23.000Z",
-      "metrics": {
-        "bookmark_count": 18,
-        "impression_count": 42449,
-        "like_count": 1223,
-        "quote_count": 22,
-        "reply_count": 293,
-        "retweet_count": 174
-      }
-    },
-    {
-      "id": "2131781514677334505",
-      "content": "On behalf of Canadians, I offer my deepest condolences to all those suffering in Barič, Serbia, right now.\n\nThe loss of life, the hundreds of people injured, and the scale of the destruction caused by the explosions is devastating.\n\nThank you to the firefighters, health care",
-      "date": "2026-12-12T16:01:34.000Z",
-      "metrics": {
-        "bookmark_count": 91,
-        "impression_count": 302658,
-        "like_count": 4946,
-        "quote_count": 18,
-        "reply_count": 339,
-        "retweet_count": 588
-      }
-    },
-    {
-      "id": "2131781364038934994",
-      "content": "Au nom des Canadiennes et des Canadiens, j'adresse mes plus sincères condoléances à toutes les personnes qui souffrent en ce moment même à Barič, en Serbie.\n\nLes pertes humaines, les centaines de blessés et l'ampleur des dégâts causés par les explosions sont accablants.\n\nMerci",
-      "date": "2026-12-12T16:00:58.000Z",
-      "metrics": {
-        "bookmark_count": 32,
-        "impression_count": 76117,
-        "like_count": 2557,
-        "quote_count": 10,
-        "reply_count": 101,
-        "retweet_count": 325
-      }
-    },
-    {
-      "id": "2131483606455300124",
-      "content": "Russia’s attacks on innocent Ukrainian civilians travelling by bus in Zaporizhzhia are unconscionable.\n\nAs I told President @ZelenskyyUa when we spoke last week, Canada will continue to stand shoulder to shoulder with Ukraine, providing the support it needs to defend its",
-      "date": "2026-12-11T20:17:47.000Z",
-      "metrics": {
-        "bookmark_count": 76,
-        "impression_count": 129193,
-        "like_count": 6977,
-        "quote_count": 63,
-        "reply_count": 1007,
-        "retweet_count": 1323
-      }
-    },
-    {
-      "id": "2131483454831542497",
-      "content": "Les attaques de la Russie contre des civils ukrainiens innocents qui se déplaçaient en autobus à Zaporijia sont tout à fait inacceptables.\n\nComme je l’ai dit au président @ZelenskyyUa quand nous nous sommes parlé la semaine passée, le Canada restera solidaire de l’Ukraine et lui",
-      "date": "2026-12-11T20:17:11.000Z",
-      "metrics": {
-        "bookmark_count": 24,
-        "impression_count": 54315,
-        "like_count": 4122,
-        "quote_count": 18,
-        "reply_count": 311,
-        "retweet_count": 673
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2132246364398449070",
+      "content": "The Right Honourable Paul Martin was a hard worker, a successful businessman, a great Canadian and a wonderful family man.\n\nI admire his work as Finance Minister and Prime Minister, cutting waste, balancing budgets, lowering taxes, and restoring a sound Canada Pension Plan.\n\nThe",
+      "date": "2026-12-13T22:48:43.000Z",
+      "metrics": {
+        "bookmark_count": 25,
+        "impression_count": 46616,
+        "like_count": 1225,
+        "quote_count": 7,
+        "reply_count": 71,
+        "retweet_count": 176
+      }
+    },
+    {
+      "id": "2132246352209789097",
+      "content": "Le très honorable Paul Martin était un travailleur acharné, un homme d'affaires accompli, un grand Canadien et un père de famille exemplaire.\n\nJ'admire le travail qu'il a accompli en tant que ministre des Finances et premier ministre pour réduire le gaspillage, équilibrer les",
+      "date": "2026-12-13T22:48:40.000Z",
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 30239,
+        "like_count": 1066,
+        "quote_count": 2,
+        "reply_count": 24,
+        "retweet_count": 93
+      }
+    },
     {
       "id": "2131827115901571355",
       "content": "Praying for the people of Serbia after the devastating explosion in Barič.\n\nCanada stands with the victims, their families and the Serbian-Canadian community.",
@@ -1026,32 +1052,6 @@
         "quote_count": 14,
         "reply_count": 89,
         "retweet_count": 301
-      }
-    },
-    {
-      "id": "2131413188868510143",
-      "content": "RT @KatlynHarrison: Stellantis will receive almost half a billion in *new* taxpayer bailout money for their plant to sit idle. No immediate production plans. Just an aspiration to hope for future work, someday. \n\nFor all the spin about doing things differently, this Liberal government's industrial https://t.co/R7BqtAGMr4",
-      "date": "2026-12-11T15:37:58.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4275,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 611
-      }
-    },
-    {
-      "id": "2131405089738821840",
-      "content": "I love the Brampton Stellantis workers and have joined them on the picket line. They deserve jobs building autos. \n\nBut Liberals have not protected jobs. They have only gone from bribery to blackmail and made taxpayers pay the bill:\n\nBribery: Because Liberal carbon taxes and",
-      "date": "2026-12-11T15:05:47.000Z",
-      "metrics": {
-        "bookmark_count": 72,
-        "impression_count": 71639,
-        "like_count": 3175,
-        "quote_count": 36,
-        "reply_count": 257,
-        "retweet_count": 725
       }
     }
   ]

@@ -1382,10 +1382,10 @@
   {
     "x": 98,
     "y": 96,
-    "color": "#1a4782",
-    "party": "Conservative",
+    "color": "#c0c0c0",
+    "party": "Vacant",
     "seatNumber": 115,
-    "name": "Scott Aitchison",
+    "name": null,
     "benchRow": 4,
     "chairCol": 3,
     "cabinet": false,
