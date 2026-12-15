@@ -216,6 +216,18 @@
   ],
   "media": [
    {
+    "title": "Bill C-3 One Year Later: A Year In Review For Canadian Citizenship By Descent",
+    "source": "Immigration.ca",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWd1c2tpQjJoejdZQ21ZVFhLVUlqTENlYXlDWWhpMldieGt0STV6TVprbUh1eVdndnZBRlZScG5mVGFlS09ZWGJYWnVEU0ZGSEs5UF9iejVnNzN1WGVnUFV0bGhEeUVDSzR5R1hYUFQ5LWtkMDNwU1F4VkZCZmNReVdnVkJKWjR2OURxVGVn?oc=5",
+    "date": "Mon, 14 Dec 2026 15:55:43 GMT"
+   },
+   {
+    "title": "Bill C-3, One Year Later: What the First Year of Canada's Citizenship by Descent Expansion Tells Us",
+    "source": "Canadim",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNGgxby0tZmdVRWFmYTJ0bVluNHVsZGZ3Y3lvTzl5a2d2NlEwY3pWQVgzZEtnei0yQ2dfV2hid0NLNzliTTZqckhGbmxDRmFQS19STzJCZ0h5d3ZHVmFiSnhUeUVBS1pWaFE?oc=5",
+    "date": "Mon, 14 Dec 2026 14:20:26 GMT"
+   },
+   {
     "title": "Canadian Citizenship by Descent: How Bill C-3 Changed the Rules for Americans",
     "source": "Diplomacy and Law",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03YnBqaVVmTjZwZE16bU9uZWhSRU9oY3piQ19pcmJ0SDM4ZTUwY3lGZHFrTFcxVUhJdC1EV21LN05YamtyRlBkdk9sTU5vSkprdGJXVm4ydVF4NzBqT0FXamI0Z3dKV3JVTVpvZnJiNmxYTXlFaS0w?oc=5",
@@ -238,18 +250,6 @@
     "source": "Legal 500",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUFvWmUxOG50ZUNacndyY3V3aHNwR1oxQ0Fmd253elgwbUMzVGkwcC04WC1hM0JVS29Da1RjUzM2MzBDVE9xdWw4V2NHVjd5SWFNZEdDcmlhQUhlSjhiam5HVVF1Y1J6eWZJRkxVY1VNaGtFU2txUE9nS25zejJLWUFhbGR5bXlvY0EwZ0xXdEtZUDJ4SElxdE5SbXRHUlA2TnR1c0g4RnBXM21ieldndnFoM1YzUFVUV2tV?oc=5",
     "date": "Sun, 01 Nov 2026 03:41:17 GMT"
-   },
-   {
-    "title": "Catholic archives overwhelmed by Bill C3",
-    "source": "The B.C. Catholic",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40T0h3ZkhPbTZvX2d5SnZNbDQ0THlCNTQyaFhwUFNJekNLYWw3LXZaRmxzMEFJdXU1d1h5emFlWktfNFlON3pLSFJxd0dxN0RXWE50U21EZnJpQVQ5M1pxSWdobmFZSGpmVGZKNjg5bTU?oc=5",
-    "date": "Sat, 31 Oct 2026 01:22:45 GMT"
-   },
-   {
-    "title": "Why was Bill C-3 really passed? The long fight behind the law that made millions of Americans dual citizens",
-    "source": "CIC News",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWktcjVmNTNmTjEtYkR5bHhQTlQzbldRRVBDcG5qU0RiSW42ajN5OWtMT2dwWWFyZXdYT25RRXVPSS0xa2JKbmh4MFhjTW40bEVFbG80NmgzSGRJTjVzTFFQWGYzdHpYd2h5Z2R4c0Y5eVZmZmJxYnhKYmd5NjlCS0lQa1p1RHF5ZlNCV3FLUy1HenF0QlFMRmRybUcwS1dzM01ocGN3ckZGTWQwck8zZWxpZnNVN2NPY2k2dFhtaU9XZnFSa1lPYWUxXy1wUFcwdS13cUtGVlVwaG5Zclc3cnREQTliZ9IB6wFBVV95cUxPYzNneldVbDQ3ZjNuWURwMDBFZmw5OHVXQTdYaDk3VzVUeHU1dkpZN3hiOWdWSUhvSzkwY2FWamtXNWl0WnFuX0lwRThHcHNjbXdPR09lWlg3Sm5TcTRwSmp5Q2pLNXprZl8wVjMzbnRSX2drVGllV2lQYklVZnI3V09IbE5SZHpJRllwQnBMV05XUW5aYjZ5cDU0WHN4SFpkWENucmItZ2RCRW8wSVZKUDRibnR1R2FzcWZGNnBjOGtwV3hjVWw2Nlcxd1Z4OTgyTUR2VEpIOE5TaWpYY2NZbXRnTTQ3VGVjMmpV?oc=5",
-    "date": "Thu, 29 Oct 2026 13:54:39 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-3",
@@ -2628,7 +2628,7 @@
   "id": "C-22",
   "title": "Lawful Access Act, 2026",
   "longTitle": "An Act respecting lawful access",
-  "status": "At consideration in the Senate of amendments made by the House of Commons",
+  "status": "Awaiting royal assent",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -2638,9 +2638,9 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Public Safety",
   "sponsorRiding": "Scarborough—Guildwood—Rouge Park",
-  "latestActivity": "Message sent to the Senate",
-  "latestActivityDate": "2026-12-09",
-  "latestActivityChamber": "House of Commons",
+  "latestActivity": "The Senate does not insist on its amendment(s)",
+  "latestActivityDate": "2026-12-14",
+  "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
    {
@@ -3324,10 +3324,10 @@
     "date": "Fri, 27 Nov 2026 23:44:16 GMT"
    },
    {
-    "title": "23 Oct 2026 Debate on Bill C-28 Canadian Space Launch Act",
-    "source": "YouTube",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01X0Y0NmRCUDlIS2Y3S1piTVBnbGRUQ3lNOUlxVnhBZXZVZ1lpOURqUzkyMDVTcDV5eVM1S3o0ZHlsaTNIbEwzYkNRUDloVWo5T3BKcTJqM2Nsek9f?oc=5",
-    "date": "Tue, 27 Oct 2026 18:01:52 GMT"
+    "title": "Bill C-28 – Canadian Space Launch Act: Legislative Overview",
+    "source": "Legal 500",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbGlLdEdEZldvcFc1ZkxaTzNlNFJMVW91Z0YySzZrUlc1MC02N2dTU2V2TFFLd0tkWEZxc3RyRzNyVF9EVzBic1Z5S0Q5azM0YWdiY3JJMHhTbzNZLV9LT0pMTUdIdFhUakNUMTdHdkd4bGtnaUhrUUdfcWl6a000Zlo5NjVnUVpBS2o3eDZxcVZBdUQ0bkNBbzFMenAzazBDWHpLcVhaVnpyVWJyaXpBbjQ1N2stMkI3aGlqVDhpYnU2U3hfWlI0SE5RZXJ2RG9kbkE?oc=5",
+    "date": "Thu, 05 Nov 2026 21:03:03 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-28",
@@ -3787,6 +3787,12 @@
   ],
   "media": [
    {
+    "title": "Canada’s Senate Passes Bill C-31, Pesticide Law Awaits Assent",
+    "source": "Global Agriculture",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2g5M2xNS0s5RlVUZmpDR29TS1dpN0VJZ1pKdmJmNkRUNE9HUjlxeGJoaFBOSWZxTzZzUmRFeEMzQngtb1puaU1rMU55Ml9qaXBVNjZuWDdYNmhialJBNFZ5MHczSndicWEwaTZZTHJBbWRQWk5ocm8wQVg0ZHI2MVBMOUtKZFVoWm1oem04Q3FCX2RGbU01WnVIdjYyM2dfSmExQjJmaFVtaXFYYmd0NQ?oc=5",
+    "date": "Mon, 14 Dec 2026 15:53:04 GMT"
+   },
+   {
     "title": "Senate Passes Bill C-31 Replacing Mandatory Pesticide Re-Evaluations With Streamlined Assessments",
     "source": "Wisevoter",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVBuU0FZSHZFS3pRX1BkYWJlc290V1dlb1ZiMHJnM1ozajVWeWxjX1p6YzR5SG9neGg1d19fbjgxenRmM3dKeVFJMF9OdGRveGRfbkZ0bmpweE9KajRMTG1VR2VLWU14MzJWak10VlVZYW96OXFQbXZ0TVpKdDJWWHV5SGNaSUppekZySTZ3?oc=5",
@@ -3815,12 +3821,6 @@
     "source": "Law360 Canada",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVUxFSVRrVkpzNFhJN1YyVWRzV3JTZkVKcHRJdWxGelB4SDJxXzlJYXEycjY2Q28ya2F3WXROZEpFcHhlUGJRS0Y1eUMxRmdEal81MnlMa0VCdldIZFFWbmJVZWp3ZTVJUlJkTXZQc0xGSE5FWEZsWGM4TFBHWUwwNzhVcl9KRl9UbE1NVlZZb2NtTHdHTEZkSk81X01rNlpmT3ppYk5JR3pwUjFPeWpBck1hYkhBMHFtRllTODV4N21FWEQyTW8wTmZIcENoMHZRVnJXWklUUjJoZGNXTHF2dtIBWEFVX3lxTE8ySEFVbTVyQS15d2NNTm82SXBpTFJSZDE3V1ZqVlhHdUlqUUtUY0pKbUpaODZDTmdzNHVkN2RuMDVTbU1JWkEwR0RwZlhUT0V5QTNQS3lPbkM?oc=5",
     "date": "Tue, 03 Nov 2026 20:22:43 GMT"
-   },
-   {
-    "title": "Bill C-31 weakens pesticide oversight, putting Canadians and the environment at risk",
-    "source": "The Hill Times",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3dGdXhGMUt2b1o3b3ZiRVNmR0I3YXRCdjFZUnRqdkhlYmNtOEdnRk9IU0s4eGhjNXgxd0hDcEFnOE9iUkhVeWg2U2FmQjUxNG5YbUNOR2xfcHoyQUlTNUFTUVJDakJsY2tkeVBNZ180bjRZQ2M0UEdkU0UyYV9CQnMydExLRU1ZT2d2ekUwUU5lZ0xGVnF6MWdRU0ozSUxQOW1HbndEck1Xc0ZvNm1OYlNEMmdJdjkwaWZ2b2k2bjBsOWVIdjh3?oc=5",
-    "date": "Mon, 02 Nov 2026 06:05:10 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
@@ -4252,6 +4252,12 @@
   "votes": [],
   "media": [
    {
+    "title": "Bill C-36 in Canada raises questions about personalized pricing.. No explicit text regulating algorithmic prices",
+    "source": "arabcanadanews.ca",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOakVnWVhEMGdVdDBXTVBreGg4VmliTWk0WlhscmdWWWFURVhUckpna3Z1bTFSNEp1aU1QUG5uTVkxSm81dEJzNEx2MjUyOVI2ODB1eklCbEhRUUJpM0lzbllEeDVsLUR1ZEFTcHRGdkg5SHhiYXRfM0VmVGF3YVlzOW1sV1U3dXdzZWZRd0NqdEQwZl93WlAyRmV0bFhIZ2JXM082M3hCU2lTMlpfdVNkb3pnbXhVY3NlaXoycFcxNU5qLWxIcFhQbUlMMDA3NW1Pb21RZW5xcXNLWUZqb2NuSA?oc=5",
+    "date": "Mon, 14 Dec 2026 12:52:32 GMT"
+   },
+   {
     "title": "Bill C-36 redraws privacy protection powers in Canada.. Privacy Commissioner warns of delayed oversight",
     "source": "arabcanadanews.ca",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXY2TlZxQnJJZ0NxZERtYXluaHVYVUZ1WHZEMVc2OGY5R01Ld1dIU0Q1VVF1aEhIN1p2YnFhbDdQRWV2OElHeW5pcDNVZ2VyT19kRXEzeUVVSkhROGFzell5TU8zdjQ5dExoWlJpSkdzZzgwczVrMnFReGZ6UUtFNl9LSTEyZXY2VHlDRGtLRUg3YjFEd2Rycy1YWmQxNGJnNk1Mc25POXhJa1VDMFJ6T2tEY3VDeWdIN0llUDdkeVNaelFtMTAtOTBtajhVUGx5XzEwNg?oc=5",
@@ -4280,12 +4286,6 @@
     "source": "Legal 500",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnI1dGFUdjgyeWFsdXNFQ3g4T0xUaTJueVZlTHd3TGxaMG9kVWFlMjgwMmplOGRvaXRLVXA3cDJ1Y3FHVkVSUXAyalBwSEZjcDNVbnpfNkxSLVRZb2lvWEhUVnRNRVBxQmNnTWczd0tQNXp2MTR0NXByNXBoT04tLTVKOEZISGstQ2Q3ajFPS2tTOWVYN1ZpTlFsTzZlb1lNdDVkdGNudHU3MW9LU0hNTDFTV2xPdDNnNC1ZNEJUd0RyUQ?oc=5",
     "date": "Sat, 31 Oct 2026 21:07:35 GMT"
-   },
-   {
-    "title": "Bill C-36’s PIPEDA To PPCDA Shift: The Rise Of Documented Privacy Compliance",
-    "source": "Legal 500",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc1daYU9oX0RaUmNlUHBndW8xWjdWNktycUxpb1MyaFh1WVF6TzJka2VFYXBjZW9zOU1ULXJ1ZHZiVlJzUHNIa3VKUWhrb0V2bmhON19xSndfVlVfRmZ4VlI1R0t4alVmQ29rUi1tV3VhOThXd2dfN1Z6bGJ1MnVhSlJNcWJGYklNSWNvRjZDcG9fMkVKTmJoSzlxWlU2ZVJ4Mmh6REd3OEZmaUFRM3pNOUdIcVNWRk9ZTkhMRWdtVk5LRDRqTHc?oc=5",
-    "date": "Sat, 31 Oct 2026 13:56:46 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-36",
@@ -4730,40 +4730,40 @@
   ],
   "media": [
    {
+    "title": "Off the Hill (FULL VIDEO): Bill C-39 and federal labour relations",
+    "source": "Rabble.ca",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXFPejlFbEFrX0J5dXBIdHc5bG03c0VJMUYtYmJraVNFalVhQTlNZDNROHVfOVpSMV92RUZTMFlHV25ITER5ZWZfaU13Vm00SWI1LTZNemNkVGp5eXFhSjRnOU0zMkhnU0lQTVJUaVN2N3M0bzBETVFTOEFCN0ZQZjJnNFNkMlk2UVBwM1JIMTd0Y19C?oc=5",
+    "date": "Mon, 14 Dec 2026 21:31:09 GMT"
+   },
+   {
+    "title": "Bill C-39 squeaked through 169-153 — senators now grill ministers on $200B in projects and new strike rules",
+    "source": "Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JQzItVENvWDlOckZ5MmJPVlFxYi1RaUNPQkRWM0Y1Qmt0dXZXa2c5Q1RGNG1TZWt3YlZwOXRvWndlQ1dDdEFFcGs0SU5QNUtVMzJWOXBzQUloT0ZIOXdGWjlka3pfYmV5d1BJQTZ4RjAwdnR1TERXbEl3aw?oc=5",
+    "date": "Mon, 14 Dec 2026 12:00:00 GMT"
+   },
+   {
+    "title": "First Nations leaders call to stop Bill C-39 ahead of impending vote",
+    "source": "Yahoo News Canada",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91VEJJbHVoYlBHRFdDZzFYUTBtMUNzbmV0cWh5eHhScHBrakt0RktHbkhrV2k3NDg1ejNqcFRJcE1PaTc2dkZ4Q0pGelNMemxnMW9MQmZ3emNoWjlYdG9mQ0tKUl9fY1NXaDRXb2ZwZlNnNklsVENhaFE0bU0?oc=5",
+    "date": "Mon, 14 Dec 2026 23:08:26 GMT"
+   },
+   {
+    "title": "Chiefs of Ontario urge Senate to reject Bill C-39 over First Nations rights concerns",
+    "source": "Ontario Construction News",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYWFVdDNLT0x2d0JVZ0JCTE02aFhmVXlyYW8xYnZveTRMbEtXT2JPcXlzV3p5M0VSc09yd2VYbVhGMWtnNHRRTXA4OVNFZGNaT01jTVBHWVBRR0RwRGhPdllpd1R1c0lyWmxjdmVSTWJnLWc0TXpkVnA2SENvU3hNdXByZWllR0ZNbTNoSHo2RjlCYXA3dGEzc1NoYjBvTE1HUlBRdnRaNktuNXRzemE5eDNrZlpOMTlESU1hUQ?oc=5",
+    "date": "Mon, 14 Dec 2026 10:43:18 GMT"
+   },
+   {
+    "title": "COMMENTARY: Ottawa’s Bill C-39 Gives Cabinet Permanent Power Over Project Approval - Fraser Institute",
+    "source": "EnergyNow",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEdsNnBDTTloNWpUSmxHaElxdVVrYjBVZmFQOEJDNzFsXzRMNmE4c1FCQVZzSXZuRkhBSTdqOGFGWjA3b3JhR1NhX2V6TW5yRHJ6N3cyc01GSUR3b3FLTjRlT0UyVkZGTUI2TjBCNDJoaWhESzlYTU1vVmNlT29hR2VTZFU4cjdJYWx0V21DZTZMeS11b3JzSUJ0VGRjX3lYY1h2RXYzbHNXT2pFQnZPR3ZOYld0Zm40eHVWM1hnQm8xamFLQkE?oc=5",
+    "date": "Mon, 14 Dec 2026 09:11:17 GMT"
+   },
+   {
     "title": "The Canadian Senate sets December 18 for the final vote on Bill C-39 amid Indigenous objections",
     "source": "arabcanadanews.ca",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEw3eWVTLS1oRGVxV1NNRlJLYWxaRjN3RTU0dS1xd21iRmstb2lGTzFPeVVnNmJqRk4tdjNHeFBUNmJwS0M2dmNCcnpTSFZ3YUs4cm1LaC1FVzlzeW4yNTFxNmQtaFk5N1JhVTRZYVBjc1BSazNZNGZhckc3U2EteGY1c1puSVpuUVozRk5kZVUtWlEwelFaVE1OY3pSUDhCeDNZZlNaSFVNMjQ1Y1hRZmJNZXhrR1laREM2OUlIMV84VUVLbHFuMThWWmg?oc=5",
     "date": "Sun, 13 Dec 2026 18:32:02 GMT"
-   },
-   {
-    "title": "Special Senate Committee on the Building Canada Strong Act – December 14, 2026",
-    "source": "CPAC",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTDdZU3NBTXpqNWVkR0FROWtXZFVHSWxxa0R4MGdnUTNwYnFTa1JyQ2hxSXJPd2RnS1U0aTg5T0puR012RjllT04tdDZRam5YVkRPVmplZjRrRXljMkxsdHhMdlhlWlMyclJPVXJsVzVxRnM1aXhvYTV2QXVEMWJmUzZxcWt3MjdmeHVUSlAtQTEyaWluRl8yaUNfZUpYSzRRZkNDbTF3Qm52WWdRQy1qTjQ1b2FNZl9YZVpUemE1VUFrdGdMT1doQUhwQnVGRnJOc2syam9fSjVaeDRaa2lLM0JaSXVkY3U0NW5tUlFKY0UydlVtdFh4ODZNR2RhaHBNd2dRSXJkSk45aHRJalMzNA?oc=5",
-    "date": "Sun, 13 Dec 2026 23:31:39 GMT"
-   },
-   {
-    "title": "EDITORIAL: Bill C-39 flawed, but necessary",
-    "source": "Toronto Sun",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFlwc0o3VzA2WXE1WHBnYk5xOC1aYXNWWDE2M1FYaV9kNzM1elR1a3VaQVdIQTJ3aXk1ZERkXzZwdEluVGl4bi1rZEFxbFBqVTJ0ODNHRE12bDlQVUc2R2tXa1Jwb285UU9oQ2tGOHJQYUJtNUtIY1Q5SkZQWXhEblZPaWNYcTk5LTZPM29RbDg1NU1aR3I4a2xFU0FOSVc2WHRoSE9DZnJDOU0?oc=5",
-    "date": "Sat, 12 Dec 2026 23:31:55 GMT"
-   },
-   {
-    "title": "Bill C-39 passage met with protests",
-    "source": "The Eastern Door",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95bW81MTJJVmwtOEdybjZhLVJxWnppaUI4dEROaGlJVDF5RTZGX1Zkc2xDUUtWR0FLT0lodzlPWU9ueHJDbzc3ZlZfNXBPYzhPTFliUmU3bVVJVTRfNjFrbEc3Y05JRXdmQktKSFJ1SGdfXzVMTEE?oc=5",
-    "date": "Fri, 11 Dec 2026 04:13:15 GMT"
-   },
-   {
-    "title": "Letter to the Senate: Careful consideration of Bill C-39",
-    "source": "David Suzuki Foundation",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVFxeTh6d0lfcjVvamkwMFV4SS11SC1RQUhoRUdQc0FPbWVpajdxRlBOMjdEOFNGRVJyYW9sWWhDckJTazJCYWdqV19NQkhNUEt4MGF6UWxMVGRJdjJoclVKRTNhTUZzaF9JakZ2VnAwNVV5UzIyNFN2eG5EY1U5NzVUUWkwX0ZibzBPV1NiZVM3WkRvUTc4cS11Yk13OFpfdC1nS25LOV9DYkwwY25YcExR?oc=5",
-    "date": "Fri, 11 Dec 2026 00:07:37 GMT"
-   },
-   {
-    "title": "Opposition to C-39 just the beginning say grassroots organizers",
-    "source": "APTN News",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM1lGNnlobjljZ3JJYno2WlpveHVOWEhnT2dnS25jeGM1dDFycWZUeWxubUFkWHgyTFhqTDRuYjBhMXpPVnVDQVhMMHBOLUtzZGpmVWZGaE5fTl9IUHAtRGFnazRMbEJseVRjZHk1MlJvRjlOaTB3WjBaUHJpLXAzdlNVYV9la2tzcWZlRUxkNW9Vb09ScGhZU3Z0cDBmS3JTN2F4YWZfZXlUbzdCMDVaR0owSFFZRmZ5RXRiZ2Y2VXI2N1dXOG50ZFZzU2szaE9pMlhDVGhHY1NJSHdZd0E?oc=5",
-    "date": "Fri, 11 Dec 2026 00:56:15 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
@@ -5064,16 +5064,16 @@
     "date": "Fri, 27 Nov 2026 21:03:01 GMT"
    },
    {
+    "title": "Bill C-41: Changes to the federal MAiD law",
+    "source": "The Evangelical Fellowship of Canada",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkJ1YS1FR3JBOGRzM3NkSkpFQ283M2ZRaXYtc25IWDVoUXhzdDBkYTc4UkVsNGEyM3dkbTdfTlcxSHo2aTB6SHdjT21qSGdBS0VsczNMeFFSSXllTGVqYlotNkJmRm1senlpY2Z6a3kwcDhxOEJ1LVJtNnB2QWI4Skk5N2J0Yy1VZWpSYmIxYw?oc=5",
+    "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+   },
+   {
     "title": "Cardinal Leo Writes to Parliamentarians on Bill C-41, Urging Care and Compassion",
     "source": "Archdiocese of Toronto",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMU1LaXp1U205WW95YnR2Y0k5OHk2TGVhX1pMbUtRR2dWOS1qV180a2R6cHh5SWlrRGxaS2F3Mm1adE1WOXNDY3BXTGxQaUdaY0VMNmhPd0pSaFVGVkhwVUh0OV9Pb2NaSEVlMU94SHZDSTM3S3FNODBzOEZLdjdKV3d4NWZ6M09hRWhZUVBQQ05mZWd2cmdRcW9yclFla3Z0TDlJUFhYaHJNM2hnOXJtN3ZRRWRHQmVMRkp5bnBnWE94QmZDNzZUN2NzejFsWDg4eTU4Uw?oc=5",
     "date": "Thu, 26 Nov 2026 08:00:00 GMT"
-   },
-   {
-    "title": "Canadian Psychiatric Association statement on Bill C-41 excluding mental illness as the sole basis for medical assistance in dying requests",
-    "source": "PR Newswire Canada",
-    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNZ0FwQ2NwczdsRTF0Qll0YWlZNXVYX1dRZUt5cEUzczV0SnBuV2hHZW9nVURPd05jclV5eWZ4U2F5WS14Q2ZCb010S2ptMGxTVjR4WnlLS2NkQVhxNkdrb2wyekRid1lnMXhPQUFrNjVhT1o2aDZxakJPVXROd19WcmFibDM5Z19PUmNieG0yYXJQY1owRVZicGhCYVJqVVZYMW1RTElLQjh0UUJXU1BiVEhOeXhkMFQ2VWRhMkJmNV9xMEhFZ0JLNnh5UUVqVHBqa05mNFZ0Mm0xVE1xZU9GZkNPazBYM2MyenpDWHdZLTMta2FTQll0N0tOdnk5cHRzY1F2NDhPNndoU2tXam5FMFlIZlJSQ0d0NDRGMA?oc=5",
-    "date": "Wed, 25 Nov 2026 03:43:00 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-41",
@@ -5312,7 +5312,7 @@
   "id": "C-44",
   "title": "Appropriation Act No. 4, 2026-27",
   "longTitle": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-  "status": "At third reading in the Senate",
+  "status": "Awaiting royal assent",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
@@ -5322,8 +5322,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "President of the Treasury Board",
   "sponsorRiding": "Brampton—Chinguacousy Park",
-  "latestActivity": "Second reading",
-  "latestActivityDate": "2026-12-10",
+  "latestActivity": "Third reading",
+  "latestActivityDate": "2026-12-14",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -5355,7 +5355,7 @@
    {
     "key": "senateThirdReading",
     "label": "Third reading (Senate)",
-    "date": null
+    "date": "2026-12-14"
    },
    {
     "key": "royalAssent",
@@ -5819,7 +5819,7 @@
   "id": "S-7",
   "title": "Cutting Red Tape for All Canadians Act",
   "longTitle": "An Act to modernize certain regulatory and administrative processes",
-  "status": "At report stage in the Senate",
+  "status": "At third reading in the Senate",
   "receivedRoyalAssent": false,
   "type": "Government Bill",
   "originatingChamber": "Senate",
@@ -5829,8 +5829,8 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Committee report presented",
-  "latestActivityDate": "2026-12-10",
+  "latestActivity": "Committee report adopted",
+  "latestActivityDate": "2026-12-14",
   "latestActivityChamber": "Senate",
   "committee": {
    "acronym": "BANC",
@@ -7337,7 +7337,7 @@
   "id": "C-221",
   "title": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
   "longTitle": "An Act to amend the Corrections and Conditional Release Act (disclosure of information to victims)",
-  "status": "At second reading in the Senate",
+  "status": "At consideration in committee in the Senate",
   "receivedRoyalAssent": false,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
@@ -7347,10 +7347,15 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Kamloops—Shuswap—Central Rockies",
-  "latestActivity": "First reading",
-  "latestActivityDate": "2026-11-26",
+  "latestActivity": "Referral to committee",
+  "latestActivityDate": "2026-12-14",
   "latestActivityChamber": "Senate",
-  "committee": null,
+  "committee": {
+   "acronym": "LCJC",
+   "name": "Standing Senate Committee on Legal and Constitutional Affairs",
+   "chamber": "House of Commons",
+   "url": "https://www.ourcommons.ca/committees/en/LCJC"
+  },
   "stages": [
    {
     "key": "houseFirstReading",
@@ -7375,7 +7380,7 @@
    {
     "key": "senateSecondReading",
     "label": "Second reading (Senate)",
-    "date": null
+    "date": "2026-12-14"
    },
    {
     "key": "senateThirdReading",
