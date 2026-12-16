@@ -1,6 +1,45 @@
 {
   "liberal_party": [
     {
+      "id": "2132992026526494948",
+      "content": "We're focused on what we can control: boosting productivity, diversifying our trade, and building big things here at home to empower Canadians. https://t.co/UgFewjZpHv",
+      "date": "2026-12-16T00:11:42.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 4163,
+        "like_count": 71,
+        "quote_count": 5,
+        "reply_count": 132,
+        "retweet_count": 11
+      }
+    },
+    {
+      "id": "2132943589130797118",
+      "content": "Mark Carney: “Let me speak directly to President Putin” https://t.co/wzZ0aXQbYa",
+      "date": "2026-12-15T20:59:14.000Z",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 21763,
+        "like_count": 220,
+        "quote_count": 18,
+        "reply_count": 353,
+        "retweet_count": 56
+      }
+    },
+    {
+      "id": "2132896082455564735",
+      "content": "We are strengthening our leadership in clean, reliable, and affordable electricity produced here at home in Canada. https://t.co/USp7DlqEIJ",
+      "date": "2026-12-15T17:50:28.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5205,
+        "like_count": 130,
+        "quote_count": 8,
+        "reply_count": 291,
+        "retweet_count": 42
+      }
+    },
+    {
       "id": "2132587183156670725",
       "content": "We’re relentlessly focused on building a stronger economy and bringing down costs for Canadians. https://t.co/qe8XIAtFdV",
       "date": "2026-12-14T21:23:00.000Z",
@@ -90,48 +129,48 @@
         "reply_count": 622,
         "retweet_count": 389
       }
-    },
-    {
-      "id": "2131444253599445319",
-      "content": "Today, the Canada Child Benefit goes out to millions of Canadian families.\n \nThat’s up to $8,157 per child every year to help with groceries, clothing, and activities. https://t.co/uHCeDmSUnj",
-      "date": "2026-12-11T17:41:25.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 4842,
-        "like_count": 34,
-        "quote_count": 6,
-        "reply_count": 129,
-        "retweet_count": 6
-      }
-    },
-    {
-      "id": "2131417479104593932",
-      "content": "RT @MarkJCarney: Today, the Canada Child Benefit payment goes out to families — helping 6 million kids across the country.\n\nWe raised it earlier this year and now parents can get over $8,000 a year per child. Money where it matters most. https://t.co/YJdzhuTwec",
-      "date": "2026-12-11T15:55:01.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 250,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 127
-      }
-    },
-    {
-      "id": "2131094147738329592",
-      "content": "Strengthening Canada’s intelligence capabilities to build a more secure, more sovereign future. https://t.co/VJd8taWGtJ",
-      "date": "2026-12-10T18:30:13.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 3282,
-        "like_count": 106,
-        "quote_count": 2,
-        "reply_count": 129,
-        "retweet_count": 35
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2132896615174472162",
+      "content": "RT @PierrePoilievre: Dalhousie University's 2027 Food Price Report projects that a family of 4 could spend up to $17,827 on groceries next year.\n\nMark Carney promised affordable groceries. His food taxes and money printing are driving prices up and a record number of food bank visits.\n\nJoin our call https://t.co/e5ylWFShtM",
+      "date": "2026-12-15T17:52:35.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 193,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 87
+      }
+    },
+    {
+      "id": "2132858984084246656",
+      "content": "Mark Carney’s Liberals finally admitted to their dirty tricks during the last election after a lawsuit forced them to.\n\nThese are the same Liberals who keep pushing online censorship laws to protect Canadians from “disinformation.”\n\nIf the Liberals want to stop disinformation, https://t.co/6gE2kCD96o",
+      "date": "2026-12-15T15:23:03.000Z",
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 11875,
+        "like_count": 827,
+        "quote_count": 20,
+        "reply_count": 82,
+        "retweet_count": 312
+      }
+    },
+    {
+      "id": "2132809544275570835",
+      "content": "RT @MichelleRempel: Or we could.......train and credential the people already here instead of allowing universities to give many spots in these programs to foreign students? https://t.co/BFsnbq5g0a",
+      "date": "2026-12-15T12:06:35.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 446,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 635
+      }
+    },
     {
       "id": "2132579157947408823",
       "content": "RT @PierrePoilievre: Today’s CPI shows prices are still rising faster than Bank of Canada's 2% target.\n\nLiberal taxes and a weak dollar mean paycheques buy less. So people borrow to pay bills and then spend their dwindling dollars on interest.\nMany are at a breaking point.\n\nWe must reward work with",
@@ -222,48 +261,35 @@
         "reply_count": 0,
         "retweet_count": 2248
       }
-    },
-    {
-      "id": "2131633192507498584",
-      "content": "RT @PierrePoilievre: May the victory of the Maccabees and the story of Hanukkah forever remind us that even in the darkest of times, light endures.\n\nChag Hanukkah Sameach! https://t.co/OHqa1Iko7y",
-      "date": "2026-12-12T06:12:11.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 86,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 99
-      }
-    },
-    {
-      "id": "2131478402997633101",
-      "content": "RT @PierrePoilievre: Vincent is right. \n\nI condemn the murder of this innocent man, Jacky Liang. Pray for his family.\n\nEveryone deserves safety and governments everywhere must take strong action against criminals and murderers. https://t.co/Pt77eJyts8",
-      "date": "2026-12-11T19:57:06.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 170,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 147
-      }
-    },
-    {
-      "id": "2131419525421682713",
-      "content": "RT @PierrePoilievre: I love the Brampton Stellantis workers and have joined them on the picket line. They deserve jobs building autos. \n\nBut Liberals have not protected jobs. They have only gone from bribery to blackmail and made taxpayers pay the bill:\n\nBribery: Because Liberal carbon taxes and",
-      "date": "2026-12-11T16:03:09.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 170,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 725
-      }
     }
   ],
   "NDP": [
+    {
+      "id": "2132962944258601243",
+      "content": "RT @HMcPhersonNDP: Unsurprising but deeply disturbing.\n\nMost 🇨🇦 arms exporters are NOT doing human rights assessments. \n\nThe NDP has fought for years for export controls &amp; arms embargoes while the Liberals make it easier to export Canadian weapons to human rights abusers.\n\nhttps://t.co/MIfdFYfgNs",
+      "date": "2026-12-15T22:16:09.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 98,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 72
+      }
+    },
+    {
+      "id": "2132932162999701532",
+      "content": "RT @DonDavies: Millions of Canadians can’t afford to fill their prescriptions. In the last Parliament, the NDP fought for and won public pharmacare for contraception and diabetes medications.\n\nLast election, the Liberals promised to protect this critical program. (1/4) https://t.co/QlzwXQlZy0",
+      "date": "2026-12-15T20:13:50.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 90,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 55
+      }
+    },
     {
       "id": "2132604058859078070",
       "content": "RT @avilewis: How much was your year-end bonus? Did you even get one?\n\nWell, the bankers did: $30.77 billion in bonuses for those working at the Big Six this year alone, up nearly 13% from last year.\n\nWhile working families pinch pennies just to get by, Bay Street is making out like bandits.",
@@ -366,32 +392,6 @@
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 6
-      }
-    },
-    {
-      "id": "2131070675993628763",
-      "content": "RT @HMcPhersonNDP: New Democrats stood with labour leaders &amp; workers from across Canada at today’s Canadian Labour Congress rally in Ottawa against Bill C-39.\n\nNew Democrats were born out of the labour movement. We will never stop fighting alongside workers to defend their rights.\n\nSolidarity. ✊ https://t.co/GqEkwBpR5V",
-      "date": "2026-12-10T16:56:57.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 99,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 28
-      }
-    },
-    {
-      "id": "2130788901103317319",
-      "content": "Nos victoires à Montréal sont le fruit du travail de centaines de personnes qui ont donné de leur temps et de leur énergie pour une cause plus grande qu'elles-mêmes, portées par la conviction qu'un monde meilleur est possible.\n\nIl faut un véritable mouvement pour battre la https://t.co/VJwZq5ipZy",
-      "date": "2026-12-09T22:17:16.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 660,
-        "like_count": 11,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
       }
     }
   ],
@@ -529,6 +529,19 @@
   ],
   "CanadianGreens": [
     {
+      "id": "2132929877196030388",
+      "content": "Join the online screening of The People’s Emergency Briefing on December 21 to learn how you can support the call for a for a National Emergency Briefing to bring the urgency of these crises to the forefront of Canadian politics.\n\nRegister here: https://t.co/DKVmcOSOQE https://t.co/Lb9iJ4OR4l",
+      "date": "2026-12-15T20:04:45.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 354,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      }
+    },
+    {
       "id": "2131447372656136515",
       "content": "Since when did Environment Canada become the marketing department for Big Oil?\n\nWhile Canadians are dealing with the devastating impacts of the climate crisis, the Carney government is using public money to advertise fossil fuel projects. https://t.co/06rZHWIiTO",
       "date": "2026-12-11T17:53:48.000Z",
@@ -644,22 +657,22 @@
         "reply_count": 10,
         "retweet_count": 9
       }
-    },
-    {
-      "id": "2127863198217093178",
-      "content": "It only takes 5 Liberal MPs to break ranks and vote NO to defeat Bill C-39.\n\nWe have the power to stop this bill, but we need your help. Go to https://t.co/uJFv8AlKO6 to register for a phone zap to flood MPs’ offices with calls demanding they vote NO on Bill C-39. #STOPBillC39 https://t.co/u2p8TJAUPO",
-      "date": "2026-12-01T20:31:34.000Z",
-      "metrics": {
-        "bookmark_count": 5,
-        "impression_count": 2106,
-        "like_count": 144,
-        "quote_count": 3,
-        "reply_count": 9,
-        "retweet_count": 61
-      }
     }
   ],
   "OurCommons": [
+    {
+      "id": "2132892985155010707",
+      "content": "RT @CdnHeritage: Canadians are invited to pay their respects to the Right Honourable Paul Martin by signing the online book of condolences: https://t.co/mDxpjULVXm https://t.co/FZj1nltqP9",
+      "date": "2026-12-15T17:38:09.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 97,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 30
+      }
+    },
     {
       "id": "2132511099572433061",
       "content": "The flag on the Peace Tower is at half-mast, until sunset on December 20, in honour of the late Right Honourable Paul Martin, P.C., C.C., K.C., former Prime Minister of Canada, who passed away on December 13, 2026. https://t.co/NeZGff4NTj",
@@ -776,154 +789,193 @@
         "reply_count": 3,
         "retweet_count": 2
       }
-    },
-    {
-      "id": "2128577023874351399",
-      "content": "The 2026 Progress Report on the #HoC Accessibility Plan 2026–2028 is now available.\n\nDiscover the progress made and initiatives implemented to improve accessibility across the House Administration: https://t.co/wAxiiTBKaW https://t.co/Sy2cb8kdgx",
-      "date": "2026-12-03T19:48:04.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 515,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      }
     }
   ],
   "MarkJCarney": [
     {
-      "id": "2132645682427150687",
-      "content": "Working together, Canada and Germany can seize major new opportunities in defence, digital technologies, and AI.\n\nWith shared values and shared ambition, Chancellor Merz and I are deepening the collaboration between our nations.\n\nRead more: https://t.co/k23uuSD03w https://t.co/MbphY8yYC4",
-      "date": "2026-12-15T01:15:27.000Z",
+      "id": "2133003890643677505",
+      "content": "Canada got a lot done at the G20.\n\nWe launched negotiations towards a new free trade deal. We created new opportunities for young Canadians to study and work abroad. We built stronger partnerships across critical minerals, defence, and technology. \n\nWith our G20 partners, Canada https://t.co/yMaVOKZ0Xn",
+      "date": "2026-12-16T00:58:51.000Z",
       "metrics": {
-        "bookmark_count": 24,
-        "impression_count": 34930,
-        "like_count": 2033,
-        "quote_count": 14,
-        "reply_count": 247,
-        "retweet_count": 287
+        "bookmark_count": 37,
+        "impression_count": 55454,
+        "like_count": 2861,
+        "quote_count": 25,
+        "reply_count": 648,
+        "retweet_count": 436
       }
     },
     {
-      "id": "2132645507486925269",
-      "content": "En partenariat, le Canada et l’Allemagne peuvent saisir de nouvelles occasions importantes dans les domaines de la défense, des technologies numériques et de l’IA.\n\nPartageant des valeurs et des ambitions communes, le chancelier Merz et moi-même renforçons la collaboration entre https://t.co/MtvThCPuXf",
-      "date": "2026-12-15T01:14:46.000Z",
+      "id": "2133003558995837113",
+      "content": "Le Canada a accompli beaucoup de choses au Sommet du G20.\n\nNous avons lancé des négociations en vue d’un nouvel accord de libre-échange. Nous avons créé de nouvelles possibilités d’étudier et de travailler à l’étranger pour les jeunes Canadiennes et Canadiens. Nous avons renforcé https://t.co/KwQLHCE9bB",
+      "date": "2026-12-16T00:57:32.000Z",
       "metrics": {
         "bookmark_count": 5,
-        "impression_count": 19896,
-        "like_count": 437,
+        "impression_count": 23763,
+        "like_count": 701,
+        "quote_count": 9,
+        "reply_count": 150,
+        "retweet_count": 95
+      }
+    },
+    {
+      "id": "2132984138072461675",
+      "content": "Canada and Korea share a strong and growing partnership.\n\nAt the G20, President @Jaemyung_Lee and I focused on how we can keep building together — across trade, AI, critical minerals, and defence.\n\nRead more: https://t.co/lFfEXWbchE https://t.co/FLyQaxxkI6",
+      "date": "2026-12-15T23:40:22.000Z",
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 25646,
+        "like_count": 1000,
+        "quote_count": 4,
+        "reply_count": 102,
+        "retweet_count": 193
+      }
+    },
+    {
+      "id": "2132983090750599478",
+      "content": "Le Canada et la Corée entretiennent un partenariat solide et en pleine expansion.\n\nAu Sommet du G20, le président @Jaemyung_Lee et moi avons discuté des moyens de continuer à bâtir ensemble dans les domaines du commerce, de l’IA, des minéraux critiques et de la défense.\n\nPour en https://t.co/l1d7WpqUnv",
+      "date": "2026-12-15T23:36:12.000Z",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 19483,
+        "like_count": 464,
         "quote_count": 3,
-        "reply_count": 90,
-        "retweet_count": 78
+        "reply_count": 40,
+        "retweet_count": 94
       }
     },
     {
-      "id": "2132628944851800362",
-      "content": "Canada and Europe are paving the way for more Canadians to study and work in Europe and deepening our partnership across energy, critical minerals, and defence.\n\nThat’s what President Costa, President von der Leyen, and I focused on at the G20.\n\nMore on our meeting: https://t.co/CB9MvlcS9e",
-      "date": "2026-12-15T00:08:57.000Z",
+      "id": "2132939441941442953",
+      "content": "If President Putin wants to quote the UN Charter to try to justify his illegal invasion, he should take the time to read it.\n\nCanada will always stand with Ukraine. https://t.co/KtVCyosFF8",
+      "date": "2026-12-15T20:42:45.000Z",
       "metrics": {
-        "bookmark_count": 21,
-        "impression_count": 34227,
-        "like_count": 1653,
-        "quote_count": 15,
-        "reply_count": 329,
-        "retweet_count": 318
+        "bookmark_count": 178,
+        "impression_count": 166744,
+        "like_count": 12000,
+        "quote_count": 106,
+        "reply_count": 1483,
+        "retweet_count": 2376
       }
     },
     {
-      "id": "2132628320760025476",
-      "content": "Le Canada et l’Europe ouvrent la voie à davantage de possibilités d’étudier et de travailler en Europe pour les Canadiennes et les Canadiens, tout en approfondissant leur partenariat dans les domaines de l’énergie, des minéraux critiques et de la défense.\n\nC’est sur ces priorités https://t.co/msCsRHys7s",
-      "date": "2026-12-15T00:06:28.000Z",
+      "id": "2132939184419618832",
+      "content": "Si le président Poutine veut citer la Charte des Nations Unies pour tenter de justifier son invasion illégale, il devrait prendre le temps de la lire.\n\nLe Canada sera toujours solidaire de l'Ukraine. https://t.co/B2zHvAF4bJ",
+      "date": "2026-12-15T20:41:44.000Z",
       "metrics": {
-        "bookmark_count": 8,
-        "impression_count": 20265,
-        "like_count": 345,
-        "quote_count": 5,
-        "reply_count": 84,
-        "retweet_count": 73
+        "bookmark_count": 31,
+        "impression_count": 41982,
+        "like_count": 2996,
+        "quote_count": 23,
+        "reply_count": 282,
+        "retweet_count": 599
       }
     },
     {
-      "id": "2132572595300208723",
-      "content": "At the G20 in Miami, we're working with partners to build greater prosperity, security and opportunity — to meet the challenges no country can face alone. https://t.co/MqHzfj6uhs",
-      "date": "2026-12-14T20:25:02.000Z",
+      "id": "2132909355695772109",
+      "content": "Read more: https://t.co/vAw9RjASNU",
+      "date": "2026-12-15T18:43:12.000Z",
       "metrics": {
-        "bookmark_count": 28,
-        "impression_count": 72866,
-        "like_count": 1438,
-        "quote_count": 24,
-        "reply_count": 662,
-        "retweet_count": 179
+        "bookmark_count": 9,
+        "impression_count": 17025,
+        "like_count": 179,
+        "quote_count": 0,
+        "reply_count": 25,
+        "retweet_count": 34
       }
     },
     {
-      "id": "2132571800769057194",
-      "content": "Au Sommet du G20 à Miami, nous travaillons avec des partenaires pour favoriser la prospérité, assurer la sécurité et créer des possibilités, afin de relever les défis qu’aucun pays ne peut relever seul. https://t.co/qDl3tmGe2Z",
-      "date": "2026-12-14T20:21:53.000Z",
+      "id": "2132909351652163990",
+      "content": "We just launched negotiations towards a new free trade agreement with Brazil.\n\nThat means Canada will have better access to a market of more than 200 million people. It means more customers for Canadian businesses, more opportunity for Canadian workers, and more prosperity for https://t.co/QH8eBwCe1K",
+      "date": "2026-12-15T18:43:11.000Z",
       "metrics": {
-        "bookmark_count": 18,
-        "impression_count": 49259,
-        "like_count": 1335,
-        "quote_count": 7,
-        "reply_count": 270,
-        "retweet_count": 118
+        "bookmark_count": 164,
+        "impression_count": 154077,
+        "like_count": 10522,
+        "quote_count": 95,
+        "reply_count": 897,
+        "retweet_count": 1642
       }
     },
     {
-      "id": "2132520018248351940",
-      "content": "Building a stronger, more affordable economy. That’s our focus. That’s our mission. https://t.co/nHoWZtxw7K",
-      "date": "2026-12-14T16:56:07.000Z",
+      "id": "2132909039763820921",
+      "content": "Pour en savoir plus : https://t.co/s9wLP2YGeg",
+      "date": "2026-12-15T18:41:57.000Z",
       "metrics": {
-        "bookmark_count": 33,
-        "impression_count": 85550,
-        "like_count": 1927,
-        "quote_count": 71,
-        "reply_count": 1352,
-        "retweet_count": 310
+        "bookmark_count": 0,
+        "impression_count": 11831,
+        "like_count": 75,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 8
       }
     },
     {
-      "id": "2132519101620727868",
-      "content": "Bâtir une économie plus forte et plus abordable. C’est notre objectif. C’est notre mission. https://t.co/gmvZXm6YRa",
-      "date": "2026-12-14T16:52:28.000Z",
+      "id": "2132909035816956180",
+      "content": "Nous venons de lancer des négociations en vue de conclure un nouvel accord de libre-échange avec le Brésil.\n\nRésultat : le Canada aura un meilleur accès à un marché de plus de 200 millions de personnes. Et les entreprises canadiennes pourront avoir plus de clients, les https://t.co/GZtab2Wh3w",
+      "date": "2026-12-15T18:41:56.000Z",
       "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 27459,
-        "like_count": 287,
-        "quote_count": 11,
-        "reply_count": 236,
-        "retweet_count": 43
-      }
-    },
-    {
-      "id": "2132488386707382459",
-      "content": "A devastating earthquake has struck Gansu, China. Many lives have been lost, and many homes have been destroyed. First responders are working in freezing conditions to reach survivors.\n\nI offer my deepest condolences to the families of those killed, to the injured, and to those",
-      "date": "2026-12-14T14:50:25.000Z",
-      "metrics": {
-        "bookmark_count": 79,
-        "impression_count": 173481,
-        "like_count": 5368,
-        "quote_count": 15,
-        "reply_count": 315,
-        "retweet_count": 465
-      }
-    },
-    {
-      "id": "2132488330646352222",
-      "content": "Un séisme dévastateur a frappé la province du Gansu, en Chine. Il a fait de nombreuses victimes et détruit de nombreux logements. Les équipes de secours travaillent dans un froid pour venir en aide aux survivants.\n\nJ'adresse mes plus sincères condoléances aux familles des",
-      "date": "2026-12-14T14:50:12.000Z",
-      "metrics": {
-        "bookmark_count": 28,
-        "impression_count": 118219,
-        "like_count": 3562,
-        "quote_count": 10,
-        "reply_count": 158,
-        "retweet_count": 145
+        "bookmark_count": 76,
+        "impression_count": 81629,
+        "like_count": 6374,
+        "quote_count": 45,
+        "reply_count": 377,
+        "retweet_count": 860
       }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2132896396546044251",
+      "content": "Dalhousie University's 2027 Food Price Report projects that a family of 4 could spend up to $17,827 on groceries next year.\n\nMark Carney promised affordable groceries. His food taxes and money printing are driving prices up and a record number of food bank visits.\n\nJoin our call https://t.co/e5ylWFShtM",
+      "date": "2026-12-15T17:51:42.000Z",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 20655,
+        "like_count": 371,
+        "quote_count": 9,
+        "reply_count": 151,
+        "retweet_count": 87
+      }
+    },
+    {
+      "id": "2132895876309803294",
+      "content": "Le rapport annuel sur les prix alimentaires de 2027 de l'Université Dalhousie prévoit qu'une famille de quatre personnes pourrait dépenser jusqu'à 17 827 dollars à l'épicerie l'année prochaine.\n\nMark Carney a promis de rendre l’épicerie abordable. Pourtant, ses taxes sur la https://t.co/fHlhunb4Z1",
+      "date": "2026-12-15T17:49:38.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 14246,
+        "like_count": 192,
+        "quote_count": 3,
+        "reply_count": 27,
+        "retweet_count": 42
+      }
+    },
+    {
+      "id": "2132809403489493293",
+      "content": "RT @MichelleRempel: Or we could.......train and credential the people already here instead of allowing universities to give many spots in these programs to foreign students? https://t.co/BFsnbq5g0a",
+      "date": "2026-12-15T12:06:02.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4535,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 635
+      }
+    },
+    {
+      "id": "2132809387588616634",
+      "content": "RT @MelissaLantsman: I guess you can just rewrite history when it doesn’t serve the present-day narrative. Or make it shorter or whatever. https://t.co/RO8RaWfKVr",
+      "date": "2026-12-15T12:05:58.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3858,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 264
+      }
+    },
     {
       "id": "2132657999239860420",
       "content": "RT @bobzimmermp: 🎄 Premier @LDoerkson and I spent some time with Maya, Dahlia, Cia and David this week ❤️\n\nMaya tried to teach us some moves…but as you can see she’s way better at them than we are👇\n\nThere were a lot of smiles, but big challenges remain.\n\nMaya and her family still don’t have a https://t.co/VR2f1eDTbu",
@@ -1000,58 +1052,6 @@
         "quote_count": 3,
         "reply_count": 28,
         "retweet_count": 50
-      }
-    },
-    {
-      "id": "2132566842401329408",
-      "content": "Thinking about the struggling autoworkers hit with more bad news right before Christmas.\n\nDays after the Liberals announce yet another half billion tax-dollars for Stellantis, the company cuts even more production in Canada. \n\nIt doesn’t matter that the company is also cutting https://t.co/VuHj8H3Vjp",
-      "date": "2026-12-14T20:02:11.000Z",
-      "metrics": {
-        "bookmark_count": 17,
-        "impression_count": 29253,
-        "like_count": 1169,
-        "quote_count": 16,
-        "reply_count": 153,
-        "retweet_count": 265
-      }
-    },
-    {
-      "id": "2132550725494612212",
-      "content": "Under Mark Carney's Liberals, Canadians now owe $1.77 for every $1 of disposable income, and it's going up.\n\nHousehold debt keeps growing while paycheques stand still.\n\nCut the taxes and red tape that hold back Canada's economic growth, so families can finally get ahead instead",
-      "date": "2026-12-14T18:58:08.000Z",
-      "metrics": {
-        "bookmark_count": 17,
-        "impression_count": 34908,
-        "like_count": 1265,
-        "quote_count": 9,
-        "reply_count": 157,
-        "retweet_count": 223
-      }
-    },
-    {
-      "id": "2132550704128749983",
-      "content": "Sous les libéraux de Mark Carney, les Canadiens doivent maintenant 1,77 $ pour chaque dollar de revenu disponible, et ce chiffre continue d'augmenter.\n\nL'endettement des ménages augmente sans arrêt, tandis que les salaires stagnent.\n\nIl faut réduire les impôts et la paperasse qui",
-      "date": "2026-12-14T18:58:03.000Z",
-      "metrics": {
-        "bookmark_count": 2,
-        "impression_count": 32648,
-        "like_count": 587,
-        "quote_count": 3,
-        "reply_count": 73,
-        "retweet_count": 71
-      }
-    },
-    {
-      "id": "2132520385501663710",
-      "content": "Once again, the Canadian dollar is stuck under 70 cents US.\n\nMark Carney’s weak, flat, indebted economy means the dollar you earn buys less food, fuel, and housing.\n\nWe need strong money that only comes from unleashing a stronger economy.",
-      "date": "2026-12-14T16:57:34.000Z",
-      "metrics": {
-        "bookmark_count": 50,
-        "impression_count": 157351,
-        "like_count": 5278,
-        "quote_count": 44,
-        "reply_count": 571,
-        "retweet_count": 662
       }
     }
   ]
