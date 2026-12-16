@@ -2628,8 +2628,8 @@
   "id": "C-22",
   "title": "Lawful Access Act, 2026",
   "longTitle": "An Act respecting lawful access",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
   "category": "Digital & Media",
@@ -2638,8 +2638,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Public Safety",
   "sponsorRiding": "Scarborough—Guildwood—Rouge Park",
-  "latestActivity": "The Senate does not insist on its amendment(s)",
-  "latestActivityDate": "2026-12-14",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -2676,7 +2676,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": null,
@@ -3592,8 +3592,8 @@
   "id": "C-31",
   "title": "Budget 2025 Implementation Act, No. 2",
   "longTitle": "A second Act to implement certain provisions of the budget tabled in Parliament on November 4, 2025",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
   "category": "Finance",
@@ -3602,8 +3602,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Finance and National Revenue",
   "sponsorRiding": "Saint-Maurice—Champlain",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-12-09",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -3640,7 +3640,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": {
@@ -4062,10 +4062,22 @@
     "date": "Tue, 15 Dec 2026 18:17:57 GMT"
    },
    {
+    "title": "Safe Social Media Act must do more for victims",
+    "source": "The Evangelical Fellowship of Canada",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZk5TcmIzekE4cTBicXVNUDNwYXNlZ2kyYjBaamJmWnVVa0xoNU1iOVRqLW1RMU9ONWhuX0ZHQTFBWmoteTNDLTZLU282akt3MTYwYkNVTm91VWxjcFNFYkpBVkJFckI4SlQ5M19NU3FLUFJXTG1Ncko4QlBIN1N1VnYtYVpKcDlKZ0J0Q2pJVGxFNks3dFYyQmhneTYtekUtTWpGRjBSZEE?oc=5",
+    "date": "Tue, 15 Dec 2026 18:29:31 GMT"
+   },
+   {
     "title": "Canada's privacy chief asks MPs for 4 changes to Safe Social Media Act",
     "source": "PPC Land",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVElBZElWdmlTZWtIR1lSRzVrXzFhcnF3aENyYmpOV3dqdG1rWFhOS2ZoeTRrT3lidG9oSGJXV0pjcHZUMFlzWnAyOTNDamFqcktzVWp2eHE0UHo4Y085TkdTSW42YjVlTTFXdFBtYmpUV1lsLV9leV9xR29YLWZkd0I4RWt1TGlQX3F5WTY2YW8?oc=5",
     "date": "Sat, 12 Dec 2026 10:36:53 GMT"
+   },
+   {
+    "title": "From Guardrails To Accountability: Bill C-34’s Prescriptive Regime For AI Chatbots",
+    "source": "Legal 500",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV3oxaGRVVlJjTGZoU2xmeWQ2bmpjRDF3MWxEZUc5Y0NuelM5cTFocnRsM19oUDY4Z0ExZmgxMURxUlhNcWEwYmRfaWRHVWI3WFhoeEtvMmVpTDAteHpVblBPUGp6M0w0Tnhfc1NsdXRqdFJPRE0xYzZtQUNDbmcxeS1sTW1OdGRWUkhiZkRNOTROWURCS094ZXhTUmI0S25ZdEVtemt2aHY4M3o2akFpVWlEUlZCaW5URWRTYXFWbXlWYk1aR0NXSWx2b1BORF91S1FRbmRCUnRxWnVfRmZNdzN6Wk9BZHNoSlA1ckhR?oc=5",
+    "date": "Fri, 11 Dec 2026 08:23:09 GMT"
    },
    {
     "title": "Fixing Bill C-34: My Brief to the Heritage Committee on the Social Media Ban and Freedom of Expression",
@@ -4078,18 +4090,6 @@
     "source": "Digital Watch Observatory",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zUXYxMEtyS0lqV0pwU1pBVFh1bWktSzRhWEZzMHV3VENGd1d2QTVvU1RSNE1vOVU3NkRBRG1BQUxnTGhZZnJXNE5yeXlZRmRNemZtNEYxY1YydlZEOU0zT3pLaHU0ZTV1ZkpqVUVBa2RCWVBSYWlaSkhpWFNicGc?oc=5",
     "date": "Wed, 09 Dec 2026 16:15:27 GMT"
-   },
-   {
-    "title": "The Bill C-34 Censorship Question: How to Address Online Harms and Fix the Freedom of Expression Risks",
-    "source": "Michael Geist -",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNHZYeXdZNVVNTFFIanIyX0t3cGpyemluTlFWSzdHakxOcUN4dmR2NThRSjFSaHVxZC1DWnAtOHRhM3h3S3BnRllHTTc3RC10Y200MkhRNTJCTWNnM0VKOGd6Q1RYUHBEaEhjR1lFTDhDNFE0WUk5TE10NXUwQU1xYWFNMmwzd2FleU5GeXA0QWdISUViRjluTUxrNEh3cDkycjlVb3RTRlZEV1Y2NnJtQXgwbklfZ3BDbXlsUTJ5bjE4WDYyZHRHdVoxX1BWS21IdGZ6dQ?oc=5",
-    "date": "Tue, 08 Dec 2026 13:57:16 GMT"
-   },
-   {
-    "title": "Canada: OPC recommends four amendments to Safe Social Media Act",
-    "source": "DataGuidance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTgydGRTMXh1LWVlM2JvdUs0V01hcjBzemJBek1BZEFWSGc0ZUplaEkyaGxieTJLbnkxNnp2S2VJeklvRm9uZXNsNWExLWtnQm1aTllLNFhwTFFSRl9PRUZaU1dTd3huWS1SbVQ0bGVQbU1nWGRHc01aYnY5bXp4aV9QZUlCYTBlV2h6R1RNNlVGN2ZnWG5VMjNiZ3Y?oc=5",
-    "date": "Tue, 08 Dec 2026 08:00:00 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-34",
@@ -4490,8 +4490,8 @@
   "id": "C-39",
   "title": "Building Canada Strong Act",
   "longTitle": "An Act respecting certain measures to strengthen the economy",
-  "status": "At third reading in the Senate",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
   "category": "Other",
@@ -4500,8 +4500,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Transport and Leader of the Government in the House of Commons",
   "sponsorRiding": "Gatineau",
-  "latestActivity": "Debate at third reading",
-  "latestActivityDate": "2026-12-15",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -4533,12 +4533,12 @@
    {
     "key": "senateThirdReading",
     "label": "Third reading (Senate)",
-    "date": null
+    "date": "2026-12-16"
    },
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": {
@@ -4731,34 +4731,34 @@
     "date": "Wed, 16 Dec 2026 05:53:37 GMT"
    },
    {
-    "title": "Why arts and cultural workers are paying attention to Bill C-39",
-    "source": "Stir",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40S2NpbHBtbDJ1ckJ5UFBodEY1SHU4MEVPbmVuVGs0dzNpYl91MS1lOWZjUy1pMm83T1BFdWVNVXcySTNyaW1vc1ozc3JNelJUUEtvY3hFMWFNQmVGNnFOQXFUazR4aXhGSTRJX1BVTGdwdzhDYWE2bWI2cw?oc=5",
-    "date": "Tue, 15 Dec 2026 18:37:01 GMT"
+    "title": "Bill C-39 passes through Senate with no amendments, awaits royal assent",
+    "source": "Global News",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRVlKSThzNjBGX0NTRGxrUjN4bEFhb042UlEzWmZjLUhYR3BvclBKS1VRX0N2OUtFVFBqN21xY3h2amZ6RGl6ZlN1ZVNneWg0aElYd192UjJpNzBhdlZhZ2VjSUlnRmppYUlqLVVGM3A0ZnlndTRJdlhTVTlPMVA5RlRzYVgwZw?oc=5",
+    "date": "Wed, 16 Dec 2026 18:26:21 GMT"
    },
    {
-    "title": "Xeni Gwet’in chief asks Senate to slow down Bill C-39",
-    "source": "Penticton Western News",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamE5MUhTVjdOVjFXU0xFT3lhb0RveHNEU09uS00xRHliM1VEc0dxWkZ5YnRGTmRJdDh5alBUc1Izd3p1MVhXdGZXclJJSXBUR21rNHFBdkdXZG5rQ2FpYUpPbjZkOWVBeXRNUm5HUEhoZ0U4VmZleU52bjVCMW10NTNocVl3SlNxbjJxZ1ZoQ0VFazFKQUx6VGZHb1NOQQ?oc=5",
-    "date": "Tue, 15 Dec 2026 17:44:59 GMT"
+    "title": "PM Carney’s major projects legislation Bill C-39 receives royal assent",
+    "source": "CHCH",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSG1yeDNrVUxGWjFEcmtxcUI2RHFoNktDRE1kSDBURldIc0FOX1ZmSTVfazBQSmtsZnNzdGNzSFFvZmYwRXpIZFowaE14MGtZeGRUUUM4ajlXYlFUM2V6c3Jxc0JPVG1SMzFkUWYzMHdSNXR3N1duQ0tROGRlcWhJMDhEUjRMQ3FpTFFMM1ZxTkNjTGdyUktrbXZ4N083UU0?oc=5",
+    "date": "Wed, 16 Dec 2026 18:31:50 GMT"
    },
    {
-    "title": "Protesters call on Victoria MP to resign over Bill C-39 at announcement for Crystal Pool funding",
+    "title": "Bill C-39: What it is and why some are protesting it | story | Kids News",
     "source": "CBC",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3dWSGRnLUNubERDMHVRNks0OFdlalV6dVRRTmY0cXVUNTNnYkpkOXBoRGdLcTlLRkJQYlBCMUx1Vlh0bXNscEFMdVRMR2hwVXlDRmtYMGNMTVo3Z1gzcVF1ajNQOWdCcjdabWdjZjlJMGFIRE5UdHdoVG1jV0dDUmdKVUFkbzNQWFNCOFdzbw?oc=5",
-    "date": "Tue, 15 Dec 2026 21:57:12 GMT"
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEtyRktYaVpBbXI4QTFHWW9jSGFVcDhBMEZOWEowVC1BbXlYM1dHX2pESUtTUVhLSEtEMEF6RWhkdDBEU096TkU1T2RJTERXeDVHX2YyVUFvMmdkOTNmZmtBQjVzU1hmUXY5alR6d1NDX1FOal9FenoxcFdzSjlEazhJNVhIZ3ZVT0hYSA?oc=5",
+    "date": "Wed, 16 Dec 2026 11:30:17 GMT"
    },
    {
-    "title": "Protests against Bill C-39 continue following passage in House of Commons",
-    "source": "Frequency News",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeThkYmNpY0Z1WEg1Z3NfVFl1VmhCUVZyYi14ckhaTHFjRUVKMTVXYnJEeEx4RHdoOFdQMUl4TzRwTWE1d1hLaXdtSngwZk1LZnVpMmFjSWRnRHZRZVk0UmFtRkstRVFIb0VPalQzUGhXUEtudWw5TnVLbTBody1uMkoyd2YyNElBNUtDVFZPWjlveVd0X0ZqZ3hGbXRWRkl0OHBXYnBZVHJzdV9T?oc=5",
-    "date": "Tue, 15 Dec 2026 18:50:09 GMT"
+    "title": "Vote Details: Building Canada Strong Act – C-39 – Third Reading – Amendment (Sen. McCallum)",
+    "source": "SenCanada.ca",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14eUpUSDJET0U3SllZeE9yanRjdW14cWE5RTFFTTNpU3Iza3JxS2doQTdPSFMwblVNaS10ejNBZkhRcUdaaGRnSThLYUhkQWpkZGxmOFc1NXBGTXdQR1htcjRGaUh4akdrR0d3cw?oc=5",
+    "date": "Wed, 16 Dec 2026 04:49:42 GMT"
    },
    {
-    "title": "In My Opinion: Beaches-East York MP addresses local concerns regarding Bill C-39",
-    "source": "Beach Metro Community News",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWmVnVUlWLXNhTlhoYW5oZnpmSjdlOGpYbEpWeHBOMjVvemhTcnlaa3MzdlFIc1JNV0tQMmRxdHVYcWZxckNBeERJTmhnc1JqcG1YNmNlWUlaeHNmU0tPYlFFTmxsVTdwaFFmOV9pdGxsYVUzU2lfNzBiM3ZKbEYzUy02Ym53Z3BNLXB6YU1Fd0FhSnlfY0ZsQkFzcFAzSUVBbDZsaHQ0VHVYSXBoeEZBY2ExdjM?oc=5",
-    "date": "Tue, 15 Dec 2026 13:49:58 GMT"
+    "title": "Senate passage of Bill C-39 marks a dark day for democracy, Indigenous rights and the environment",
+    "source": "Ecojustice",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYjVkV2pJdzE1MUFTLWE5X3J5Y3hOUFF3NEQyRnpadll1alh1bEwzbGxwWUJZbDFDQmNsc0dqaGRjTUdYRUU4c2o3ZzIzWU80S3hETk55UjRHLUhJWkk5bGdqOF93aTV6UjlubjZ6LWp2TVJOcmRuNzlIY3hOMldUdG03NWRuTVF4OER5TmJaV2dzNFBYM2d4QU5TZ0lvV2I3bktiakVodTNyd3BXaGNjdUJKRWNrb3ROWEFHc2pXWUxoUQ?oc=5",
+    "date": "Wed, 16 Dec 2026 20:35:28 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
@@ -4768,8 +4768,8 @@
   "id": "C-40",
   "title": "Strengthening Canada's Defence Sector Act",
   "longTitle": "An Act respecting production, procurement and investment in relation to national defence and national security",
-  "status": "At third reading in the Senate",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
   "category": "Defence",
@@ -4778,8 +4778,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Government Transformation, Public Works and Procurement and Quebec Lieutenant",
   "sponsorRiding": "Louis-Hébert",
-  "latestActivity": "Debate at third reading",
-  "latestActivityDate": "2026-12-15",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -4811,12 +4811,12 @@
    {
     "key": "senateThirdReading",
     "label": "Third reading (Senate)",
-    "date": null
+    "date": "2026-12-16"
    },
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": {
@@ -4936,14 +4936,14 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Justice",
   "sponsorRiding": "Central Nova",
-  "latestActivity": "Second reading and referral to committee",
-  "latestActivityDate": "2026-11-17",
-  "latestActivityChamber": "House of Commons",
+  "latestActivity": "Pre-study of House bill",
+  "latestActivityDate": "2026-12-16",
+  "latestActivityChamber": "Senate",
   "committee": {
-   "acronym": "JUST",
-   "name": "Standing Committee on Justice and Human Rights",
+   "acronym": "LCJC",
+   "name": "Standing Senate Committee on Legal and Constitutional Affairs",
    "chamber": "House of Commons",
-   "url": "https://www.ourcommons.ca/committees/en/JUST"
+   "url": "https://www.ourcommons.ca/committees/en/LCJC"
   },
   "stages": [
    {
@@ -5073,8 +5073,8 @@
   "id": "C-42",
   "title": "Grocery and Housing Affordability Act",
   "longTitle": "An Act respecting certain measures related to affordability and housing",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
   "category": "Housing",
@@ -5083,8 +5083,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada",
   "sponsorRiding": "Vancouver Fraserview—South Burnaby",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-12-08",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -5121,7 +5121,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": null,
@@ -5259,6 +5259,12 @@
   ],
   "media": [
    {
+    "title": "Bill C-43 has one small step for Canada’s anti-money laundering regime",
+    "source": "Gaming News Canada",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhWUVueGR3aEdiSjdqeHRnOG1OdmRCUkdNNHZOZjRfMExtT2NqVGhEYkVxWF9oYnVfSWRGdVpHZERhYlNSVk9MZmxZVDNTMUdXWlVpZW5Ib2xPTFVzVjkwZWFhVVZzMVlSUzZKZXoxYzBPZmRx?oc=5",
+    "date": "Wed, 16 Dec 2026 19:54:15 GMT"
+   },
+   {
     "title": "Bill C-43: Implementing Budget 2026 In The Financial Services Sector",
     "source": "Legal 500",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjZjcWZXRk1sUUNJTldwTEhjUU8xYklZTTB0OURyZ0hwN2dYRlphRFFiWE5QR0U1UVB3MTQ4NWxZM1ZnQXBNV0tGRnlDNlZDMnpvaDJkV0lhMFRlelR0NDV0Tk9PWUlSWGRNNElpX2xjR0U4RzJPdFhmMFpnZXBZdzRFbTkyYUt0NnlSZEJUbkNHZEpmNlNSRzB1ODJkRzR2d0pjUHVYRlprWTV6TmQ2M2ZDQ1Z1b2lRZENPTTAtbjl5SHpLcWY4MEtjbVg?oc=5",
@@ -5287,12 +5293,6 @@
     "source": "EY",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFdyNk42VUFzTGd5cE5HMmE0QWoyUVREb2swM0IxcU5ZT2dyZXlBcDRlTE8zVzRTSmdIQXc5bENyb19JblF4UmhJZm9MRWFobjFqcDF6dFVlMW9Qb0dMMnlLazVBRm9sWEN1emx3eUttdUxacTVsMWdjV1QtbHBTeQ?oc=5",
     "date": "Thu, 03 Dec 2026 20:03:22 GMT"
-   },
-   {
-    "title": "North Glengarry Council unanimously calls for changes to Alto provisions in Bill C-43",
-    "source": "St. Catharines Standard",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQWJHbFNleGpqVmNtWTRXLWpPMWpzU0tfQXJKMzhEYVpXZ2NUOFdPeVhMVkJfT0xpR094aWJVaEMxX3F0eldCMXB2VHJQR0xYSVAzQm53VUQ4S1NibmdvcTR6dFBfcWJFZTVISmVOTU9DeVZjU1BVMUM2Y3MxcmJaWUlJSE1IdjBWdmVNbEs5OGlrZHNyVXlIM05VcWphZi0xUl93ZjZibkhYdlJiM3c5OVpjNmlGeEdzVTBFTlVFV00tQXBwbVNZNlpTUTg1RTNUa3lkZ2pqUmgwdmFFX2lWR0tXTk5OYkxQZXNtY0RkakdSQndpcmNJSjdwMzZMX01FVmk0UnRMOFVES0JFcmdDRw?oc=5",
-    "date": "Tue, 01 Dec 2026 17:30:51 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
@@ -5302,8 +5302,8 @@
   "id": "C-44",
   "title": "Appropriation Act No. 4, 2026-27",
   "longTitle": "An Act for granting to His Majesty certain sums of money for the federal public administration for the fiscal year ending March 31, 2027",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Government Bill",
   "originatingChamber": "House of Commons",
   "category": "Finance",
@@ -5312,8 +5312,8 @@
   "sponsorRole": "Minister",
   "sponsorTitle": "President of the Treasury Board",
   "sponsorRiding": "Brampton—Chinguacousy Park",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-12-14",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -5350,7 +5350,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": {
@@ -5877,7 +5877,7 @@
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-7",
-  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/s-7/first-reading"
+  "text_link": "https://www.parl.ca/DocumentViewer/en/45-1/bill/s-7/as-passed-by-the-senate"
  },
  {
   "id": "S-8",
@@ -5943,6 +5943,12 @@
   "votes": [],
   "media": [
    {
+    "title": "Bill S-8 amendments pitched to boost privacy safeguards",
+    "source": "Lexpert",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcThGby12d0steXEzR0hRcnVoN1c5UWVGY01Eb1dZYnptdzFidmlJVHB6UFp2TWdiUWpRX2lLT0xLbGZHS3NldnRfaHl5bkFvSi05NC1jeDU2VGpMeXZBMFdyVDVCbjd5RHhvSkE4MlA2bmZvUHlQamhqN2xSTzhZdzluUjdPbmNUR0tCdm8zN0hDYlJBaWVHMDNQZG0tSDhmbWprYw?oc=5",
+    "date": "Tue, 15 Dec 2026 08:17:10 GMT"
+   },
+   {
     "title": "Privacy Commissioner Recommends Amendments to Bill S-8 to Strengthen Canadians' Privacy Protections",
     "source": "Wisevoter",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazl1cXVhUGgwRW4weEQxMTF4QmtsNWFUM29PV1RuU0RLekhHdl91b3V0eHRRYVBxRlQ1NEVFZ2pBS0lvaHpybWFPNjVra254aU0zYVEtbVM4cXgzVUxHNXlJRmlwVTRHOG1GdHpxYXZ2MURScnVycjFQMlpKYWY2Q3M5Sm43TW1x?oc=5",
@@ -5971,12 +5977,6 @@
     "source": "McCarthy Tétrault",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnRUZk1kcFJwMmdhOExNRzFBZXhyb2pXcTMyZmRKaW5Xek1GRUJDUDFoSUstdERBWE54bHEzMDEwekdJUFItRmt4OHZjM2Q3akVEY3FhQ0hpVmJuNElKc3hKWDZpZDZCeFQzZHJIMXd6NUZ1SHdFcFBnNHcxUXN0ZTRiTDAtOGtnUnQyRTNJODFQa3pxR19MX21Wd1dfYmRyUGpkX2o4dm44aTY4ejFOTGxvaDg4TTJka1ZB?oc=5",
     "date": "Thu, 12 Nov 2026 15:20:17 GMT"
-   },
-   {
-    "title": "Bill S-8: Proposed Changes to Canada’s Financial Crime Framework",
-    "source": "Borden Ladner Gervais LLP (BLG)",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1E4OFRBVU9zcWxkcE1CLTVHVXJzY3JJRFAtWXFoV3VsbkplZlZEei02TzlTSkhLNENkdE1NaHRNeERxTS1YM18xY2M1VjYyVDBUZFdvSnkyQWRhTmxtVDU1bm5GOUZVemRnX2JvWjVfZ1NSelhfbGFtVER1UlJYbFJoTUtYMHM1aDhDTHkwNmJmMWxnUFJWdFFiNXJkUkJjWFdr?oc=5",
-    "date": "Thu, 05 Nov 2026 08:00:00 GMT"
    }
   ],
   "link": "https://www.parl.ca/legisinfo/en/bill/45-1/s-8",
@@ -7157,8 +7157,8 @@
   "id": "C-219",
   "title": "International Anti-Corruption and Human Rights Act (Sergei Magnitsky Law No. 3)",
   "longTitle": "An Act to amend the Department of Foreign Affairs, Trade and Development Act, the Justice for Victims of Corrupt Foreign Officials Act (Sergei Magnitsky Law) and the Special Economic Measures Act",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
   "category": "Justice",
@@ -7167,8 +7167,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Selkirk—Interlake—Eastman",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-11-25",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -7205,7 +7205,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": null,
@@ -7431,8 +7431,8 @@
   "id": "C-222",
   "title": "Relieving Grieving Parents of an Administrative Burden Act (Evan's Law)",
   "longTitle": "An Act to amend the Employment Insurance Act and the Canada Labour Code (death of a child)",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
   "category": "Labour",
@@ -7441,8 +7441,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Burnaby North—Seymour",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-12-08",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -7479,7 +7479,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": {
@@ -8139,8 +8139,8 @@
   "id": "C-230",
   "title": "An Act to amend the Financial Administration Act and to make consequential amendments to other Acts (debt forgiveness registry)",
   "longTitle": "An Act to amend the Financial Administration Act and to make consequential amendments to other Acts (debt forgiveness registry)",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Private Member’s Bill",
   "originatingChamber": "House of Commons",
   "category": "Finance",
@@ -8149,8 +8149,8 @@
   "sponsorRole": "Member of Parliament",
   "sponsorTitle": null,
   "sponsorRiding": "Simcoe North",
-  "latestActivity": "Third reading",
-  "latestActivityDate": "2026-12-03",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -8187,7 +8187,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": null,
@@ -16509,8 +16509,8 @@
   "id": "S-246",
   "title": "Wartime Service Recognition Act",
   "longTitle": "An Act respecting the recognition of wartime service",
-  "status": "Awaiting royal assent",
-  "receivedRoyalAssent": false,
+  "status": "Royal assent received",
+  "receivedRoyalAssent": true,
   "type": "Senate Public Bill",
   "originatingChamber": "Senate",
   "category": "Defence",
@@ -16519,8 +16519,8 @@
   "sponsorRole": "Senator",
   "sponsorTitle": null,
   "sponsorRiding": null,
-  "latestActivity": "Concurrence in the motion respecting House of Commons Amendments",
-  "latestActivityDate": "2026-12-02",
+  "latestActivity": "Royal assent",
+  "latestActivityDate": "2026-12-16",
   "latestActivityChamber": "Senate",
   "committee": null,
   "stages": [
@@ -16557,7 +16557,7 @@
    {
     "key": "royalAssent",
     "label": "Royal Assent",
-    "date": null
+    "date": "2026-12-16"
    }
   ],
   "partyPositions": null,
