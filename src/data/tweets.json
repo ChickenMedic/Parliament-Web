@@ -133,6 +133,19 @@
   ],
   "CPC_HQ": [
     {
+      "id": "2134371559955644419",
+      "content": "RT @PierrePoilievre: Step 3 of our Economic Action Plan: Tax-Free Canadian-made autos.\n\nTo save money and jobs for Canadians. https://t.co/fvNohN0i1R",
+      "date": "2026-12-19T19:33:29.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 224,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 238
+      }
+    },
+    {
       "id": "2134019492543971661",
       "content": "RT @PierrePoilievre: Here’s a New Year’s Resolution for Parliament Hill.\n\nGet back to the real world. https://t.co/XQyiIDp84Y",
       "date": "2026-12-18T20:14:29.000Z",
@@ -247,19 +260,6 @@
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 69
-      }
-    },
-    {
-      "id": "2133254769590390877",
-      "content": "RT @PierrePoilievre: Carney is giving billions to his corporate cronies at Telesat and Cohere, while failing to protect Canadians from real cyberattacks.\n\nHis government failed to stop a major cyber attack on our most sensitive government records.\n\nNow, because he has failed to protect Canadians, the",
-      "date": "2026-12-16T17:35:45.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 153,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 244
       }
     }
   ],
@@ -793,6 +793,58 @@
   ],
   "MarkJCarney": [
     {
+      "id": "2134695826001985898",
+      "content": "One big takeaway from this year: sport brings us together.\n\nThrough the Build Communities Strong Fund, we helped build the brand-new Cowan Recreation Centre in Kitchener. It means more young people will be able to get involved in sport — from the playground to the podium. https://t.co/foHmC8dBB8",
+      "date": "2026-12-20T17:02:00.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 9283,
+        "like_count": 181,
+        "quote_count": 6,
+        "reply_count": 71,
+        "retweet_count": 32
+      }
+    },
+    {
+      "id": "2134695682787156297",
+      "content": "Une grande leçon à retenir de cette année : le sport nous rassemble.\n\nGrâce au Fonds pour bâtir des collectivités fortes, nous avons contribué à la construction du tout nouveau centre récréatif Cowan, à Kitchener. Ainsi, un plus grand nombre de jeunes pourront pratiquer un sport, https://t.co/qvfAeBUE1A",
+      "date": "2026-12-20T17:01:26.000Z",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 9468,
+        "like_count": 168,
+        "quote_count": 5,
+        "reply_count": 44,
+        "retweet_count": 15
+      }
+    },
+    {
+      "id": "2134395080685625454",
+      "content": "Nearly 600,000 votes cast. Canadians chose TALK.\n\nHe will be the first to represent Canada at Eurovision — the most gloriously over-the-top music contest in the world. 🇨🇦 https://t.co/294YjtSVOx",
+      "date": "2026-12-19T21:06:57.000Z",
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 90606,
+        "like_count": 1167,
+        "quote_count": 42,
+        "reply_count": 869,
+        "retweet_count": 145
+      }
+    },
+    {
+      "id": "2134394946375536699",
+      "content": "Près de 600 000 votes exprimés. Les Canadiennes et Canadiens ont choisi TALK.\n\nIl sera le premier artiste à représenter le Canada à l'Eurovision, le concours de chanson le plus spectaculaire et extravagant au monde. 🇨🇦 https://t.co/AQ0X9GoKvg",
+      "date": "2026-12-19T21:06:25.000Z",
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 47330,
+        "like_count": 678,
+        "quote_count": 15,
+        "reply_count": 293,
+        "retweet_count": 77
+      }
+    },
+    {
       "id": "2134325658629415299",
       "content": "The old order is not coming back. But we believe that from the fracture, we can build something bigger, better, stronger, and more just.\n\nThat is Canada’s path. https://t.co/V570Ynegw1",
       "date": "2026-12-19T16:31:05.000Z",
@@ -869,61 +921,61 @@
         "reply_count": 221,
         "retweet_count": 80
       }
-    },
-    {
-      "id": "2133959254361112874",
-      "content": "The new free trade agreement between Canada and India will mean more opportunity for our workers, more customers for our businesses, and more contracts for our industries. https://t.co/NsINfhzjaE",
-      "date": "2026-12-18T16:15:07.000Z",
-      "metrics": {
-        "bookmark_count": 29,
-        "impression_count": 42551,
-        "like_count": 951,
-        "quote_count": 34,
-        "reply_count": 652,
-        "retweet_count": 145
-      }
-    },
-    {
-      "id": "2133958731755123187",
-      "content": "Le nouvel accord de libre-échange entre le Canada et l’Inde multipliera les occasions pour les travailleurs, amènera de nouveaux clients à nos entreprises et fera grimper le nombre de contrats pour nos industries. https://t.co/QCjY9wmuot",
-      "date": "2026-12-18T16:13:03.000Z",
-      "metrics": {
-        "bookmark_count": 11,
-        "impression_count": 16534,
-        "like_count": 388,
-        "quote_count": 6,
-        "reply_count": 160,
-        "retweet_count": 60
-      }
-    },
-    {
-      "id": "2133676705793687984",
-      "content": "We’re empowering all Canadians to use AI safely and with confidence.\n\nBecause prosperity in the age of AI will belong to the nations that can build, adopt, and govern it on their own terms. https://t.co/DaKXeeBlnj",
-      "date": "2026-12-17T21:32:23.000Z",
-      "metrics": {
-        "bookmark_count": 39,
-        "impression_count": 51731,
-        "like_count": 441,
-        "quote_count": 38,
-        "reply_count": 532,
-        "retweet_count": 80
-      }
-    },
-    {
-      "id": "2133676648239132875",
-      "content": "Nous donnons à toutes les Canadiennes et à tous les Canadiens les moyens d’utiliser l’IA en toute sécurité et en tout confiance.\n\nCar à l’ère de l’IA, les nations qui pourront la bâtir, l’adopter et la régir selon leurs propres conditions seront celles qui connaîtront la https://t.co/DaKXeeANxL",
-      "date": "2026-12-17T21:32:09.000Z",
-      "metrics": {
-        "bookmark_count": 10,
-        "impression_count": 24062,
-        "like_count": 192,
-        "quote_count": 4,
-        "reply_count": 142,
-        "retweet_count": 43
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2134695781760151733",
+      "content": "Whose interests is he serving? https://t.co/nj7p8l6Nai",
+      "date": "2026-12-20T17:01:49.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7997,
+        "like_count": 226,
+        "quote_count": 3,
+        "reply_count": 66,
+        "retweet_count": 46
+      }
+    },
+    {
+      "id": "2134418772186296658",
+      "content": "Have you ever aced a test like this?\n\nMeet Cameron. He’s working toward his Red Seal certification as a machinist.\n\nYoung Canadians like him deserve the chance to build a bright future, right here in Canada. https://t.co/B9JkkCK80l",
+      "date": "2026-12-19T22:41:05.000Z",
+      "metrics": {
+        "bookmark_count": 43,
+        "impression_count": 55866,
+        "like_count": 2712,
+        "quote_count": 19,
+        "reply_count": 213,
+        "retweet_count": 369
+      }
+    },
+    {
+      "id": "2134349346368106675",
+      "content": "Step 3 of our Economic Action Plan: Tax-Free Canadian-made autos.\n\nTo save money and jobs for Canadians. https://t.co/fvNohN0i1R",
+      "date": "2026-12-19T18:05:13.000Z",
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 47553,
+        "like_count": 1213,
+        "quote_count": 24,
+        "reply_count": 243,
+        "retweet_count": 238
+      }
+    },
+    {
+      "id": "2134345619401498634",
+      "content": "La troisième étape de notre Plan d'action économique : des véhicules fabriqués au Canada sans taxes.\n\nPour faire économiser de l’argent aux Canadiens et protéger leurs emplois. https://t.co/Lo4AWEimcN",
+      "date": "2026-12-19T17:50:24.000Z",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 38677,
+        "like_count": 941,
+        "quote_count": 8,
+        "reply_count": 85,
+        "retweet_count": 167
+      }
+    },
     {
       "id": "2134299436784206246",
       "content": "What an outrage:\n\nThese military firefighters literally ran into a roaring inferno to save lives, and now Liberals make them pay out of pocket for trauma care.\n\nRight before Christmas. All while our law-breaking Prime Minister has billions for the Liberal Club (see Telesat).\n\nThe",
@@ -1000,58 +1052,6 @@
         "quote_count": 22,
         "reply_count": 247,
         "retweet_count": 297
-      }
-    },
-    {
-      "id": "2133930622821315000",
-      "content": "Le contrat de 2,3 milliards de dollars attribué sans appel d’offres à Telesat par les libéraux revient à 150 dollars par famille.\n\nIl ne paie qu'une amende de 100 dollars pour avoir enfreint la loi dans le cadre du scandale Telesat.\n\nIl enfreint la loi et c'est vous qui payez la",
-      "date": "2026-12-18T14:21:21.000Z",
-      "metrics": {
-        "bookmark_count": 4,
-        "impression_count": 19757,
-        "like_count": 805,
-        "quote_count": 7,
-        "reply_count": 80,
-        "retweet_count": 152
-      }
-    },
-    {
-      "id": "2133929641316655543",
-      "content": "The Liberals’ $2.3 billion sole-sourced contract to Telesat works out to $150 per family.\n\nHe only pays a $100 fine for breaking the law in the Telesat scandal.\n\nHe breaks the law. You pay the price.",
-      "date": "2026-12-18T14:17:27.000Z",
-      "metrics": {
-        "bookmark_count": 20,
-        "impression_count": 31532,
-        "like_count": 2051,
-        "quote_count": 17,
-        "reply_count": 207,
-        "retweet_count": 343
-      }
-    },
-    {
-      "id": "2133911822478582245",
-      "content": "Carney’s Telesat scandal is making international headlines, as Newsweek details how top Liberal government officials are tied to the company that gets billions of your tax dollars. This days after Carney found guilty of breaking Ethics law for covering up his friendship with the https://t.co/ch4vCNftH7",
-      "date": "2026-12-18T13:06:39.000Z",
-      "metrics": {
-        "bookmark_count": 12,
-        "impression_count": 24385,
-        "like_count": 1062,
-        "quote_count": 31,
-        "reply_count": 196,
-        "retweet_count": 307
-      }
-    },
-    {
-      "id": "2133712740166345205",
-      "content": "Last year, more than 1 million ER visits ended with patients leaving without getting the care they needed. \n\nAll while Mark Carney plans more out-of-control immigration increases to add to the pressure.\n\nCanada's health care system can't serve those already here. Reduce mass https://t.co/MM7JsnsY4N",
-      "date": "2026-12-17T23:55:34.000Z",
-      "metrics": {
-        "bookmark_count": 24,
-        "impression_count": 36936,
-        "like_count": 1272,
-        "quote_count": 17,
-        "reply_count": 233,
-        "retweet_count": 348
       }
     }
   ]
