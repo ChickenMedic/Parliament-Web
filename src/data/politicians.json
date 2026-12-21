@@ -153,25 +153,6 @@
       "twitter": "GarnettGenuis"
     },
     {
-      "name": "Dalwinder Gill",
-      "url": "/politicians/dalwinder-gill/",
-      "current_party": {
-        "short_name": {
-          "en": "Conservative"
-        }
-      },
-      "current_riding": {
-        "province": "AB",
-        "name": {
-          "en": "Calgary McKnight"
-        }
-      },
-      "image": "/media/polpics/dalwinder-gill.jpg",
-      "voice": "613-947-4487",
-      "email": null,
-      "twitter": null
-    },
-    {
       "name": "Amanpreet S. Gill",
       "url": "/politicians/amanpreet-gill/",
       "current_party": {
@@ -187,6 +168,25 @@
       },
       "image": "/media/polpics/amanpreet-gill.jpg",
       "voice": "613-995-3477",
+      "email": null,
+      "twitter": null
+    },
+    {
+      "name": "Dalwinder Gill",
+      "url": "/politicians/dalwinder-gill/",
+      "current_party": {
+        "short_name": {
+          "en": "Conservative"
+        }
+      },
+      "current_riding": {
+        "province": "AB",
+        "name": {
+          "en": "Calgary McKnight"
+        }
+      },
+      "image": "/media/polpics/dalwinder-gill.jpg",
+      "voice": "613-947-4487",
       "email": null,
       "twitter": null
     },
@@ -2376,25 +2376,6 @@
       "twitter": "SimaAcan"
     },
     {
-      "name": "Scott Aitchison",
-      "url": "/politicians/scott-aitchison/",
-      "current_party": {
-        "short_name": {
-          "en": "Conservative"
-        }
-      },
-      "current_riding": {
-        "province": "ON",
-        "name": {
-          "en": "Parry Sound—Muskoka"
-        }
-      },
-      "image": "/media/polpics/scott-aitchison_WuyATej.jpg",
-      "voice": "613-944-7740",
-      "email": null,
-      "twitter": "ScottAAitchison"
-    },
-    {
       "name": "Shafqat Ali",
       "url": "/politicians/shafqat-ali/",
       "current_party": {
@@ -3706,6 +3687,25 @@
       "twitter": "ChrisLewisEssex"
     },
     {
+      "name": "James Li",
+      "url": "/politicians/james-li/",
+      "current_party": {
+        "short_name": {
+          "en": "Liberal"
+        }
+      },
+      "current_riding": {
+        "province": "ON",
+        "name": {
+          "en": "Scarborough North"
+        }
+      },
+      "image": null,
+      "voice": null,
+      "email": null,
+      "twitter": null
+    },
+    {
       "name": "Ben Lobb",
       "url": "/politicians/ben-lobb/",
       "current_party": {
@@ -4046,6 +4046,25 @@
       "voice": "613-992-2352",
       "email": null,
       "twitter": "RunChiNguyenRun"
+    },
+    {
+      "name": "Joy O'Donnell",
+      "url": "/politicians/joy-odonnell/",
+      "current_party": {
+        "short_name": {
+          "en": "Liberal"
+        }
+      },
+      "current_riding": {
+        "province": "ON",
+        "name": {
+          "en": "Brantford—Brant South"
+        }
+      },
+      "image": null,
+      "voice": null,
+      "email": null,
+      "twitter": null
     },
     {
       "name": "Rob Oliphant",
@@ -4656,25 +4675,6 @@
       "twitter": "SeanCaseyLPC"
     },
     {
-      "name": "Kent MacDonald",
-      "url": "/politicians/kent-macdonald/",
-      "current_party": {
-        "short_name": {
-          "en": "Liberal"
-        }
-      },
-      "current_riding": {
-        "province": "PE",
-        "name": {
-          "en": "Cardigan"
-        }
-      },
-      "image": "/media/polpics/kent-macdonald.jpg",
-      "voice": "613-995-9325",
-      "email": null,
-      "twitter": null
-    },
-    {
       "name": "Heath MacDonald",
       "url": "/politicians/heath-macdonald/",
       "current_party": {
@@ -4692,6 +4692,25 @@
       "voice": "613-992-2406",
       "email": null,
       "twitter": "CornwallHeath"
+    },
+    {
+      "name": "Kent MacDonald",
+      "url": "/politicians/kent-macdonald/",
+      "current_party": {
+        "short_name": {
+          "en": "Liberal"
+        }
+      },
+      "current_riding": {
+        "province": "PE",
+        "name": {
+          "en": "Cardigan"
+        }
+      },
+      "image": "/media/polpics/kent-macdonald.jpg",
+      "voice": "613-995-9325",
+      "email": null,
+      "twitter": null
     },
     {
       "name": "Bobby Morrissey",
@@ -4901,6 +4920,25 @@
       "voice": "613-996-6236",
       "email": null,
       "twitter": "Alduceppe"
+    },
+    {
+      "name": "Pierre Céré",
+      "url": "/politicians/pierre-cere/",
+      "current_party": {
+        "short_name": {
+          "en": "NDP"
+        }
+      },
+      "current_riding": {
+        "province": "QC",
+        "name": {
+          "en": "Rosemont—La Petite-Patrie"
+        }
+      },
+      "image": null,
+      "voice": null,
+      "email": null,
+      "twitter": null
     },
     {
       "name": "François-Philippe Champagne",
@@ -5682,6 +5720,25 @@
       "twitter": "JoelLightbound"
     },
     {
+      "name": "Nimâ Machouf",
+      "url": "/politicians/nima-machouf/",
+      "current_party": {
+        "short_name": {
+          "en": "NDP"
+        }
+      },
+      "current_riding": {
+        "province": "QC",
+        "name": {
+          "en": "Laurier—Sainte-Marie"
+        }
+      },
+      "image": null,
+      "voice": null,
+      "email": null,
+      "twitter": null
+    },
+    {
       "name": "Steven MacKinnon",
       "url": "/politicians/steven-mackinnon/",
       "current_party": {
@@ -6005,6 +6062,25 @@
       "twitter": "mariosimardbq"
     },
     {
+      "name": "Chantal Soucy",
+      "url": "/politicians/chantal-soucy/",
+      "current_party": {
+        "short_name": {
+          "en": "Liberal"
+        }
+      },
+      "current_riding": {
+        "province": "QC",
+        "name": {
+          "en": "Saint-Hyacinthe—Bagot—Acton"
+        }
+      },
+      "image": null,
+      "voice": null,
+      "email": null,
+      "twitter": null
+    },
+    {
       "name": "Gabriel Ste-Marie",
       "url": "/politicians/gabriel-ste-marie/",
       "current_party": {
@@ -6269,6 +6345,25 @@
       "voice": "613-992-0657",
       "email": null,
       "twitter": "jeremy_patzer"
+    },
+    {
+      "name": "Nelson Pohl",
+      "url": "/politicians/nelson-pohl/",
+      "current_party": {
+        "short_name": {
+          "en": "Conservative"
+        }
+      },
+      "current_riding": {
+        "province": "SK",
+        "name": {
+          "en": "Yorkton—Melville"
+        }
+      },
+      "image": null,
+      "voice": null,
+      "email": null,
+      "twitter": null
     },
     {
       "name": "Brad Redekopp",

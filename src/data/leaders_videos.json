@@ -2,6 +2,13 @@
  "pm": {
   "own": [
    {
+    "videoId": "EJW6HmL9QE8",
+    "title": "Securing Canada’s Information Advantage",
+    "date": "2026-12-21T18:57:58+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/EJW6HmL9QE8/hqdefault.jpg",
+    "channel": "Prime Minister of Canada"
+   },
+   {
     "videoId": "0h0xJVVPHbs",
     "title": "Prime Minister Carney delivers remarks following the conclusion of the fall sitting of Parliament",
     "date": "2026-12-17T22:34:53+00:00",
@@ -21,28 +28,21 @@
     "date": "2026-12-08T22:08:30+00:00",
     "thumbnail": "https://i3.ytimg.com/vi/Zh10k2EBwYs/hqdefault.jpg",
     "channel": "Prime Minister of Canada"
-   },
-   {
-    "videoId": "H8haXPAuFSo",
-    "title": "Prime Minister Carney lists the Mackenzie Valley Highway  as a project of national interest",
-    "date": "2026-11-30T17:37:43+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/H8haXPAuFSo/hqdefault.jpg",
-    "channel": "Prime Minister of Canada"
    }
   ],
   "coverage": [
    {
-    "videoId": "yAHpfkDq_ys",
-    "title": "Why is Ontario pushing PM Carney directly to change the Criminal Code? | Power & Politics",
-    "date": "2026-12-19T00:15:18+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/yAHpfkDq_ys/hqdefault.jpg",
-    "channel": "CBC News"
+    "videoId": "hyKkUrsirwQ",
+    "title": "PM Carney named Canadian Press newsmaker of the year",
+    "date": "2026-12-21T19:18:22+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/hyKkUrsirwQ/hqdefault.jpg",
+    "channel": "CTV News"
    },
    {
-    "videoId": "NNMkmLBSycM",
-    "title": "Carney says he's open to reviewing his major projects bill | Power & Politics",
-    "date": "2026-12-19T00:01:27+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/NNMkmLBSycM/hqdefault.jpg",
+    "videoId": "amdNoka-WSA",
+    "title": "Could Carney's Putin condemnation have a global impact?",
+    "date": "2026-12-20T19:30:29+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/amdNoka-WSA/hqdefault.jpg",
     "channel": "CBC News"
    },
    {
@@ -50,13 +50,6 @@
     "title": "PM Carney speaks on cyberattack preparedness – December 17, 2026",
     "date": "2026-12-18T20:22:18+00:00",
     "thumbnail": "https://i2.ytimg.com/vi/IZfVlkvY9KE/hqdefault.jpg",
-    "channel": "CPAC"
-   },
-   {
-    "videoId": "Hfuod109tS4",
-    "title": "Pierre Poilievre reacts to Mark Carney’s $100 fine over Telesat conflict – December 17, 2026",
-    "date": "2026-12-17T19:54:05+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/Hfuod109tS4/hqdefault.jpg",
     "channel": "CPAC"
    }
   ]
@@ -92,14 +85,6 @@
     "channel": "Pierre Poilievre"
    }
   ],
-  "coverage": [
-   {
-    "videoId": "Hfuod109tS4",
-    "title": "Pierre Poilievre reacts to Mark Carney’s $100 fine over Telesat conflict – December 17, 2026",
-    "date": "2026-12-17T19:54:05+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/Hfuod109tS4/hqdefault.jpg",
-    "channel": "CPAC"
-   }
-  ]
+  "coverage": []
  }
 }
