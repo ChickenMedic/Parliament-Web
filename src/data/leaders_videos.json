@@ -32,20 +32,6 @@
   ],
   "coverage": [
    {
-    "videoId": "hyKkUrsirwQ",
-    "title": "PM Carney named Canadian Press newsmaker of the year",
-    "date": "2026-12-21T19:18:22+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/hyKkUrsirwQ/hqdefault.jpg",
-    "channel": "CTV News"
-   },
-   {
-    "videoId": "amdNoka-WSA",
-    "title": "Could Carney's Putin condemnation have a global impact?",
-    "date": "2026-12-20T19:30:29+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/amdNoka-WSA/hqdefault.jpg",
-    "channel": "CBC News"
-   },
-   {
     "videoId": "IZfVlkvY9KE",
     "title": "PM Carney speaks on cyberattack preparedness – December 17, 2026",
     "date": "2026-12-18T20:22:18+00:00",
@@ -56,6 +42,13 @@
  },
  "opposition": {
   "own": [
+   {
+    "videoId": "fonwJaeiv2E",
+    "title": "Canadians deserve a better life than this.",
+    "date": "2026-12-22T18:00:01+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/fonwJaeiv2E/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
    {
     "videoId": "kU2dtLcXFgI",
     "title": "Whose interests is he serving?",
@@ -75,13 +68,6 @@
     "title": "Tax-Free Canadian-made autos.",
     "date": "2026-12-19T17:58:38+00:00",
     "thumbnail": "https://i4.ytimg.com/vi/KV_HJC7di84/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "FSxQYtyAjP0",
-    "title": "des véhicules fabriqués au Canada sans taxes.",
-    "date": "2026-12-19T17:51:02+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/FSxQYtyAjP0/hqdefault.jpg",
     "channel": "Pierre Poilievre"
    }
   ],
