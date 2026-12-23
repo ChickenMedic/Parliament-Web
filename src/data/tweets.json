@@ -1,6 +1,32 @@
 {
   "liberal_party": [
     {
+      "id": "2135775644806242349",
+      "content": "🇨🇦💪 https://t.co/AoUjDLAY1c",
+      "date": "2026-12-23T16:32:49.000Z",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 7465,
+        "like_count": 66,
+        "quote_count": 19,
+        "reply_count": 363,
+        "retweet_count": 18
+      }
+    },
+    {
+      "id": "2135775076364525665",
+      "content": "RT @MarkJCarney: Budget 2026 is helping more artists get ahead. Now, their first $45,000 of earnings will be tax-free each year.\n\nBecause our artists — writers, sculptors, dancers, printmakers, musicians — should have the means to think big and tell our stories, in our own ways. https://t.co/NTs2XC60pg",
+      "date": "2026-12-23T16:30:33.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 172,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 182
+      }
+    },
+    {
       "id": "2135416140834930846",
       "content": "RT @MarkJCarney: Hockey is our game, and every great Canadian hockey story starts at a local rink. \n\nThrough Budget 2026, we're building more of them in communities across the country, so more young Canadians have the chance to lace up and hit the ice. https://t.co/04erHBt82a",
       "date": "2026-12-22T16:44:16.000Z",
@@ -103,35 +129,48 @@
         "reply_count": 745,
         "retweet_count": 59
       }
-    },
-    {
-      "id": "2133619571936346479",
-      "content": "Building more homes at scale and speed to bring down costs for Canadians. https://t.co/EOSCqnpvPO",
-      "date": "2026-12-17T17:45:21.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 895,
-        "like_count": 14,
-        "quote_count": 2,
-        "reply_count": 28,
-        "retweet_count": 6
-      }
-    },
-    {
-      "id": "2133298943836430637",
-      "content": "NEW: Canada’s manufacturing sales hit a record high in October.\n\nWe’ll keep backing Canadian workers, supporting our industries, and building a stronger, more resilient economy. https://t.co/I9EUFQbj9E",
-      "date": "2026-12-16T20:31:17.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1544,
-        "like_count": 27,
-        "quote_count": 3,
-        "reply_count": 35,
-        "retweet_count": 11
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2135796727961784799",
+      "content": "RT @PierrePoilievre: If you can’t wait for Santa, build him out of Lego. https://t.co/1PkeDNTJuu",
+      "date": "2026-12-23T17:56:35.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 121,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 164
+      }
+    },
+    {
+      "id": "2135728942523027465",
+      "content": "RT @PierrePoilievre: Total incompetence from Mark Carney.\n\nHow can we trust him to manage cyber threats or protect your money when his government can’t even get its story straight about your bank deposits? https://t.co/j8ZP1TWLst",
+      "date": "2026-12-23T13:27:14.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 175,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 467
+      }
+    },
+    {
+      "id": "2135724616136167446",
+      "content": "RT @PierrePoilievre: No wonder Carney thinks affordability is the best it has been in a decade.\n\nHe helped himself to a million dollars of in-flight feasts paid by hungry Canadian taxpayers.\n\nCanadians are out of money, Carney is out of touch, and (usually) out of the country. https://t.co/JqY5VoutB2",
+      "date": "2026-12-23T13:10:02.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 151,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1887
+      }
+    },
     {
       "id": "2135399202658120003",
       "content": "RT @PierrePoilievre: Protecting our banks and our national security is a federal duty. That includes protecting your deposits.\n\nInstead, the Carney Liberals have been running around like headless chickens, sending contradictory messages, while doing nothing to stop the threat.\n\nFirst, Liberal",
@@ -222,48 +261,74 @@
         "reply_count": 0,
         "retweet_count": 151
       }
-    },
-    {
-      "id": "2133993539222810629",
-      "content": "RT @PierrePoilievre: An Indian Minister claims that Carney has agreed in a trade deal to direct $250 billion of investment to that country.\n\nMeanwhile, our own economy is starved of investment and our people can’t afford to eat.\n\nMr. Carney—show us the deal. \n\nWe can’t afford to send our money abroad https://t.co/FMT4oSE9Jw",
-      "date": "2026-12-18T18:31:22.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 197,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1197
-      }
-    },
-    {
-      "id": "2133949310232653897",
-      "content": "RT @PierrePoilievre: GUILTY VERDICT: Mark Carney broke the law when he covered up his 20-year friendship with the man his government gave a $2.3 billion sole-sourced contract. \n\nYour family paid $150 for that contract.\n\nHe gets a $100 fine. https://t.co/szIocc9Jjf",
-      "date": "2026-12-18T15:35:37.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 136,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 297
-      }
-    },
-    {
-      "id": "2133925158616207868",
-      "content": "RT @PierrePoilievre: Carney’s Telesat scandal is making international headlines, as Newsweek details how top Liberal government officials are tied to the company that gets billions of your tax dollars. This days after Carney found guilty of breaking Ethics law for covering up his friendship with the https://t.co/ch4vCNftH7",
-      "date": "2026-12-18T13:59:38.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 136,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 307
-      }
     }
   ],
   "NDP": [
+    {
+      "id": "2135779860731904494",
+      "content": "Nos aéroports appartiennent à la population, et non à des intérêts privés.\n\nLundi, des député·es du NPD se sont joint·es à des travailleuses et travailleurs, à des allié·es du mouvement syndical et à des citoyennes et citoyens préoccupés, d’un bout à l’autre du pays, pour faire https://t.co/AKAva9ZQpp",
+      "date": "2026-12-23T16:49:34.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 569,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 8
+      }
+    },
+    {
+      "id": "2135778784179871924",
+      "content": "Our airports belong to the people — not private interests.\n\nOn Monday, NDP MPs joined workers, labour allies, and concerned citizens from coast to coast to send a clear message to Mark Carney and his Liberal government: Keep our airports public.\n\nAnd this is just the start. https://t.co/o49COfvMdk",
+      "date": "2026-12-23T16:45:17.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1120,
+        "like_count": 78,
+        "quote_count": 2,
+        "reply_count": 4,
+        "retweet_count": 21
+      }
+    },
+    {
+      "id": "2135482433172816213",
+      "content": "RT @HMcPhersonNDP: In Calgary, standing with labour against airport privatization. ✊\n\nCanadians own these airports and they generate over $500M in public revenue annually. Privatization will cost good jobs, compromise safety and security, and hurt Canadian travellers.\n\nHands off our airports! https://t.co/0GawGj6Rl9",
+      "date": "2026-12-22T21:07:42.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 110,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 131
+      }
+    },
+    {
+      "id": "2135473663613010057",
+      "content": "Aidez-nous à démarrer sur les chapeaux de roue en 2027 !\n\nEn tant que parti porté par les gens, nous comptons sur les contributions de la base pour financer notre mouvement.\n\nRejoignez le combat pour le plus grand nombre et apportez votre contribution, quel qu’en soit le montant https://t.co/qzJXXsBErw",
+      "date": "2026-12-22T20:32:51.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 867,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 4
+      }
+    },
+    {
+      "id": "2135471692910899573",
+      "content": "Help us hit the ground running in 2027!\n\nAs a people-powered party, we rely on the grassroots to fund our movement.\n\nJoin the fight for the many and chip in what you can: https://t.co/gwW5Nm5sHH https://t.co/m3F1fSgmDD",
+      "date": "2026-12-22T20:25:01.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1130,
+        "like_count": 40,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 10
+      }
+    },
     {
       "id": "2135433436433453342",
       "content": "RT @DonDavies: Thanks to all who came to YVR today to show your opposition to the Liberals’ plan to privatize operations at Canada’s four largest airports.\nWe know what that means.\nHigher prices, reduced services and job losses…1/3 https://t.co/wWs0zPqLNS",
@@ -327,71 +392,6 @@
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 102
-      }
-    },
-    {
-      "id": "2135123677914267839",
-      "content": "RT @avilewis: Le coût annuel d’un régime universel d’assurance-médicaments serait inférieur au montant que le gouvernement libéral consacre aux consultants.\n\nOui, gouverner, c’est faire des choix. Pour les néo-démocrates, le choix est évident. https://t.co/amw7n1qxqj",
-      "date": "2026-12-21T21:22:08.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 23,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 11
-      }
-    },
-    {
-      "id": "2135116771573260575",
-      "content": "Nous sommes en pleine croissance et notre élan est fort. Joignez-vous au mouvement pour bâtir une vie meilleure pour toutes et tous : https://t.co/JyOcfhQ2Xs https://t.co/XIoRkXyI4p",
-      "date": "2026-12-21T20:54:41.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 264,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      }
-    },
-    {
-      "id": "2135115473197085064",
-      "content": "We’re growing and we’ve got momentum. Join the movement to win a better life for the many, not the many: https://t.co/PwgqbLjXsU https://t.co/ej4O5sFqNM",
-      "date": "2026-12-21T20:49:31.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 327,
-        "like_count": 12,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 6
-      }
-    },
-    {
-      "id": "2135096450212335647",
-      "content": "Le gouvernement Carney dépense des sommes considérables, mais où sont les résultats concrets dans la vie quotidienne des gens ?\n\nLes néo-démocrates continueront de proposer des priorités différentes : rendre la vie plus abordable dès maintenant et investir dans un avenir qui https://t.co/wKRB8Gkafb",
-      "date": "2026-12-21T19:33:56.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 884,
-        "like_count": 14,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 10
-      }
-    },
-    {
-      "id": "2135095305200930969",
-      "content": "The Carney government is spending big but where are the results that people can actually feel in their daily lives?\n\nNew Democrats will keep putting forward a different set of priorities: making life more affordable now and investing in a future that benefits us all. https://t.co/fFmfcXvxyv",
-      "date": "2026-12-21T19:29:23.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 1430,
-        "like_count": 76,
-        "quote_count": 1,
-        "reply_count": 5,
-        "retweet_count": 23
       }
     }
   ],
@@ -793,6 +793,84 @@
   ],
   "MarkJCarney": [
     {
+      "id": "2135763431382798794",
+      "content": "Russia has unleashed a large-scale attack on Ukraine. Waves of missiles and drones have destroyed homes, stolen the lives of innocent civilians, and left scores injured.\n \nThis brutality, on the eve of a Christmas ceasefire, is reprehensible. It will weaken neither the resolve of",
+      "date": "2026-12-23T15:44:17.000Z",
+      "metrics": {
+        "bookmark_count": 108,
+        "impression_count": 193221,
+        "like_count": 7639,
+        "quote_count": 127,
+        "reply_count": 1885,
+        "retweet_count": 1617
+      }
+    },
+    {
+      "id": "2135762813196873766",
+      "content": "La Russie a lancé une attaque de grande envergure contre l’Ukraine. Des salves de missiles et des drones ont détruit des habitations, tué des civils innocents et fait de nombreux blessés.\n \nCette attaque brutale, à la veille d’un cessez-le-feu de Noël, est déplorable. Mais elle",
+      "date": "2026-12-23T15:41:49.000Z",
+      "metrics": {
+        "bookmark_count": 28,
+        "impression_count": 96164,
+        "like_count": 3433,
+        "quote_count": 38,
+        "reply_count": 638,
+        "retweet_count": 708
+      }
+    },
+    {
+      "id": "2135741478177853587",
+      "content": "This Christmas, many members of the Canadian Armed Forces are far from home. \n \nIt’s because of their sacrifice that Canadians can celebrate the holidays in peace and safety. \n \nTo everyone serving in the Armed Forces and all of your families: thank you. https://t.co/hM4u6Cc8a6",
+      "date": "2026-12-23T14:17:03.000Z",
+      "metrics": {
+        "bookmark_count": 27,
+        "impression_count": 39026,
+        "like_count": 2227,
+        "quote_count": 31,
+        "reply_count": 439,
+        "retweet_count": 389
+      }
+    },
+    {
+      "id": "2135741108680265999",
+      "content": "En cette période de Noël, de nombreux membres des Forces armées canadiennes sont loin de chez eux.\n \nC’est grâce à leurs sacrifices que les Canadiennes et Canadiens peuvent célébrer les Fêtes en paix et en sécurité.\n \nÀ toutes les personnes qui servent au sein des Forces armées https://t.co/ncshSKmS2c",
+      "date": "2026-12-23T14:15:35.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 20783,
+        "like_count": 819,
+        "quote_count": 7,
+        "reply_count": 118,
+        "retweet_count": 159
+      }
+    },
+    {
+      "id": "2135464134623805603",
+      "content": "This is what a stronger, more independent Canadian economy looks like. https://t.co/XKjEecSBOr",
+      "date": "2026-12-22T19:54:59.000Z",
+      "metrics": {
+        "bookmark_count": 62,
+        "impression_count": 94245,
+        "like_count": 1765,
+        "quote_count": 74,
+        "reply_count": 1733,
+        "retweet_count": 340
+      }
+    },
+    {
+      "id": "2135463980688970064",
+      "content": "Voilà à quoi ressemble une économie canadienne plus forte et plus autonome. https://t.co/ZbAPukiHM6",
+      "date": "2026-12-22T19:54:22.000Z",
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 71952,
+        "like_count": 636,
+        "quote_count": 23,
+        "reply_count": 513,
+        "retweet_count": 121
+      }
+    },
+    {
       "id": "2135408225776472141",
       "content": "Hockey is our game, and every great Canadian hockey story starts at a local rink. \n\nThrough Budget 2026, we're building more of them in communities across the country, so more young Canadians have the chance to lace up and hit the ice. https://t.co/04erHBt82a",
       "date": "2026-12-22T16:12:49.000Z",
@@ -843,87 +921,126 @@
         "reply_count": 549,
         "retweet_count": 96
       }
-    },
-    {
-      "id": "2134746972053704873",
-      "content": "Dropped off some gifts for the Salvation Army’s Toy Mountain in Barrhaven this week.\n\nThank you to this team and to all the volunteers and donors across the country making Christmas a little brighter for others this year.\n\nNeighbours looking after neighbours. That’s Canada at its https://t.co/95kTOooWMx",
-      "date": "2026-12-20T20:25:14.000Z",
-      "metrics": {
-        "bookmark_count": 22,
-        "impression_count": 68108,
-        "like_count": 1872,
-        "quote_count": 45,
-        "reply_count": 795,
-        "retweet_count": 262
-      }
-    },
-    {
-      "id": "2134746766713262407",
-      "content": "Cette semaine, des cadeaux ont été déposés dans le cadre de l’initiative de la Montagne de jouets de l’Armée du Salut, à Barrhaven.\n\nMerci à cette équipe, ainsi qu’aux bénévoles et aux donateurs des quatre coins du pays, qui contribuent à rendre Noël un peu plus joyeux pour les https://t.co/r9b5Q7obdy",
-      "date": "2026-12-20T20:24:25.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 24034,
-        "like_count": 343,
-        "quote_count": 4,
-        "reply_count": 125,
-        "retweet_count": 51
-      }
-    },
-    {
-      "id": "2134695826001985898",
-      "content": "One big takeaway from this year: sport brings us together.\n\nThrough the Build Communities Strong Fund, we helped build the brand-new Cowan Recreation Centre in Kitchener. It means more young people will be able to get involved in sport — from the playground to the podium. https://t.co/foHmC8dBB8",
-      "date": "2026-12-20T17:02:00.000Z",
-      "metrics": {
-        "bookmark_count": 2,
-        "impression_count": 9283,
-        "like_count": 181,
-        "quote_count": 6,
-        "reply_count": 71,
-        "retweet_count": 32
-      }
-    },
-    {
-      "id": "2134695682787156297",
-      "content": "Une grande leçon à retenir de cette année : le sport nous rassemble.\n\nGrâce au Fonds pour bâtir des collectivités fortes, nous avons contribué à la construction du tout nouveau centre récréatif Cowan, à Kitchener. Ainsi, un plus grand nombre de jeunes pourront pratiquer un sport, https://t.co/qvfAeBUE1A",
-      "date": "2026-12-20T17:01:26.000Z",
-      "metrics": {
-        "bookmark_count": 4,
-        "impression_count": 9468,
-        "like_count": 168,
-        "quote_count": 5,
-        "reply_count": 44,
-        "retweet_count": 15
-      }
-    },
-    {
-      "id": "2134395080685625454",
-      "content": "Nearly 600,000 votes cast. Canadians chose TALK.\n\nHe will be the first to represent Canada at Eurovision — the most gloriously over-the-top music contest in the world. 🇨🇦 https://t.co/294YjtSVOx",
-      "date": "2026-12-19T21:06:57.000Z",
-      "metrics": {
-        "bookmark_count": 32,
-        "impression_count": 90606,
-        "like_count": 1167,
-        "quote_count": 42,
-        "reply_count": 869,
-        "retweet_count": 145
-      }
-    },
-    {
-      "id": "2134394946375536699",
-      "content": "Près de 600 000 votes exprimés. Les Canadiennes et Canadiens ont choisi TALK.\n\nIl sera le premier artiste à représenter le Canada à l'Eurovision, le concours de chanson le plus spectaculaire et extravagant au monde. 🇨🇦 https://t.co/AQ0X9GoKvg",
-      "date": "2026-12-19T21:06:25.000Z",
-      "metrics": {
-        "bookmark_count": 16,
-        "impression_count": 47330,
-        "like_count": 678,
-        "quote_count": 15,
-        "reply_count": 293,
-        "retweet_count": 77
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2135797625123160440",
+      "content": "Out-of-control Liberal immigration levels aren't fair to newcomers or Canadians already here.\n\nFix the system Liberals broke and bring down Mark Carney's immigration levels so Canadians can find a home, get a job, and see a doctor: https://t.co/gdOrOQRltQ https://t.co/O4FsuiSzXJ",
+      "date": "2026-12-23T18:00:09.000Z",
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 14910,
+        "like_count": 620,
+        "quote_count": 8,
+        "reply_count": 136,
+        "retweet_count": 132
+      }
+    },
+    {
+      "id": "2135796958799220852",
+      "content": "Les niveaux d'immigration hors de contrôle fixés par les libéraux sont injustes tant pour les nouveaux arrivants que pour les Canadiens déjà ici. \n\nIl faut réparer le système que les libéraux ont brisé et réduire les niveaux d'immigration fixés par Mark Carney afin que les https://t.co/DG1tyuBTtf",
+      "date": "2026-12-23T17:57:30.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 10806,
+        "like_count": 236,
+        "quote_count": 5,
+        "reply_count": 29,
+        "retweet_count": 37
+      }
+    },
+    {
+      "id": "2135783338334163337",
+      "content": "If you can’t wait for Santa, build him out of Lego. https://t.co/1PkeDNTJuu",
+      "date": "2026-12-23T17:03:23.000Z",
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 29332,
+        "like_count": 2963,
+        "quote_count": 7,
+        "reply_count": 171,
+        "retweet_count": 164
+      }
+    },
+    {
+      "id": "2135763958418346482",
+      "content": "RT @MelissaLantsman: \"How can the bank be out of money?\"\nA Kelowna man asked that after Liberal Ottawa told Canadians to hold cash.\n\nFirst: keep cash on hand. \nThen: deposit insurance won't cover cyberattacks. \nThen: an apology. \n\nGet it straight. \n\nThe Prime Minister owes Canadians one clear answer, https://t.co/XcfUdENoDz",
+      "date": "2026-12-23T15:46:22.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3388,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 54
+      }
+    },
+    {
+      "id": "2135763648002015528",
+      "content": "RT @MichelleRempel: I mean, they tried to warn everyone. https://t.co/xb0sSO5Gyn https://t.co/9TJ3omCOc2",
+      "date": "2026-12-23T15:45:08.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2990,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 338
+      }
+    },
+    {
+      "id": "2135726998773232068",
+      "content": "Total incompetence from Mark Carney.\n\nHow can we trust him to manage cyber threats or protect your money when his government can’t even get its story straight about your bank deposits? https://t.co/j8ZP1TWLst",
+      "date": "2026-12-23T13:19:31.000Z",
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 49889,
+        "like_count": 2876,
+        "quote_count": 19,
+        "reply_count": 288,
+        "retweet_count": 467
+      }
+    },
+    {
+      "id": "2135720782688829753",
+      "content": "RT @MichelleRempel: \"How can the bank be out of money?\" a man asks in this Global story.\n\nGood question.....one that Mark Carney needs to answer, stat.\n\nHis government has spent days sending mixed messages about whether or not your deposits are safe. And now worried Canadians are lining up to https://t.co/UIMn58JJnT",
+      "date": "2026-12-23T12:54:49.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3709,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 195
+      }
+    },
+    {
+      "id": "2135540690209984673",
+      "content": "https://t.co/H3YlWdoMMe",
+      "date": "2026-12-23T00:59:11.000Z",
+      "metrics": {
+        "bookmark_count": 19,
+        "impression_count": 43405,
+        "like_count": 755,
+        "quote_count": 8,
+        "reply_count": 117,
+        "retweet_count": 108
+      }
+    },
+    {
+      "id": "2135488968577716237",
+      "content": "No wonder Carney thinks affordability is the best it has been in a decade.\n\nHe helped himself to a million dollars of in-flight feasts paid by hungry Canadian taxpayers.\n\nCanadians are out of money, Carney is out of touch, and (usually) out of the country. https://t.co/JqY5VoutB2",
+      "date": "2026-12-22T21:33:40.000Z",
+      "metrics": {
+        "bookmark_count": 177,
+        "impression_count": 107329,
+        "like_count": 6952,
+        "quote_count": 112,
+        "reply_count": 667,
+        "retweet_count": 1887
+      }
+    },
     {
       "id": "2135434839394291937",
       "content": "Canadians deserve a better life than this. https://t.co/FD3Q13kkdY",
@@ -935,123 +1052,6 @@
         "quote_count": 19,
         "reply_count": 168,
         "retweet_count": 185
-      }
-    },
-    {
-      "id": "2135171398054375647",
-      "content": "Protéger nos banques et notre sécurité nationale est une responsabilité fédérale. Cela comprend la protection de vos dépôts bancaires.\n\nAu lieu de cela, les libéraux de Mark Carney courent dans tous les sens comme des poules pas de tête et envoient des messages contradictoires,",
-      "date": "2026-12-22T00:31:45.000Z",
-      "metrics": {
-        "bookmark_count": 26,
-        "impression_count": 50463,
-        "like_count": 2018,
-        "quote_count": 18,
-        "reply_count": 207,
-        "retweet_count": 354
-      }
-    },
-    {
-      "id": "2135164987966365807",
-      "content": "Protecting our banks and our national security is a federal duty. That includes protecting your deposits.\n\nInstead, the Carney Liberals have been running around like headless chickens, sending contradictory messages, while doing nothing to stop the threat.\n\nFirst, Liberal",
-      "date": "2026-12-22T00:06:17.000Z",
-      "metrics": {
-        "bookmark_count": 79,
-        "impression_count": 81599,
-        "like_count": 4447,
-        "quote_count": 28,
-        "reply_count": 347,
-        "retweet_count": 768
-      }
-    },
-    {
-      "id": "2134952022109835321",
-      "content": "So who is telling the truth:\n\nThe government’s deposit insurance corporation, which says it “doesn't cover deposit losses due to fraud, scams or theft, including losses resulting from a cyberattack?”\n\nOr the Finance Minister, who says the government “fully stands behind your https://t.co/F4UUTNQHhT",
-      "date": "2026-12-21T10:00:02.000Z",
-      "metrics": {
-        "bookmark_count": 278,
-        "impression_count": 136739,
-        "like_count": 6695,
-        "quote_count": 71,
-        "reply_count": 507,
-        "retweet_count": 1367
-      }
-    },
-    {
-      "id": "2134704378439250402",
-      "content": "Mark Carney’s Buy China policy, wrapped in a maple leaf photo op. \n\nCan you trust anything Carney says? https://t.co/6BmzhSOJxs",
-      "date": "2026-12-20T17:35:59.000Z",
-      "metrics": {
-        "bookmark_count": 40,
-        "impression_count": 56691,
-        "like_count": 3226,
-        "quote_count": 27,
-        "reply_count": 372,
-        "retweet_count": 712
-      }
-    },
-    {
-      "id": "2134695781760151733",
-      "content": "Whose interests is he serving? https://t.co/nj7p8l6Nai",
-      "date": "2026-12-20T17:01:49.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7997,
-        "like_count": 226,
-        "quote_count": 3,
-        "reply_count": 66,
-        "retweet_count": 46
-      }
-    },
-    {
-      "id": "2134418772186296658",
-      "content": "Have you ever aced a test like this?\n\nMeet Cameron. He’s working toward his Red Seal certification as a machinist.\n\nYoung Canadians like him deserve the chance to build a bright future, right here in Canada. https://t.co/B9JkkCK80l",
-      "date": "2026-12-19T22:41:05.000Z",
-      "metrics": {
-        "bookmark_count": 43,
-        "impression_count": 55866,
-        "like_count": 2712,
-        "quote_count": 19,
-        "reply_count": 213,
-        "retweet_count": 369
-      }
-    },
-    {
-      "id": "2134349346368106675",
-      "content": "Step 3 of our Economic Action Plan: Tax-Free Canadian-made autos.\n\nTo save money and jobs for Canadians. https://t.co/fvNohN0i1R",
-      "date": "2026-12-19T18:05:13.000Z",
-      "metrics": {
-        "bookmark_count": 32,
-        "impression_count": 47553,
-        "like_count": 1213,
-        "quote_count": 24,
-        "reply_count": 243,
-        "retweet_count": 238
-      }
-    },
-    {
-      "id": "2134345619401498634",
-      "content": "La troisième étape de notre Plan d'action économique : des véhicules fabriqués au Canada sans taxes.\n\nPour faire économiser de l’argent aux Canadiens et protéger leurs emplois. https://t.co/Lo4AWEimcN",
-      "date": "2026-12-19T17:50:24.000Z",
-      "metrics": {
-        "bookmark_count": 7,
-        "impression_count": 38677,
-        "like_count": 941,
-        "quote_count": 8,
-        "reply_count": 85,
-        "retweet_count": 167
-      }
-    },
-    {
-      "id": "2134299436784206246",
-      "content": "What an outrage:\n\nThese military firefighters literally ran into a roaring inferno to save lives, and now Liberals make them pay out of pocket for trauma care.\n\nRight before Christmas. All while our law-breaking Prime Minister has billions for the Liberal Club (see Telesat).\n\nThe",
-      "date": "2026-12-19T14:46:53.000Z",
-      "metrics": {
-        "bookmark_count": 33,
-        "impression_count": 26323,
-        "like_count": 1397,
-        "quote_count": 32,
-        "reply_count": 144,
-        "retweet_count": 416
       }
     }
   ]
