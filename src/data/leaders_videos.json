@@ -2,6 +2,13 @@
  "pm": {
   "own": [
    {
+    "videoId": "dx9-MUh84eM",
+    "title": "Prime Minister Carney's message on Christmas",
+    "date": "2026-12-24T14:02:43+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/dx9-MUh84eM/hqdefault.jpg",
+    "channel": "Prime Minister of Canada"
+   },
+   {
     "videoId": "57X3tZGWYCo",
     "title": "Prime Minister Carney's message to members of the Canadian Armed Forces",
     "date": "2026-12-23T14:14:52+00:00",
@@ -21,16 +28,23 @@
     "date": "2026-12-17T22:34:53+00:00",
     "thumbnail": "https://i1.ytimg.com/vi/0h0xJVVPHbs/hqdefault.jpg",
     "channel": "Prime Minister of Canada"
-   },
-   {
-    "videoId": "_BAuNx9N5CI",
-    "title": "Prime Minister Carney deepens the Canada-India Strategic Partnership",
-    "date": "2026-12-14T19:50:22+00:00",
-    "thumbnail": "https://i4.ytimg.com/vi/_BAuNx9N5CI/hqdefault.jpg",
-    "channel": "Prime Minister of Canada"
    }
   ],
   "coverage": [
+   {
+    "videoId": "D3-y3kimVak",
+    "title": "PM Mark Carney delivers Christmas 2026 message (English Message)",
+    "date": "2026-12-24T17:27:40+00:00",
+    "thumbnail": "https://i1.ytimg.com/vi/D3-y3kimVak/hqdefault.jpg",
+    "channel": "CPAC"
+   },
+   {
+    "videoId": "YNmCAa1s124",
+    "title": "Message de Noël 2026 du PM Mark Carney (Message en français)",
+    "date": "2026-12-24T17:27:37+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/YNmCAa1s124/hqdefault.jpg",
+    "channel": "CPAC"
+   },
    {
     "videoId": "IZfVlkvY9KE",
     "title": "PM Carney speaks on cyberattack preparedness – December 17, 2026",
@@ -43,31 +57,31 @@
  "opposition": {
   "own": [
    {
+    "videoId": "U5pGAiu98UE",
+    "title": "Merry Christmas, Canada!",
+    "date": "2026-12-24T18:20:43+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/U5pGAiu98UE/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "ibf-Rw_VeLA",
+    "title": "Joyeux Noël à tous et à toutes!",
+    "date": "2026-12-24T18:20:42+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/ibf-Rw_VeLA/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "5A5t3J6SoxQ",
+    "title": "Mark Carney is out of touch",
+    "date": "2026-12-23T21:26:00+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/5A5t3J6SoxQ/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
     "videoId": "fonwJaeiv2E",
     "title": "Canadians deserve a better life than this.",
     "date": "2026-12-22T18:00:01+00:00",
     "thumbnail": "https://i3.ytimg.com/vi/fonwJaeiv2E/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "kU2dtLcXFgI",
-    "title": "Whose interests is he serving?",
-    "date": "2026-12-20T17:02:01+00:00",
-    "thumbnail": "https://i4.ytimg.com/vi/kU2dtLcXFgI/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "hRTVXEHNgVk",
-    "title": "Have you ever aced a test like this?",
-    "date": "2026-12-19T22:42:26+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/hRTVXEHNgVk/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "KV_HJC7di84",
-    "title": "Tax-Free Canadian-made autos.",
-    "date": "2026-12-19T17:58:38+00:00",
-    "thumbnail": "https://i4.ytimg.com/vi/KV_HJC7di84/hqdefault.jpg",
     "channel": "Pierre Poilievre"
    }
   ],
