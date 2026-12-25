@@ -1,6 +1,45 @@
 {
   "liberal_party": [
     {
+      "id": "2136447763504153062",
+      "content": "Wishing you and your loved ones a very merry Christmas 🎄 https://t.co/t4AfGVLybf",
+      "date": "2026-12-25T13:03:34.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2863,
+        "like_count": 90,
+        "quote_count": 1,
+        "reply_count": 66,
+        "retweet_count": 18
+      }
+    },
+    {
+      "id": "2136200517252432280",
+      "content": "RT @stevenmackinnon: Santa is on his way.\n\nMerry Christmas, Canada! 🇨🇦\n\n@MarkJCarney https://t.co/sZzblWq2Jb",
+      "date": "2026-12-24T20:41:06.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 483,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 670
+      }
+    },
+    {
+      "id": "2136200448994574561",
+      "content": "RT @MarkJCarney: Merry Christmas, Canada. https://t.co/mhNPyXx59T",
+      "date": "2026-12-24T20:40:50.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 231,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2420
+      }
+    },
+    {
       "id": "2135775644806242349",
       "content": "🇨🇦💪 https://t.co/AoUjDLAY1c",
       "date": "2026-12-23T16:32:49.000Z",
@@ -90,48 +129,48 @@
         "reply_count": 0,
         "retweet_count": 1079
       }
-    },
-    {
-      "id": "2134319647348715939",
-      "content": "Mark Carney and our Liberal government are moving fast to deliver for Canadians, but there’s still much more to do. https://t.co/pjf6t2J9eV",
-      "date": "2026-12-19T16:07:12.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 2123,
-        "like_count": 54,
-        "quote_count": 6,
-        "reply_count": 133,
-        "retweet_count": 12
-      }
-    },
-    {
-      "id": "2133993163798855929",
-      "content": "Highest non-U.S. exports in over four decades. Business investments are accelerating. Per capita incomes are growing. https://t.co/gG93InX2oU",
-      "date": "2026-12-18T18:29:52.000Z",
-      "metrics": {
-        "bookmark_count": 9,
-        "impression_count": 13564,
-        "like_count": 468,
-        "quote_count": 32,
-        "reply_count": 662,
-        "retweet_count": 130
-      }
-    },
-    {
-      "id": "2133675550464217388",
-      "content": "✅ Cutting taxes on income and gas.\n\n✅ Boosting the Canada Groceries and Essentials Benefit for 12 million Canadians.\n\n✅ Diversifying our trade abroad.\n\n✅ Strengthening our sovereignty.\n\n🇨🇦 Building Canada Strong for all. https://t.co/NVjvX5FzA0",
-      "date": "2026-12-17T21:27:47.000Z",
-      "metrics": {
-        "bookmark_count": 5,
-        "impression_count": 17343,
-        "like_count": 172,
-        "quote_count": 27,
-        "reply_count": 745,
-        "retweet_count": 59
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2136456181480624228",
+      "content": "Merry Christmas from the Conservative Party of Canada! 🎄 https://t.co/NZk5ZY3roH",
+      "date": "2026-12-25T13:37:01.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5706,
+        "like_count": 595,
+        "quote_count": 1,
+        "reply_count": 32,
+        "retweet_count": 55
+      }
+    },
+    {
+      "id": "2136277115926671538",
+      "content": "RT @PierrePoilievre: Tonight, in the small Dutch village of Holten, children walk through the dark and set a candle on the grave of each Canadian buried there.\n\nNearly 1,400 of them. Farm boys, factory workers, sons, and brothers, that never saw another Christmas at home.\n\nBrave Canadian soldiers https://t.co/co3wTKH9jz",
+      "date": "2026-12-25T01:45:29.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 198,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 454
+      }
+    },
+    {
+      "id": "2136190545097826522",
+      "content": "RT @PierrePoilievre: It was in a town called Bethlehem where a child was born.\n\nA child who would go on to change the course of history.\n\nHe wasn’t born into wealth, power, or privilege. \n\nInstead, baby Jesus arrived in the most unlikely of places – a simple manger.\n\nFrom Ana, me, our children, and https://t.co/u2xoNf9XTn",
+      "date": "2026-12-24T20:01:29.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 201,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1309
+      }
+    },
     {
       "id": "2136134283345678668",
       "content": "RT @PierrePoilievre: Mark Carney is out of touch, his immigration and spending are out of control, and our youth are out of jobs and homes.\n\nConservatives will get immigration, spending, and the cost of living under control to save you money and jobs: https://t.co/IZIYjdweaf https://t.co/MR0s6NuUqm",
@@ -222,48 +261,74 @@
         "reply_count": 0,
         "retweet_count": 768
       }
-    },
-    {
-      "id": "2135012023058547190",
-      "content": "RT @PierrePoilievre: So who is telling the truth:\n\nThe government’s deposit insurance corporation, which says it “doesn't cover deposit losses due to fraud, scams or theft, including losses resulting from a cyberattack?”\n\nOr the Finance Minister, who says the government “fully stands behind your https://t.co/F4UUTNQHhT",
-      "date": "2026-12-21T13:58:27.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 163,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1367
-      }
-    },
-    {
-      "id": "2134743406068764726",
-      "content": "RT @PierrePoilievre: Mark Carney’s Buy China policy, wrapped in a maple leaf photo op. \n\nCan you trust anything Carney says? https://t.co/6BmzhSOJxs",
-      "date": "2026-12-20T20:11:04.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 201,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 712
-      }
-    },
-    {
-      "id": "2134743378331852911",
-      "content": "RT @PierrePoilievre: Have you ever aced a test like this?\n\nMeet Cameron. He’s working toward his Red Seal certification as a machinist.\n\nYoung Canadians like him deserve the chance to build a bright future, right here in Canada. https://t.co/B9JkkCK80l",
-      "date": "2026-12-20T20:10:57.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 174,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 551
-      }
     }
   ],
   "NDP": [
+    {
+      "id": "2136537898174537730",
+      "content": "RT @avilewis: Merry Christmas, everyone! Wishing you and yours a warm holiday season and happy new year.",
+      "date": "2026-12-25T19:01:44.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 35,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 12
+      }
+    },
+    {
+      "id": "2136537889437880772",
+      "content": "RT @avilewis: Joyeux Noël à toutes et à tous ! Je vous souhaite, ainsi qu’à vos proches, de très belles Fêtes remplies de chaleur et une bonne année !",
+      "date": "2026-12-25T19:01:42.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 28,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      }
+    },
+    {
+      "id": "2136247969993445495",
+      "content": "Au nom des néo-démocrates de partout au pays, joyeux Noël ! https://t.co/Xwxh4oHqYS",
+      "date": "2026-12-24T23:49:40.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1437,
+        "like_count": 56,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 5
+      }
+    },
+    {
+      "id": "2136247470657323059",
+      "content": "On behalf of New Democrats from across the country, Merry Christmas! https://t.co/WkmX1Jd3lV",
+      "date": "2026-12-24T23:47:41.000Z",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2142,
+        "like_count": 108,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 18
+      }
+    },
+    {
+      "id": "2136239981232579008",
+      "content": "RT @DonDavies: The NDP moved a motion last year to do exactly that: protect consumers from bank fraud unless they were grossly negligent.\nLiberals defeated it.\nTime to bring in this much needed measure. https://t.co/0PZdsX0YpR",
+      "date": "2026-12-24T23:17:55.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 99,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 108
+      }
+    },
     {
       "id": "2135883455754080583",
       "content": "RT @DonDavies: Liberals have now broken their promise to end open-net fish farms through three elections.\nThis is electoral deception and fundamentally offensive to voters.\nIt’s also very harmful to our precious wild salmon stocks.\n\n https://t.co/OBMNQreops",
@@ -328,74 +393,22 @@
         "reply_count": 0,
         "retweet_count": 131
       }
-    },
-    {
-      "id": "2135473663613010057",
-      "content": "Aidez-nous à démarrer sur les chapeaux de roue en 2027 !\n\nEn tant que parti porté par les gens, nous comptons sur les contributions de la base pour financer notre mouvement.\n\nRejoignez le combat pour le plus grand nombre et apportez votre contribution, quel qu’en soit le montant https://t.co/qzJXXsBErw",
-      "date": "2026-12-22T20:32:51.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 867,
-        "like_count": 13,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 4
-      }
-    },
-    {
-      "id": "2135471692910899573",
-      "content": "Help us hit the ground running in 2027!\n\nAs a people-powered party, we rely on the grassroots to fund our movement.\n\nJoin the fight for the many and chip in what you can: https://t.co/gwW5Nm5sHH https://t.co/m3F1fSgmDD",
-      "date": "2026-12-22T20:25:01.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1130,
-        "like_count": 40,
-        "quote_count": 1,
-        "reply_count": 2,
-        "retweet_count": 10
-      }
-    },
-    {
-      "id": "2135433436433453342",
-      "content": "RT @DonDavies: Thanks to all who came to YVR today to show your opposition to the Liberals’ plan to privatize operations at Canada’s four largest airports.\nWe know what that means.\nHigher prices, reduced services and job losses…1/3 https://t.co/wWs0zPqLNS",
-      "date": "2026-12-22T17:53:00.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 71,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 46
-      }
-    },
-    {
-      "id": "2135433340979405012",
-      "content": "RT @avilewis: The US has strangled Cuba for decades and is now escalating their threats. I completely agree with President Sheinbaum.\n\nThe real threat in the Americas is not Cuba — it’s the belligerence of an out of control Trump administration.\n\nCanada must join countries like Mexico and",
-      "date": "2026-12-22T17:52:37.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 52,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 327
-      }
-    },
-    {
-      "id": "2135433327926727139",
-      "content": "RT @avilewis: Les États-Unis étouffent Cuba depuis des décennies et intensifient aujourd’hui leurs menaces. Je partage entièrement l’avis de la présidente Sheinbaum.\n\nLa véritable menace dans les Amériques, ce n’est pas Cuba, mais bien l’agressivité d’une administration Trump hors de contrôle.",
-      "date": "2026-12-22T17:52:34.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 51,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 29
-      }
     }
   ],
   "BlocQuebecois": [
+    {
+      "id": "2136446883166040261",
+      "content": "Le Bloc Québécois souhaite à toutes les Québécoises et tous les Québécois un joyeux Noël! Reposez-vous, régalez-vous, et surtout, passez de beaux moments avec vos proches! ⚜️ https://t.co/BM5w04qgwn",
+      "date": "2026-12-25T13:00:04.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 442,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 7
+      }
+    },
     {
       "id": "2134001480092750004",
       "content": "Nous avons appris avec tristesse aujourd’hui le décès de Geneviève Bujold. Cette grande actrice québécoise s’est distinguée autant au sein du cinéma québécois que dans les grandes productions d’Hollywood. Elle incarne toute une génération d’artistes québécois qui se sont déployés",
@@ -512,22 +525,22 @@
         "reply_count": 9,
         "retweet_count": 31
       }
-    },
-    {
-      "id": "2128476048853807482",
-      "content": "L’unanimité que le gouvernement Carney a créé contre son projet de loi est un tour de force : il a réuni contre lui des conservateurs, des écologistes, des syndicalistes, des groupes autochtones, et même… d’autres libéraux! https://t.co/9NXlVrvgwZ",
-      "date": "2026-12-03T13:06:49.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 341,
-        "like_count": 9,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 4
-      }
     }
   ],
   "CanadianGreens": [
+    {
+      "id": "2136477082410778631",
+      "content": "A holiday message from Green Party Leader Mike Morrice 🟢🎄 https://t.co/BdvvpRTFV9",
+      "date": "2026-12-25T15:00:04.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 800,
+        "like_count": 13,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 4
+      }
+    },
     {
       "id": "2136114688694043096",
       "content": "A holiday message from Green MP Elizabeth May 🟢🎄 https://t.co/CIYQLesv3B",
@@ -643,19 +656,6 @@
         "quote_count": 1,
         "reply_count": 2,
         "retweet_count": 2
-      }
-    },
-    {
-      "id": "2130017907828772971",
-      "content": "Congratulations Megan! Here's to building a stronger Green movement together 💚 https://t.co/YCPPfyvgB4",
-      "date": "2026-12-07T19:13:37.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 633,
-        "like_count": 12,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 6
       }
     }
   ],
@@ -793,6 +793,32 @@
   ],
   "MarkJCarney": [
     {
+      "id": "2136488721369219320",
+      "content": "On December 23rd, Finnish forces shot down what was highly likely to have been a Russian cruise missile in their airspace. Canada commends the swift action of Finnish forces and condemns Russia’s actions.\n\nRussia’s latest provocation is another stark warning that its illegal war",
+      "date": "2026-12-25T15:46:19.000Z",
+      "metrics": {
+        "bookmark_count": 118,
+        "impression_count": 184690,
+        "like_count": 6284,
+        "quote_count": 85,
+        "reply_count": 1118,
+        "retweet_count": 884
+      }
+    },
+    {
+      "id": "2136488310969082171",
+      "content": "Le 23 décembre, les forces finlandaises ont abattu ce qui était très probablement un missile de croisière russe dans leur espace aérien. Le Canada salue la réaction rapide des forces finlandaises et condamne les agissements de la Russie.\n\nLa dernière provocation de la Russie",
+      "date": "2026-12-25T15:44:42.000Z",
+      "metrics": {
+        "bookmark_count": 42,
+        "impression_count": 69902,
+        "like_count": 3073,
+        "quote_count": 21,
+        "reply_count": 358,
+        "retweet_count": 506
+      }
+    },
+    {
       "id": "2136153976307663201",
       "content": "Merry Christmas, Canada. https://t.co/mhNPyXx59T",
       "date": "2026-12-24T17:36:10.000Z",
@@ -895,35 +921,35 @@
         "reply_count": 638,
         "retweet_count": 708
       }
-    },
-    {
-      "id": "2135741478177853587",
-      "content": "This Christmas, many members of the Canadian Armed Forces are far from home. \n \nIt’s because of their sacrifice that Canadians can celebrate the holidays in peace and safety. \n \nTo everyone serving in the Armed Forces and all of your families: thank you. https://t.co/hM4u6Cc8a6",
-      "date": "2026-12-23T14:17:03.000Z",
-      "metrics": {
-        "bookmark_count": 27,
-        "impression_count": 39026,
-        "like_count": 2227,
-        "quote_count": 31,
-        "reply_count": 439,
-        "retweet_count": 389
-      }
-    },
-    {
-      "id": "2135741108680265999",
-      "content": "En cette période de Noël, de nombreux membres des Forces armées canadiennes sont loin de chez eux.\n \nC’est grâce à leurs sacrifices que les Canadiennes et Canadiens peuvent célébrer les Fêtes en paix et en sécurité.\n \nÀ toutes les personnes qui servent au sein des Forces armées https://t.co/ncshSKmS2c",
-      "date": "2026-12-23T14:15:35.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 20783,
-        "like_count": 819,
-        "quote_count": 7,
-        "reply_count": 118,
-        "retweet_count": 159
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2136536829843378429",
+      "content": "Joyeux Noël !\n🎄🎅\nMerry Christmas! https://t.co/EYR7TM4rpI",
+      "date": "2026-12-25T18:57:29.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 5578,
+        "like_count": 323,
+        "quote_count": 1,
+        "reply_count": 28,
+        "retweet_count": 11
+      }
+    },
+    {
+      "id": "2136257464022745123",
+      "content": "Tonight, in the small Dutch village of Holten, children walk through the dark and set a candle on the grave of each Canadian buried there.\n\nNearly 1,400 of them. Farm boys, factory workers, sons, and brothers, that never saw another Christmas at home.\n\nBrave Canadian soldiers https://t.co/co3wTKH9jz",
+      "date": "2026-12-25T00:27:23.000Z",
+      "metrics": {
+        "bookmark_count": 75,
+        "impression_count": 72333,
+        "like_count": 3727,
+        "quote_count": 10,
+        "reply_count": 165,
+        "retweet_count": 454
+      }
+    },
     {
       "id": "2136163060381569128",
       "content": "It was in a town called Bethlehem where a child was born.\n\nA child who would go on to change the course of history.\n\nHe wasn’t born into wealth, power, or privilege. \n\nInstead, baby Jesus arrived in the most unlikely of places – a simple manger.\n\nFrom Ana, me, our children, and https://t.co/u2xoNf9XTn",
@@ -1026,32 +1052,6 @@
         "quote_count": 28,
         "reply_count": 357,
         "retweet_count": 411
-      }
-    },
-    {
-      "id": "2135797625123160440",
-      "content": "Out-of-control Liberal immigration levels aren't fair to newcomers or Canadians already here.\n\nFix the system Liberals broke and bring down Mark Carney's immigration levels so Canadians can find a home, get a job, and see a doctor: https://t.co/gdOrOQRltQ https://t.co/O4FsuiSzXJ",
-      "date": "2026-12-23T18:00:09.000Z",
-      "metrics": {
-        "bookmark_count": 10,
-        "impression_count": 14910,
-        "like_count": 620,
-        "quote_count": 8,
-        "reply_count": 136,
-        "retweet_count": 132
-      }
-    },
-    {
-      "id": "2135796958799220852",
-      "content": "Les niveaux d'immigration hors de contrôle fixés par les libéraux sont injustes tant pour les nouveaux arrivants que pour les Canadiens déjà ici. \n\nIl faut réparer le système que les libéraux ont brisé et réduire les niveaux d'immigration fixés par Mark Carney afin que les https://t.co/DG1tyuBTtf",
-      "date": "2026-12-23T17:57:30.000Z",
-      "metrics": {
-        "bookmark_count": 2,
-        "impression_count": 10806,
-        "like_count": 236,
-        "quote_count": 5,
-        "reply_count": 29,
-        "retweet_count": 37
       }
     }
   ]
