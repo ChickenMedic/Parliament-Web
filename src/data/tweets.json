@@ -1,6 +1,19 @@
 {
   "liberal_party": [
     {
+      "id": "2137963199207215153",
+      "content": "Canada has begun a major transformation to become more prosperous, more resilient, and more independent. \n\nWe’re relentlessly focused on ensuring Canadians are the masters of our own destiny. https://t.co/TLnzoQ5KHW",
+      "date": "2026-12-29T17:25:22.000Z",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 14044,
+        "like_count": 158,
+        "quote_count": 29,
+        "reply_count": 896,
+        "retweet_count": 49
+      }
+    },
+    {
       "id": "2136447763504153062",
       "content": "Wishing you and your loved ones a very merry Christmas 🎄 https://t.co/t4AfGVLybf",
       "date": "2026-12-25T13:03:34.000Z",
@@ -116,22 +129,48 @@
         "reply_count": 0,
         "retweet_count": 24
       }
-    },
-    {
-      "id": "2134717830331306238",
-      "content": "RT @MarkJCarney: The old order is not coming back. But we believe that from the fracture, we can build something bigger, better, stronger, and more just.\n\nThat is Canada’s path. https://t.co/V570Ynegw1",
-      "date": "2026-12-20T18:29:26.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 269,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1079
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2137966712427614532",
+      "content": "RT @PierrePoilievre: It’s getting worse.\n\n1 in 8 Toronto kids now live in a family relying on a food bank, up from 1 in 15 in 2022.\n\nThat is the cost of Carney. More inflation. Zero growth. More money for the Liberal Club. More hunger for everyone else. https://t.co/MSi2ztcnjc",
+      "date": "2026-12-29T17:39:20.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 141,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 340
+      }
+    },
+    {
+      "id": "2137966656894947411",
+      "content": "RT @PierrePoilievre: The Liberal Club gets richer, while Canadians cannot afford food and housing.\n\nLiberals hand over a billion tax dollars to a corporation connected to Carney insiders. It’s a secret what taxpayers got for the money.\n\nClub membership has its privileges. https://t.co/5KmhTRtd1Z",
+      "date": "2026-12-29T17:39:07.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 114,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 323
+      }
+    },
+    {
+      "id": "2137966641967472911",
+      "content": "RT @PierrePoilievre: Another major Carney screwup was to have his government tell people to take out cash without giving the banks a heads-up to prepare.\n\nSo tell people to take out cash. But don’t warn banks to stock up on bills.\n\nNo wonder there was chaos. https://t.co/0Qjhy2zSD1",
+      "date": "2026-12-29T17:39:03.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 114,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 378
+      }
+    },
     {
       "id": "2137639840804130819",
       "content": "RT @PierrePoilievre: Canada's response to the U.S. strike in Cuba must put Canadians first. We call upon the government to give Canadians in Cuba the information and support to stay safe. Canadians in Cuba should shelter in place, as Global Affairs Canada advises, and check travel advisories often.",
@@ -222,48 +261,35 @@
         "reply_count": 0,
         "retweet_count": 454
       }
-    },
-    {
-      "id": "2136190545097826522",
-      "content": "RT @PierrePoilievre: It was in a town called Bethlehem where a child was born.\n\nA child who would go on to change the course of history.\n\nHe wasn’t born into wealth, power, or privilege. \n\nInstead, baby Jesus arrived in the most unlikely of places – a simple manger.\n\nFrom Ana, me, our children, and https://t.co/u2xoNf9XTn",
-      "date": "2026-12-24T20:01:29.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 201,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1309
-      }
-    },
-    {
-      "id": "2136134283345678668",
-      "content": "RT @PierrePoilievre: Mark Carney is out of touch, his immigration and spending are out of control, and our youth are out of jobs and homes.\n\nConservatives will get immigration, spending, and the cost of living under control to save you money and jobs: https://t.co/IZIYjdweaf https://t.co/MR0s6NuUqm",
-      "date": "2026-12-24T16:17:55.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 139,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 411
-      }
-    },
-    {
-      "id": "2135901060652822925",
-      "content": "RT @PierrePoilievre: Hours before a Christmas ceasefire, Vladimir Putin rained missiles on Ukrainian families and hit a building that is used by Canadian diplomatic staff.\n\nThis is pure evil.\n\nThis Christmas, Canadians are thinking especially of the victims of this terrible attack and of the brave",
-      "date": "2026-12-24T00:51:10.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 202,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 398
-      }
     }
   ],
   "NDP": [
+    {
+      "id": "2137721875132563510",
+      "content": "RT @avilewis: En tant qu’État voisin dont la souveraineté a été directement menacée par les États-Unis, le Canada a tout intérêt à défendre les principes fondamentaux du droit international.\n\nExprimer des préoccupations ne suffit pas. Le Canada doit condamner avec vigueur cette attaque",
+      "date": "2026-12-29T01:26:26.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 94,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 82
+      }
+    },
+    {
+      "id": "2137721867037491607",
+      "content": "RT @avilewis: As a neighbouring state whose sovereignty has been directly threatened by the United States, Canada has a powerful stake in defending the core principles of international law.\n\nExpressing concern is not good enough. Canada must forcefully condemn this illegal attack on Cuba's",
+      "date": "2026-12-29T01:26:24.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 80,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 495
+      }
+    },
     {
       "id": "2137685027085541633",
       "content": "RT @CityNewsTO: #LATEST: NDP appalled by ‘spineless’ response from foreign affairs minister following U.S. airstrikes on Cuba https://t.co/UyQ2lukpPc",
@@ -366,32 +392,6 @@
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 611
-      }
-    },
-    {
-      "id": "2137347303463964931",
-      "content": "RT @HMcPhersonNDP: New Democrats are clear: No War On Cuba! \n\nWe have long called for an end to the U.S. sanctions and blockade. The people of Cuba are suffering as a result of Trump’s brutal collective punishment.\n(1/2)",
-      "date": "2026-12-28T00:38:01.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 112,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 260
-      }
-    },
-    {
-      "id": "2137347281980739714",
-      "content": "RT @avilewis: Donald Trump is threatening an imminent illegal attack on Cuba, and the best the Liberal government can muster is a statement that doesn't even mention the United States by name. \n\nWe cannot speak of security, stability or human rights for the Cuban people without mentioning US https://t.co/LyABeuy9Kd",
-      "date": "2026-12-28T00:37:56.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 83,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 944
       }
     }
   ],
@@ -529,6 +529,19 @@
   ],
   "CanadianGreens": [
     {
+      "id": "2137926616806576521",
+      "content": "That's what #GreenMeans https://t.co/XN1XGA7Mrj",
+      "date": "2026-12-29T15:00:00.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 760,
+        "like_count": 14,
+        "quote_count": 1,
+        "reply_count": 17,
+        "retweet_count": 8
+      }
+    },
+    {
       "id": "2137608289416552818",
       "content": "À quoi bon affirmer notre leadership mondial en tant que puissance moyenne si nous ne sommes pas prêts à l’exercer dans un moment comme celui-ci? https://t.co/6wrqqmFfcf",
       "date": "2026-12-28T17:55:05.000Z",
@@ -640,19 +653,6 @@
         "bookmark_count": 0,
         "impression_count": 241,
         "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      }
-    },
-    {
-      "id": "2133982579409707451",
-      "content": "Behind our Green movement are people like Lee and Frances, who continue to fight with us for a better future.\n\nThis holiday season, we're celebrating the people who make our work possible. Thank you for standing with us. Together, we have much to accomplish in 2027. 🟢 https://t.co/8TOKwbo5hi",
-      "date": "2026-12-18T17:47:49.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 71,
-        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -925,6 +925,71 @@
   ],
   "PierrePoilievre": [
     {
+      "id": "2137985594445980088",
+      "content": "367 pieces.\n\nSpider-Man Prison Transport Chase built.\n\nWith great power comes great responsibility. https://t.co/1Z3JpalULG",
+      "date": "2026-12-29T18:54:22.000Z",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 21266,
+        "like_count": 1148,
+        "quote_count": 9,
+        "reply_count": 72,
+        "retweet_count": 51
+      }
+    },
+    {
+      "id": "2137941339442446355",
+      "content": "Another major Carney screwup was to have his government tell people to take out cash without giving the banks a heads-up to prepare.\n\nSo tell people to take out cash. But don’t warn banks to stock up on bills.\n\nNo wonder there was chaos. https://t.co/0Qjhy2zSD1",
+      "date": "2026-12-29T15:58:31.000Z",
+      "metrics": {
+        "bookmark_count": 29,
+        "impression_count": 47629,
+        "like_count": 2130,
+        "quote_count": 19,
+        "reply_count": 293,
+        "retweet_count": 378
+      }
+    },
+    {
+      "id": "2137898720641290630",
+      "content": "The Liberal Club gets richer, while Canadians cannot afford food and housing.\n\nLiberals hand over a billion tax dollars to a corporation connected to Carney insiders. It’s a secret what taxpayers got for the money.\n\nClub membership has its privileges. https://t.co/5KmhTRtd1Z",
+      "date": "2026-12-29T13:09:09.000Z",
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 28015,
+        "like_count": 1232,
+        "quote_count": 19,
+        "reply_count": 183,
+        "retweet_count": 323
+      }
+    },
+    {
+      "id": "2137715242117501373",
+      "content": "It’s getting worse.\n\n1 in 8 Toronto kids now live in a family relying on a food bank, up from 1 in 15 in 2022.\n\nThat is the cost of Carney. More inflation. Zero growth. More money for the Liberal Club. More hunger for everyone else. https://t.co/MSi2ztcnjc",
+      "date": "2026-12-29T01:00:05.000Z",
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 40871,
+        "like_count": 1323,
+        "quote_count": 30,
+        "reply_count": 323,
+        "retweet_count": 340
+      }
+    },
+    {
+      "id": "2137703641003987089",
+      "content": "It’s a Club.\n\nYour money. Their friends. https://t.co/YwEHXpbMES",
+      "date": "2026-12-29T00:13:59.000Z",
+      "metrics": {
+        "bookmark_count": 86,
+        "impression_count": 57685,
+        "like_count": 3985,
+        "quote_count": 10,
+        "reply_count": 218,
+        "retweet_count": 897
+      }
+    },
+    {
       "id": "2137621796509876447",
       "content": "Canada's response to the U.S. strike in Cuba must put Canadians first. We call upon the government to give Canadians in Cuba the information and support to stay safe. Canadians in Cuba should shelter in place, as Global Affairs Canada advises, and check travel advisories often.",
       "date": "2026-12-28T18:48:46.000Z",
@@ -987,71 +1052,6 @@
         "quote_count": 29,
         "reply_count": 309,
         "retweet_count": 746
-      }
-    },
-    {
-      "id": "2137266427929247764",
-      "content": "« Vous êtes livrés à vous-mêmes, et nous seuls pouvons vous sauver » : c'est ce qui résume les volte-face frénétiques des libéraux de Mark Carney sur les dépôts bancaires, qui ont semé la panique avant Noël.\n\nMais ce n’est que son dernier revirement imprévisible en matière de",
-      "date": "2026-12-27T19:16:39.000Z",
-      "metrics": {
-        "bookmark_count": 55,
-        "impression_count": 60413,
-        "like_count": 1886,
-        "quote_count": 20,
-        "reply_count": 100,
-        "retweet_count": 408
-      }
-    },
-    {
-      "id": "2137239376237314529",
-      "content": "A must-see documentary on the courageous farm families fighting to save their land, our food production, and $150 billion of Canada’s money from the biggest Liberal boondoggle of all time.\n\nSign here to stop Alto: https://t.co/QBsSqaeeV2 https://t.co/7QRG1FuTMw",
-      "date": "2026-12-27T17:29:09.000Z",
-      "metrics": {
-        "bookmark_count": 21,
-        "impression_count": 12552,
-        "like_count": 430,
-        "quote_count": 4,
-        "reply_count": 45,
-        "retweet_count": 117
-      }
-    },
-    {
-      "id": "2137236993474215957",
-      "content": "RT @MichelleRempel: 2027 Canadian politics gonna be like: https://t.co/MFYXLbyUhe https://t.co/hHE6bOXY8V",
-      "date": "2026-12-27T17:19:41.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2527,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 11
-      }
-    },
-    {
-      "id": "2137185790807687488",
-      "content": "More apprenticeships. More skilled workers. More opportunities to earn a good paycheque and build a better future.\n \nLet's unleash the next generation of Canada’s builders. https://t.co/tGWFeSznC3",
-      "date": "2026-12-27T13:56:14.000Z",
-      "metrics": {
-        "bookmark_count": 10,
-        "impression_count": 26029,
-        "like_count": 794,
-        "quote_count": 14,
-        "reply_count": 217,
-        "retweet_count": 150
-      }
-    },
-    {
-      "id": "2136654587213783377",
-      "content": "https://t.co/Eb1dLDoiAq",
-      "date": "2026-12-26T02:45:25.000Z",
-      "metrics": {
-        "bookmark_count": 35,
-        "impression_count": 51944,
-        "like_count": 1903,
-        "quote_count": 11,
-        "reply_count": 165,
-        "retweet_count": 115
       }
     }
   ]
