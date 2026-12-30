@@ -32,20 +32,6 @@
   ],
   "coverage": [
    {
-    "videoId": "foYIcZkFEBQ",
-    "title": "Carney says US must respect Cuba's “territorial independence” after American strikes",
-    "date": "2026-12-29T03:15:07+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/foYIcZkFEBQ/hqdefault.jpg",
-    "channel": "Global News"
-   },
-   {
-    "videoId": "eWK2saa_q28",
-    "title": "Carney calls for de-escalation after U.S. strike on Cuba",
-    "date": "2026-12-28T17:42:38+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/eWK2saa_q28/hqdefault.jpg",
-    "channel": "CBC News"
-   },
-   {
     "videoId": "D3-y3kimVak",
     "title": "PM Mark Carney delivers Christmas 2026 message (English Message)",
     "date": "2026-12-24T17:27:40+00:00",
@@ -64,6 +50,20 @@
  "opposition": {
   "own": [
    {
+    "videoId": "Af5HtEz4cUE",
+    "title": "Bring investment dollars back to Canada.",
+    "date": "2026-12-30T21:25:50+00:00",
+    "thumbnail": "https://i2.ytimg.com/vi/Af5HtEz4cUE/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
+    "videoId": "_7OQvtwidHM",
+    "title": "Voici la quatrième étape du Plan d'action économique des conservateurs 👇",
+    "date": "2026-12-30T21:25:45+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/_7OQvtwidHM/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
     "videoId": "33XCpHvKYM0",
     "title": "Another major Carney screwup",
     "date": "2026-12-29T15:58:49+00:00",
@@ -75,20 +75,6 @@
     "title": "Let's unleash the next generation of Canada’s builders.",
     "date": "2026-12-27T13:57:04+00:00",
     "thumbnail": "https://i3.ytimg.com/vi/ReMyrkOVV_c/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "ZMMNyRBZ6aE",
-    "title": "For in the bleak midwinter two millennia ago, a stable place sufficed the Lord God almighty",
-    "date": "2026-12-25T21:00:21+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/ZMMNyRBZ6aE/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "U5pGAiu98UE",
-    "title": "Merry Christmas, Canada!",
-    "date": "2026-12-24T18:20:43+00:00",
-    "thumbnail": "https://i2.ytimg.com/vi/U5pGAiu98UE/hqdefault.jpg",
     "channel": "Pierre Poilievre"
    }
   ],
