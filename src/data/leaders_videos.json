@@ -2,6 +2,13 @@
  "pm": {
   "own": [
    {
+    "videoId": "ZNkLJqn3PcA",
+    "title": "A look back on 2026",
+    "date": "2026-12-31T14:20:16+00:00",
+    "thumbnail": "https://i3.ytimg.com/vi/ZNkLJqn3PcA/hqdefault.jpg",
+    "channel": "Prime Minister of Canada"
+   },
+   {
     "videoId": "dx9-MUh84eM",
     "title": "Prime Minister Carney's message on Christmas",
     "date": "2026-12-24T14:02:43+00:00",
@@ -20,13 +27,6 @@
     "title": "Securing Canada’s Information Advantage",
     "date": "2026-12-21T18:57:58+00:00",
     "thumbnail": "https://i2.ytimg.com/vi/EJW6HmL9QE8/hqdefault.jpg",
-    "channel": "Prime Minister of Canada"
-   },
-   {
-    "videoId": "0h0xJVVPHbs",
-    "title": "Prime Minister Carney delivers remarks following the conclusion of the fall sitting of Parliament",
-    "date": "2026-12-17T22:34:53+00:00",
-    "thumbnail": "https://i1.ytimg.com/vi/0h0xJVVPHbs/hqdefault.jpg",
     "channel": "Prime Minister of Canada"
    }
   ],
@@ -50,6 +50,13 @@
  "opposition": {
   "own": [
    {
+    "videoId": "g3GBGutvJwc",
+    "title": "Last chance in 2026!",
+    "date": "2026-12-31T19:50:30+00:00",
+    "thumbnail": "https://i4.ytimg.com/vi/g3GBGutvJwc/hqdefault.jpg",
+    "channel": "Pierre Poilievre"
+   },
+   {
     "videoId": "Af5HtEz4cUE",
     "title": "Bring investment dollars back to Canada.",
     "date": "2026-12-30T21:25:50+00:00",
@@ -68,13 +75,6 @@
     "title": "Another major Carney screwup",
     "date": "2026-12-29T15:58:49+00:00",
     "thumbnail": "https://i4.ytimg.com/vi/33XCpHvKYM0/hqdefault.jpg",
-    "channel": "Pierre Poilievre"
-   },
-   {
-    "videoId": "ReMyrkOVV_c",
-    "title": "Let's unleash the next generation of Canada’s builders.",
-    "date": "2026-12-27T13:57:04+00:00",
-    "thumbnail": "https://i3.ytimg.com/vi/ReMyrkOVV_c/hqdefault.jpg",
     "channel": "Pierre Poilievre"
    }
   ],
