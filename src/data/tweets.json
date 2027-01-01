@@ -1,6 +1,19 @@
 {
   "liberal_party": [
     {
+      "id": "2138760742627054051",
+      "content": "Happy New Year, Canada! 🎉 https://t.co/4fsaPd1FvC",
+      "date": "2026-12-31T22:14:31.000Z",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 6875,
+        "like_count": 330,
+        "quote_count": 7,
+        "reply_count": 150,
+        "retweet_count": 57
+      }
+    },
+    {
       "id": "2138360149563605191",
       "content": "2026 was a big year for our Liberal team – and it's all thanks to volunteers and donors who knocked on doors and chipped in to help grow our party!\n\nWith 9 new Liberal MPs joining our team in by-elections across the country, we’ll keep building a stronger Canada for all in 2027. https://t.co/XYBb3N0lof",
       "date": "2026-12-30T19:42:43.000Z",
@@ -116,22 +129,35 @@
         "reply_count": 0,
         "retweet_count": 165
       }
-    },
-    {
-      "id": "2135413513954697485",
-      "content": "Building Canada Strong for all means building in full partnership with First Nations, Inuit, and Métis peoples, in solidarity with workers, and sustainably while preserving our natural environment. https://t.co/b5Hd4vdzFo",
-      "date": "2026-12-22T16:33:50.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 3665,
-        "like_count": 51,
-        "quote_count": 8,
-        "reply_count": 177,
-        "retweet_count": 19
-      }
     }
   ],
   "CPC_HQ": [
+    {
+      "id": "2138986354318926020",
+      "content": "Happy New Year from the Conservative Party of Canada! https://t.co/JCqzgt7xf1",
+      "date": "2027-01-01T13:11:01.000Z",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5162,
+        "like_count": 461,
+        "quote_count": 2,
+        "reply_count": 32,
+        "retweet_count": 38
+      }
+    },
+    {
+      "id": "2138793991323967950",
+      "content": "RT @PierrePoilievre: We stand united with our autoworkers facing more unfair tariffs from President Trump. They will hurt Americans and Canadians. \n\nConservatives demand immediate action to fight for Canadian jobs:\n- Scrap the Liberal industrial carbon tax that is driving our auto jobs south and",
+      "date": "2027-01-01T00:26:39.000Z",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 220,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 223
+      }
+    },
     {
       "id": "2138685332199731269",
       "content": "RT @PierrePoilievre: Mark Carney’s plan for record permanent immigration next year comes as 1 in 4 refugees remain on social assistance, after a decade in Canada.\n\nWe must put Canadians, and their tax dollars, first for a change. https://t.co/HMxZ47hk4e",
@@ -234,32 +260,6 @@
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 382
-      }
-    },
-    {
-      "id": "2137343354371510653",
-      "content": "RT @PierrePoilievre: The Liberal Club is like a gigantic self-licking ice-cream cone: Carney gives his friends powerful jobs handing out your money to other friends of Carney. https://t.co/aa0xLtx2wj",
-      "date": "2026-12-28T00:22:20.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 163,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 636
-      }
-    },
-    {
-      "id": "2137213877863829845",
-      "content": "RT @PierrePoilievre: More apprenticeships. More skilled workers. More opportunities to earn a good paycheque and build a better future.\n \nLet's unleash the next generation of Canada’s builders. https://t.co/tGWFeSznC3",
-      "date": "2026-12-27T15:47:50.000Z",
-      "metrics": {
-        "bookmark_count": 0,
-        "impression_count": 155,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 150
       }
     }
   ],
@@ -397,6 +397,19 @@
   ],
   "BlocQuebecois": [
     {
+      "id": "2138862798335848724",
+      "content": "Que l’année 2027 en soit une de fierté pour tous les Québécois! https://t.co/gidCeKGNVq",
+      "date": "2027-01-01T05:00:03.000Z",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 849,
+        "like_count": 66,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 16
+      }
+    },
+    {
       "id": "2136446883166040261",
       "content": "Le Bloc Québécois souhaite à toutes les Québécoises et tous les Québécois un joyeux Noël! Reposez-vous, régalez-vous, et surtout, passez de beaux moments avec vos proches! ⚜️ https://t.co/BM5w04qgwn",
       "date": "2026-12-25T13:00:04.000Z",
@@ -511,19 +524,6 @@
         "quote_count": 1,
         "reply_count": 5,
         "retweet_count": 27
-      }
-    },
-    {
-      "id": "2128589888186400855",
-      "content": "La démocratie n'est pas qu’un vote à chaque quatre ans. En bâillonnant toutes les oppositions et en ignorant la société civile pour faire adopter C-39, le gouvernement Carney révèle l’ampleur de sa dérive autoritaire. https://t.co/zytemW4AkP",
-      "date": "2026-12-03T20:39:11.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1301,
-        "like_count": 55,
-        "quote_count": 1,
-        "reply_count": 9,
-        "retweet_count": 31
       }
     }
   ],
@@ -793,6 +793,84 @@
   ],
   "MarkJCarney": [
     {
+      "id": "2139043190703366340",
+      "content": "This year, we mark 160 years since Confederation.\n \nThis is what Canada means to me. https://t.co/UcLSXG1nYn",
+      "date": "2027-01-01T16:56:52.000Z",
+      "metrics": {
+        "bookmark_count": 33,
+        "impression_count": 48056,
+        "like_count": 1646,
+        "quote_count": 40,
+        "reply_count": 561,
+        "retweet_count": 198
+      }
+    },
+    {
+      "id": "2139042983815295243",
+      "content": "Cette année, nous célébrons le 160e anniversaire de la Confédération.\n \nVoici ce que le Canada représente pour moi. https://t.co/PlfOpzpevI",
+      "date": "2027-01-01T16:56:03.000Z",
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 29536,
+        "like_count": 1091,
+        "quote_count": 13,
+        "reply_count": 192,
+        "retweet_count": 151
+      }
+    },
+    {
+      "id": "2138840267532685358",
+      "content": "It’s officially 2027 for Newfoundlanders and some Labradorians. To everyone already celebrating or still waiting for the countdown: stay safe and have fun.\n\nWe live in the greatest country on earth. In 2027 we’ll keep working together to make it even better.",
+      "date": "2027-01-01T03:30:32.000Z",
+      "metrics": {
+        "bookmark_count": 53,
+        "impression_count": 121617,
+        "like_count": 5628,
+        "quote_count": 31,
+        "reply_count": 447,
+        "retweet_count": 442
+      }
+    },
+    {
+      "id": "2138840228043395126",
+      "content": "Les habitants de Terre-Neuve et certains du Labrador sont officiellement en 2027. Que vous célébriez déjà l’arrivée de la nouvelle année ou attendiez le compte à rebours : soyez prudents et amusez-vous.\n\nNous vivons dans le meilleur pays au monde. Et en 2027, nous continuerons à",
+      "date": "2027-01-01T03:30:22.000Z",
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 61567,
+        "like_count": 1670,
+        "quote_count": 16,
+        "reply_count": 136,
+        "retweet_count": 141
+      }
+    },
+    {
+      "id": "2138782112874471886",
+      "content": "Aujourd’hui, les États-Unis ont annoncé leur intention de porter à 35 % les droits de douane sur les automobiles et les pièces automobiles essentielles canadiennes. Ces mesures tarifaires sont totalement injustifiées et contreviennent directement aux obligations des États-Unis au",
+      "date": "2026-12-31T23:39:27.000Z",
+      "metrics": {
+        "bookmark_count": 504,
+        "impression_count": 714145,
+        "like_count": 14685,
+        "quote_count": 225,
+        "reply_count": 2163,
+        "retweet_count": 2827
+      }
+    },
+    {
+      "id": "2138772111787225355",
+      "content": "Today, the United States announced its intention to increase tariffs on Canadian automobiles and core parts to 35%. These tariff actions are entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement (CUSMA). If implemented, these",
+      "date": "2026-12-31T22:59:42.000Z",
+      "metrics": {
+        "bookmark_count": 2116,
+        "impression_count": 2675737,
+        "like_count": 39721,
+        "quote_count": 846,
+        "reply_count": 8561,
+        "retweet_count": 6953
+      }
+    },
+    {
       "id": "2138665805340381649",
       "content": "A look back on 2026.\n\nWatch the full video: https://t.co/63VryPsrq6 https://t.co/6tLHXG2z0Y",
       "date": "2026-12-31T15:57:17.000Z",
@@ -843,87 +921,61 @@
         "reply_count": 414,
         "retweet_count": 220
       }
-    },
-    {
-      "id": "2138046926683804068",
-      "content": "What a year 🇨🇦 https://t.co/q4gpzI9nWn",
-      "date": "2026-12-29T22:58:04.000Z",
-      "metrics": {
-        "bookmark_count": 413,
-        "impression_count": 441264,
-        "like_count": 10911,
-        "quote_count": 202,
-        "reply_count": 2483,
-        "retweet_count": 1456
-      }
-    },
-    {
-      "id": "2138046732856594808",
-      "content": "Toute une année 🇨🇦 https://t.co/dKqkzIqgi5",
-      "date": "2026-12-29T22:57:18.000Z",
-      "metrics": {
-        "bookmark_count": 67,
-        "impression_count": 82214,
-        "like_count": 2817,
-        "quote_count": 30,
-        "reply_count": 510,
-        "retweet_count": 365
-      }
-    },
-    {
-      "id": "2137553537034776612",
-      "content": "Canada is deeply concerned by the U.S. military strikes in Cuba and calls for restraint, dialogue, and de-escalation. All states, without exception, must uphold their obligations under Article 2 of the UN Charter. That includes respecting Cuba’s territorial independence. Lasting",
-      "date": "2026-12-28T14:17:31.000Z",
-      "metrics": {
-        "bookmark_count": 832,
-        "impression_count": 1322301,
-        "like_count": 27902,
-        "quote_count": 858,
-        "reply_count": 8668,
-        "retweet_count": 4934
-      }
-    },
-    {
-      "id": "2137553345971638427",
-      "content": "Le Canada est fortement préoccupé par les frappes militaires américaines à Cuba et appelle à la retenue, au dialogue et à la désescalade. Tous les États sans exception doivent respecter les obligations qu’ils ont en vertu de l’article 2 de la Charte des Nations Unies, ce qui",
-      "date": "2026-12-28T14:16:46.000Z",
-      "metrics": {
-        "bookmark_count": 267,
-        "impression_count": 389132,
-        "like_count": 13089,
-        "quote_count": 252,
-        "reply_count": 2706,
-        "retweet_count": 2542
-      }
-    },
-    {
-      "id": "2137240217539293544",
-      "content": "En 2028, le Canada accueillera le Sommet de la Francophonie. \n\nAfin de renforcer nos liens au sein de la Francophonie. Afin de protéger et de promouvoir la langue française. Afin de veiller à ce que la prochaine génération puisse mener sa vie comme elle l’entend. https://t.co/lY0zrdcNMy",
-      "date": "2026-12-27T17:32:30.000Z",
-      "metrics": {
-        "bookmark_count": 1,
-        "impression_count": 12407,
-        "like_count": 161,
-        "quote_count": 3,
-        "reply_count": 46,
-        "retweet_count": 32
-      }
-    },
-    {
-      "id": "2137239663345828273",
-      "content": "In 2028, Canada will host the Sommet de la Francophonie.\n\nTo strengthen our ties across the Francophonie. To protect and promote the French language. To ensure the next generation can live their lives as they choose. https://t.co/NSAAVFBKT9",
-      "date": "2026-12-27T17:30:18.000Z",
-      "metrics": {
-        "bookmark_count": 3,
-        "impression_count": 13692,
-        "like_count": 283,
-        "quote_count": 5,
-        "reply_count": 78,
-        "retweet_count": 44
-      }
     }
   ],
   "PierrePoilievre": [
+    {
+      "id": "2138843147920720189",
+      "content": "9 years, 2 beautiful munchkins, and I love you more than ever. \n\nJoyeux anniversaire de mariage mon amour ♥️ https://t.co/2DyVOWH2Q9",
+      "date": "2027-01-01T03:41:58.000Z",
+      "metrics": {
+        "bookmark_count": 31,
+        "impression_count": 86184,
+        "like_count": 5587,
+        "quote_count": 10,
+        "reply_count": 240,
+        "retweet_count": 225
+      }
+    },
+    {
+      "id": "2138786592131039697",
+      "content": "Nous nous tenons aux côtés de nos travailleurs de l’automobile qui font face à de nouveaux tarifs injustes imposés par le président Trump. Ces tarifs nuiront aux Américains et aux Canadiens.\n\nLes conservateurs exigent des mesures immédiates pour défendre les emplois canadiens :\n-",
+      "date": "2026-12-31T23:57:14.000Z",
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 44835,
+        "like_count": 1034,
+        "quote_count": 19,
+        "reply_count": 297,
+        "retweet_count": 150
+      }
+    },
+    {
+      "id": "2138782040644633022",
+      "content": "We stand united with our autoworkers facing more unfair tariffs from President Trump. They will hurt Americans and Canadians. \n\nConservatives demand immediate action to fight for Canadian jobs:\n- Scrap the Liberal industrial carbon tax that is driving our auto jobs south and",
+      "date": "2026-12-31T23:39:09.000Z",
+      "metrics": {
+        "bookmark_count": 32,
+        "impression_count": 73594,
+        "like_count": 1322,
+        "quote_count": 34,
+        "reply_count": 462,
+        "retweet_count": 223
+      }
+    },
+    {
+      "id": "2138737391741669468",
+      "content": "Mark Carney a admis le 16 décembre qu’il « ne pouvait pas contrôler Donald Trump ».\n\nJe suis d’accord. \n\nMais voici ce qu’il PEUT contrôler : éliminer les impôts qui détruisent des emplois, afin que nous puissions être plus compétitifs que les États-Unis et faire économiser de",
+      "date": "2026-12-31T20:41:44.000Z",
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 45838,
+        "like_count": 1911,
+        "quote_count": 10,
+        "reply_count": 150,
+        "retweet_count": 320
+      }
+    },
     {
       "id": "2138730784022544859",
       "content": "Mark Carney admitted on December 16th that he “can’t control Donald Trump.”\n\nI agree. \n\nBut here is what he CAN control: drop job-killing taxes, so we can out-compete the U.S. and save Canadians money. \n\nEnding Liberal fuel tax hikes would be a great place to start.  \n\nNo more",
@@ -1000,58 +1052,6 @@
         "quote_count": 10,
         "reply_count": 114,
         "retweet_count": 310
-      }
-    },
-    {
-      "id": "2138291153556435351",
-      "content": "Every time Canada faces national crisis, the Liberals stand ready…. to fill their friends’ pockets. \n\n💰Quebec separation referendum? $40 million Liberal AdScam… to unite Canada.\n\n💰COVID? Half a billion tax dollars for WE Charity, which paid the Trudeau family…to save lives.",
-      "date": "2026-12-30T15:08:33.000Z",
-      "metrics": {
-        "bookmark_count": 83,
-        "impression_count": 60959,
-        "like_count": 3388,
-        "quote_count": 40,
-        "reply_count": 296,
-        "retweet_count": 727
-      }
-    },
-    {
-      "id": "2138075789761695757",
-      "content": "Now she’s just showing off. https://t.co/FUIJLNgmFY",
-      "date": "2026-12-30T00:52:46.000Z",
-      "metrics": {
-        "bookmark_count": 12,
-        "impression_count": 46694,
-        "like_count": 2232,
-        "quote_count": 12,
-        "reply_count": 115,
-        "retweet_count": 106
-      }
-    },
-    {
-      "id": "2137985594445980088",
-      "content": "367 pieces.\n\nSpider-Man Prison Transport Chase built.\n\nWith great power comes great responsibility. https://t.co/1Z3JpalULG",
-      "date": "2026-12-29T18:54:22.000Z",
-      "metrics": {
-        "bookmark_count": 9,
-        "impression_count": 21266,
-        "like_count": 1148,
-        "quote_count": 9,
-        "reply_count": 72,
-        "retweet_count": 51
-      }
-    },
-    {
-      "id": "2137941339442446355",
-      "content": "Another major Carney screwup was to have his government tell people to take out cash without giving the banks a heads-up to prepare.\n\nSo tell people to take out cash. But don’t warn banks to stock up on bills.\n\nNo wonder there was chaos. https://t.co/0Qjhy2zSD1",
-      "date": "2026-12-29T15:58:31.000Z",
-      "metrics": {
-        "bookmark_count": 29,
-        "impression_count": 47629,
-        "like_count": 2130,
-        "quote_count": 19,
-        "reply_count": 293,
-        "retweet_count": 378
       }
     }
   ]
